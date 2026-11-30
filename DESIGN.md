@@ -1,3 +1,7 @@
-# Front Step public site design contract
+# Public help design contract
 
-Preserve the incumbent ink-and-paper palette, native HTML links/details, compact navigation, tag callouts and typography in index.html and tools/build-blog.mjs. The audience is local business owners deciding who will build and maintain their site. Keep pricing/ownership factual and signup controls visible. Articles answer the topic directly and link to the relevant next guide; unrelated query-shaped FAQs do not belong on the homepage. Reuse existing CSS without a redesign. Verify changed guides and signup navigation at 390px and desktop; no customer sites or signup submissions.
+Preserve the Front Step Sites public reading layout in `assets/read.css`: Archivo type, white page, dark ink, squared edges, and plain dividers. Use the existing brand header and footer. Help is a Read surface for business owners using a phone, with a short topic index and task-specific headings. Keep body text at the existing readable measure and links literal. Yellow belongs to the brand and primary actions.
+
+Content must match the live customer portal and public terms. Show the difference between a submitted request, accepted work, and a published website. Do not add service guarantees, change pricing, invent customer results, or promise custom application features.
+
+Verify at 390px and 1440px, without JavaScript, with working topic links and no horizontal overflow.
