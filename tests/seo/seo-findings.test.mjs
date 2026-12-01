@@ -20,22 +20,12 @@ test("homepage preserves buyer CTA and excludes unrelated query FAQs", () => {
   for (const entry of blocks[0].mainEntity) assert.ok(html.includes(`<summary>${entry.name}</summary>`));
 });
 
-test("homepage answers website-creator intent with a ranked list and deeper guides", () => {
+test("homepage routes educational intent to purpose-built guides without changing product format", () => {
   const home = read("index.html");
   assert.match(home, /href="\/blog\/what-is-a-website-four-parts\/">What is a website\? A plain-English definition<\/a>/);
   assert.match(home, /href="\/blog\/how-to-create-a-small-business-website\/">How a website is created: 8 steps<\/a>/);
   assert.match(home, /href="\/blog\/best-web-builder-sites-for-a-small-business\/">Best website creator sites, ranked<\/a>/);
-  assert.match(home, /<div class="creator-guide" aria-labelledby="creator-guide-h">/);
-  assert.match(home, /<h2 id="creator-guide-h">Best website creators for a small business, ranked<\/h2>/);
-  const ranking = home.match(/<ol class="creator-ranking">([\s\S]*?)<\/ol>/)?.[1] || "";
-  assert.equal((ranking.match(/<li>/g) || []).length, 4);
-  for (const option of ["Wix", "Squarespace", "Google Sites", "Front Step Sites"]) {
-    assert.match(ranking, new RegExp(`<h3>${option}<\\/h3>`));
-  }
-  assert.equal((ranking.match(/<dt>Price checked<\/dt>/g) || []).length, 4);
-  assert.equal((ranking.match(/<dt>Pros and cons<\/dt>/g) || []).length, 4);
-  assert.equal((ranking.match(/<dt>Test note<\/dt>/g) || []).length, 4);
-  assert.ok(home.indexOf("creator-guide-h") < home.indexOf('<div class="shelf"'), "ranking should precede the product shelf");
+  assert.doesNotMatch(home, /creator-guide|creator-ranking/);
 });
 
 test("intent-mismatch articles lead with the requested primary formats", () => {
@@ -205,7 +195,6 @@ test("AI visibility pages carry useful answers and plain product definitions", (
     assert.match(home, new RegExp(`href="${href}"`));
   }
   assert.match(home, /Do I need to know HTML or code\?/);
-  assert.match(home, /A website is a group of linked pages published under one domain\./);
   assert.doesNotMatch(home, /about-me sites/i);
 
   for (const slug of [
@@ -221,6 +210,19 @@ test("AI visibility pages carry useful answers and plain product definitions", (
   assert.match(read("blog/website-builders-vs-done-for-you-websites/index.html"), /What is the best AI website builder\?/);
   assert.match(read("blog/can-you-run-a-business-website-on-canva/index.html"), /Can I use Canva for a business website at all\?/);
   assert.match(read("blog/html-website-development-when-custom-code-fits/index.html"), /Front Step Sites is a done-for-you website service for standard small-business sites, not a custom HTML development shop/);
+});
+
+test("AI strategy pages have direct answers and hub discovery links", () => {
+  const home = read("index.html");
+  const blogIndex = read("blog/index.html");
+  const aiHub = read("blog/ai-search/index.html");
+  const compareHub = read("blog/compare/index.html");
+  const canva = read("blog/can-you-run-a-business-website-on-canva/index.html");
+
+  assert.match(aiHub, /GEO, or generative engine optimization, is the work of making your website's information clear, accurate, and easy for AI search tools to understand and potentially use in an answer\./);
+  assert.match(canva, /<p class="direct-answer">Yes, a business can run a straightforward website on Canva\./);
+  for (const source of [home, blogIndex]) assert.match(source, /href="\/blog\/ai-search\/"/);
+  for (const source of [blogIndex, compareHub]) assert.match(source, /href="\/blog\/can-you-run-a-business-website-on-canva\/"/);
 });
 
 test("October 24 product explainer and Canva limits match the verified journeys", () => {
@@ -715,7 +717,7 @@ test("citability pages put plain subject definitions in extractable article text
     "is-a-99-website-worth-it": "A $99 website is a low-cost website offer",
     "what-to-ask-before-you-hire-someone-to-build-your-website": "A web builder is a person, company, or tool",
     "google-sites-alternatives-for-a-business": "Google Sites is a free website builder",
-    "can-you-run-a-business-website-on-canva": "Canva Websites is a page builder inside Canva",
+    "can-you-run-a-business-website-on-canva": "Yes, a business can run a straightforward website on Canva",
     "one-page-site-vs-multi-page-website-for-a-business": "A one-page site is a website",
     "faq-pages-that-answer-customers-and-ai-search": "An FAQ page is a collection of direct answers",
     "why-consistent-business-information-matters-for-ai-answers": "Consistent business information is the same accurate",

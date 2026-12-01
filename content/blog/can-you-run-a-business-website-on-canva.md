@@ -4,7 +4,7 @@ description: "Canva supports multipage websites. Use this checklist to decide wh
 slug: "can-you-run-a-business-website-on-canva"
 cluster: "compare"
 answer: "Yes. Canva supports multipage websites, so needing service, about and contact pages does not rule it out. Before choosing it, test your domain, customer enquiry path and ongoing updates in the plan you intend to use. The decision is whether you want to maintain the site yourself or pay a service to do that work."
-lead: "Canva Websites is a page builder inside Canva with one-page and multipage website templates."
+lead: "Yes, a business can run a straightforward website on Canva. Canva Websites supports one-page and multipage sites, but the owner still needs to write, publish, test, and maintain the site."
 published: "2026-10-03"
 updated: "2026-10-27"
 image: "/assets/blog/can-you-run-a-business-website-on-canva-cover.svg"
