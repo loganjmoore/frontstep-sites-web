@@ -5,11 +5,17 @@ slug: website-plumbing
 cluster: trades/plumbing
 answer: "A plumber website needs a working call button, clear service hours, the towns you cover, and plain descriptions of the jobs you take. Put those details before company history or decoration. Add real job photos, honest pricing guidance, and a short request form so customers can decide whether you are the right plumber to call."
 published: 2026-09-26
-updated: 2026-10-24
+updated: 2026-12-01
 launchCtaInBody: true
 ---
 
 {{plumber-example-walkthrough}}
+
+## Support the website with your Google profile and reviews
+
+This plumbing example covers a fictional first screen, service navigation, service-area handling, a sample phone route, and a form that sends and stores nothing. It does not represent a customer, endorsement, published site, booking system, or business result.
+
+After the website facts are accurate, use the [Google Business Profile checklist for plumbers](/blog/plumbing-google-business-profile/) to match the business details customers see in search. Then follow the [Google review-request guide](/blog/how-to-get-customers-to-leave-reviews-on-google-without-being-pushy/) to ask every eligible customer at a consistent completed-service milestone without selecting only people expected to be positive.
 
 What does your plumbing website need so someone with a leaking water heater actually calls you? Start with your phone number, availability, service area, and the problems you fix. A customer should be able to find those answers before reading your company story or scrolling through job photos.
 

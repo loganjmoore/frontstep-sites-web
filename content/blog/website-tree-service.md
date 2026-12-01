@@ -6,12 +6,18 @@ cluster: "trades/tree-service"
 resourceTool: "starter"
 launchCtaInBody: "true"
 answer: "A tree service website should separate urgent damage calls from planned pruning, removal, and stump work. Show your service area, real projects, and verifiable qualifications, then explain assessment, access, and cleanup. Make the phone number easy to use and avoid promising an arrival time, diagnosis, or removal price before you understand the job."
-updated: "2026-10-13"
+updated: "2026-12-01"
 ---
 
 ## What a tree service website needs before launch
 
 The starter above is a fictional/private preview, not a customer example. Enter a made-up business or your own facts and real services. It creates a preview and downloadable file on this device; it does not publish a site, change an account, send the form data, or intentionally persist the answers. Your browser may restore form values on refresh as normal page state.
+
+## Connect the example to local search
+
+This tree service example is a fixed, fictional starter for a first screen, service list, service area, phone or email route, and downloadable HTML preview. It does not represent a customer, endorsement, published site, contact-form delivery, booking, payment, hosting, or business result.
+
+Use the [tree service local SEO checklist](/blog/tree-service-local-seo-checklist/) to align the site with the real services and areas you cover, then use the [tree service Google Business Profile guide](/blog/tree-service-google-business-profile/) to keep hours, contact details, categories, and project evidence accurate.
 
 | Page or proof | Business facts the owner supplies | Customer action to test |
 | --- | --- | --- |
