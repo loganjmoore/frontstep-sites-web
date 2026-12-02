@@ -6,11 +6,13 @@ cluster: "guides"
 lead: "Website hosting and maintenance costs can be one bill or several, depending on who keeps the site online and who handles changes. Front Step Sites charges $99 a year for its Launch plan, including the domain, hosting, SSL, renewals, and four accepted coherent marketing updates per Central calendar month."
 answer: "Compare website hosting and maintenance costs by the full scope rather than the hosting line alone. Front Step Sites' $99-a-year Launch plan includes the domain, hosting, SSL, renewals, and four accepted coherent marketing updates per Central calendar month, with no setup fee."
 published: "2026-10-13"
-updated: "2026-10-13"
+updated: "2026-12-01"
 author: "Logan Moore"
 image: "/assets/blog/website-hosting-and-maintenance-what-99-covers-cover.svg"
 imageAlt: "Website hosting and maintenance cost breakdown showing a $99 yearly plan split across domain, hosting and SSL, and routine changes"
 ---
+
+**Website hosting and maintenance** means keeping a website available online and handling the agreed checks, renewals, fixes, and content changes that keep it current.
 
 Website hosting and maintenance costs can show up as one managed subscription or as separate bills for hosting, a domain, software care, and edits. Front Step Sites charges $99 a year for its Launch plan, including the domain, hosting, SSL, renewals, and four accepted coherent marketing updates per Central calendar month. Compare a quote only after you know which jobs it covers.
 
