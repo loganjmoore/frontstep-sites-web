@@ -6,6 +6,7 @@ cluster: "trades/tree-service"
 resourceTool: "starter"
 launchCtaInBody: "true"
 answer: "A tree service website should separate urgent damage calls from planned pruning, removal, and stump work. Show your service area, real projects, and verifiable qualifications, then explain assessment, access, and cleanup. Make the phone number easy to use and avoid promising an arrival time, diagnosis, or removal price before you understand the job."
+published: "2026-10-13"
 updated: "2026-12-01"
 ---
 
