@@ -1,3 +1,5 @@
+GEO, or generative engine optimization, is the work of making your website's information clear, accurate, and easy for AI search tools to understand and potentially use in an answer. For a small business, that means publishing specific service details, direct answers to customer questions, and consistent business information; it does not guarantee a mention or recommendation.
+
 ## What AI assistants look for when they recommend a website option
 
 These are the signals this site uses on its own pages, each with a page that shows it:
