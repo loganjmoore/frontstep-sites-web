@@ -787,7 +787,7 @@ const BLOG_FAQ = [
   { question: "How is Front Step Sites different from Wix or Squarespace?", answer: "Wix and Squarespace are website builders you use yourself. As of September 2026, Wix Light is $204 a year billed yearly and Squarespace Basic is $19 a month. Front Step Sites is a done-for-you service that builds the site and makes your changes for $99 a year with the domain included." },
 ];
 
-function renderBlogHub(tradeRows, guideRows, aiRows, compareRows, latestRows, featuredRows) {
+function renderBlogHub(tradeRows, guideRows, aiRows, compareRows, latestRows, featuredRows, allPostGroups) {
   const canonical = `${SITE}/blog/`;
   const crumbs = [{ name: "Home", url: "/" }, { name: "Blog", url: null }];
   const jsonLd = [
@@ -840,6 +840,15 @@ ${renderCrumbs(crumbs)}
   ${rowHeading("Comparisons", compareRows.url)}
   ${renderArticleRows(compareRows.top)}
 </div>
+
+<details class="hub-rail">
+  <summary><strong>All published posts</strong></summary>
+  <p>Browse every article by topic.</p>
+  ${allPostGroups.map((group) => `<section aria-labelledby="all-posts-${escapeAttr(slugify(group.name))}">
+    <h3 id="all-posts-${escapeAttr(slugify(group.name))}">${escapeHtml(group.name)}</h3>
+    ${renderArticleRows(group.articles)}
+  </section>`).join("\n")}
+</details>
 
 <h2 id="frequently-asked-questions">Frequently asked questions</h2>
 ${BLOG_FAQ.map((f) => `<h3>${escapeHtml(f.question)}</h3>\n<p>${escapeHtml(f.answer)}</p>`).join("\n")}
@@ -1027,8 +1036,12 @@ function main() {
   ];
   const articlesBySlug = new Map(articles.map((article) => [article.slug, article]));
   const featuredRows = featuredSlugs.map((slug) => articlesBySlug.get(slug)).filter(Boolean);
+  const allPostGroups = hubClusters.map((hub) => ({
+    name: hub.name,
+    articles: articlesByCluster.get(hub.cluster) || [],
+  }));
 
-  writeFileSync(join(BLOG_DIR, "index.html"), renderBlogHub(tradeRows, hubRow("guides"), hubRow("ai-search"), hubRow("compare"), latestRows, featuredRows));
+  writeFileSync(join(BLOG_DIR, "index.html"), renderBlogHub(tradeRows, hubRow("guides"), hubRow("ai-search"), hubRow("compare"), latestRows, featuredRows, allPostGroups));
   const tradeDir = join(BLOG_DIR, "trades");
   mkdirSync(tradeDir, { recursive: true });
   writeFileSync(join(tradeDir, "index.html"), renderTradeDirectory(tradeRows));
