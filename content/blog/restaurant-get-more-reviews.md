@@ -1,14 +1,35 @@
 ---
-title: "How Restaurants Can Get More Google Reviews"
-description: "A policy-safe restaurant review routine for dine-in, takeout, and catering, with Google review links, QR codes, request wording, and reply steps."
+title: "How to Leave—and Earn—Google Reviews for a Restaurant"
+description: "Follow phone and computer steps to leave a Google restaurant review, then use a policy-safe owner routine to earn honest reviews."
 slug: "restaurant-get-more-reviews"
 cluster: "trades/restaurant"
 answer: "Invite restaurant guests to leave an honest Google review after they have experienced the meal and service. Use a small receipt message, a review link, or a brief invitation that does not pressure diners. Include dine-in and takeout guests fairly, avoid rewards or rating requests, and respond to feedback without exposing private booking or order details."
 published: "2026-09-26"
-updated: "2026-10-21"
+updated: "2026-12-04"
 mobileWideTable: "true"
 tableRegionLabel: "Restaurant review channels and shift routine"
 ---
+
+## How a guest leaves a Google review for a restaurant
+
+Google's interface labels can change. A guest should review only a real experience, in their own words. A restaurant should not dictate the sentiment, request a particular rating, or offer an incentive.
+
+### On a phone in Google Maps
+
+1. Open the Google Maps app and sign in to a Google Account.
+2. Search for the restaurant and choose the correct location.
+3. Tap the restaurant's name or address, then tap **Reviews**.
+4. In the **Rate & Review** area, tap the stars that match the experience.
+5. Add a truthful description or other details the guest chooses to share, then use the on-screen control to publish it.
+
+### On a computer in Google Maps
+
+1. Sign in to Google Maps and search for the restaurant.
+2. Choose the correct location and scroll the information panel.
+3. Select **Write a review**.
+4. Choose the stars that match the experience, add an optional truthful description, and use the on-screen control to publish it.
+
+Restaurant owners can place their own Google-provided review link on a receipt, follow-up message, or website after the experience. A Google-provided QR code can go on a receipt or clearly labeled table card; keep it separate from menu and payment codes, and test that it opens the correct location.
 
 ## Set up your Google review link and QR code
 
@@ -124,6 +145,10 @@ Let guests decide which details they want to share. Staff recognition can be han
 ### Can we ask takeout customers as well as dine-in guests?
 
 Yes, both have experiences they may choose to describe. Give takeout customers an invitation they can use after eating rather than asking them to judge the meal while collecting it.
+
+### Does someone need a Gmail address to leave a Google review?
+
+No. The reviewer must be signed in to a Google Account, but Google says that account can be created with a non-Gmail email address.
 
 ## The short version
 

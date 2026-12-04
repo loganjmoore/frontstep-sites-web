@@ -124,6 +124,7 @@ function parseBlocks(md) {
     if (line.trim() === "{{plumber-example-walkthrough}}") { blocks.push({ type: "plumberExampleWalkthrough" }); i++; continue; }
     if (line.trim() === "{{plumber-profile-readiness}}") { blocks.push({ type: "plumberProfileReadiness" }); i++; continue; }
     if (line.trim() === "{{launch-cta}}") { blocks.push({ type: "launchCta" }); i++; continue; }
+    if (line.trim() === "{{domain-control-check}}") { blocks.push({ type: "domainControlCheck" }); i++; continue; }
     if (/^-\s+/.test(line)) {
       const items = [];
       while (i < lines.length && /^-\s+/.test(lines[i])) { items.push(lines[i].replace(/^-\s+/, "").trim()); i++; }
@@ -241,6 +242,8 @@ function renderMarkdown(body, ctx) {
       html += `${renderPlumberExampleWalkthrough()}\n`;
     } else if (block.type === "launchCta") {
       html += `${renderLaunchCta(ctx.launchCtaLabel)}\n`;
+    } else if (block.type === "domainControlCheck") {
+      html += `${renderDomainControlCheck()}\n`;
     }
   }
   flushFaq();
@@ -272,6 +275,57 @@ function renderLaunchCta(label = START_LABEL) {
   <p>${START_EXPECTATION}</p>
 </aside>`;
 }
+
+function renderDomainControlCheck() {
+  return `<section class="domain-control-check" id="domain-control-check" aria-labelledby="domain-control-check-title">
+  <h2 id="domain-control-check-title">Domain control check</h2>
+  <p>Confirm the items you can verify today. Do not enter a domain name, password, contact detail, or authorization code.</p>
+  <fieldset>
+    <legend>Which controls can your business confirm?</legend>
+    <label><input type="checkbox" name="domain-control" value="registrant"> The correct business or owner is listed as the registrant</label>
+    <label><input type="checkbox" name="domain-control" value="login"> The business has an independent registrar login</label>
+    <label><input type="checkbox" name="domain-control" value="recovery"> The recovery method is controlled by the business</label>
+    <label><input type="checkbox" name="domain-control" value="renewal"> Renewal responsibility is documented</label>
+  </fieldset>
+  <div class="domain-control-result" id="domain-control-result" role="status" aria-live="polite" aria-atomic="true">
+    <p><strong>0 of 4 confirmed: Access is incomplete.</strong></p>
+    <p>Work through the <a href="/blog/how-to-move-a-domain-to-a-new-provider/">domain-transfer guide</a> before changing or canceling services.</p>
+  </div>
+  <p class="domain-control-privacy">Your selections stay only in this browser page. They are not stored or transmitted, and refreshing the page resets every checkbox.</p>
+  <noscript><p>The checklist works without JavaScript as a review list. The live result count needs JavaScript; nothing is sent or saved.</p></noscript>
+  </section>`;
+}
+
+const DOMAIN_CONTROL_CSS = `.domain-control-check{margin:0 0 1.9rem;padding:1rem 0 1.2rem;border-block:2px solid var(--ink)}
+.domain-control-check>h2{margin:0 0 .5rem}
+.domain-control-check fieldset{border:0;margin:1rem 0;padding:0}
+.domain-control-check legend{font-weight:800;margin-bottom:.55rem}
+.domain-control-check label{display:grid;grid-template-columns:1.25rem minmax(0,1fr);align-items:start;gap:.65rem;padding:.55rem 0;border-bottom:1px solid var(--line);cursor:pointer}
+.domain-control-check input{width:1.15rem;height:1.15rem;margin-top:.22rem;accent-color:var(--ink)}
+.domain-control-result{background:var(--yellow);padding:.8rem 1rem;margin-top:1rem}
+.domain-control-result p{margin:.25rem 0}
+.domain-control-privacy{color:var(--ink-2);font-size:.92rem}`;
+
+const DOMAIN_CONTROL_SCRIPT = `<script>
+(function () {
+  var check = document.getElementById("domain-control-check");
+  var result = document.getElementById("domain-control-result");
+  if (!check || !result) return;
+  var boxes = check.querySelectorAll('input[name="domain-control"]');
+  function update() {
+    var count = check.querySelectorAll('input[name="domain-control"]:checked').length;
+    if (count === 4) {
+      result.innerHTML = '<p><strong>4 of 4 confirmed: Core domain control is documented.</strong></p><p>Keep the details current. If you want Front Step Sites to manage your website, <a href="${START_URL}">Start Launch</a>.</p>';
+    } else if (count >= 2) {
+      result.innerHTML = '<p><strong>' + count + ' of 4 confirmed: Some access is incomplete.</strong></p><p>Use the <a href="/blog/how-to-move-a-domain-to-a-new-provider/">domain-transfer guide</a> to close the remaining gaps before a move.</p>';
+    } else {
+      result.innerHTML = '<p><strong>' + count + ' of 4 confirmed: Access is incomplete.</strong></p><p>Work through the <a href="/blog/how-to-move-a-domain-to-a-new-provider/">domain-transfer guide</a> before changing or canceling services.</p>';
+    }
+  }
+  for (var i = 0; i < boxes.length; i++) boxes[i].addEventListener("change", update);
+  update();
+})();
+</script>`;
 
 function renderTradeExampleWalkthrough() {
   return `<section class="trade-examples" aria-labelledby="trade-examples-title">
@@ -459,7 +513,7 @@ ${ogImage ? `<meta property="og:image" content="${escapeAttr(ogImage)}">\n` : ""
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="${fontHref}" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="${fontHref}" rel="stylesheet"></noscript>
-<style>${READ_CSS}${bodyHtml.includes("readable-table") ? ".doc .readable-table table{min-width:40rem}.doc .readable-table th,.doc .readable-table td{overflow-wrap:anywhere}" : ""}${bodyHtml.includes("mobile-wide-table") ? "@media(max-width:600px){.doc .mobile-wide-table table{min-width:44rem}}" : ""}${(bodyHtml.includes('id="site-plan-builder"') || bodyHtml.includes('data-website-resource=')) ? SITE_PLAN_CSS : ""}${bodyHtml.includes("data-website-resource=") ? RESOURCE_CSS : ""}${hasTradeExamples ? TRADE_EXAMPLES_CSS : ""}${bodyHtml.includes('id="plumber-profile-check"') ? PROFILE_CHECK_CSS : ""}${bodyHtml.includes('class="cleaning-example"') ? CLEANING_EXAMPLE_CSS : ""}</style>
+<style>${READ_CSS}${bodyHtml.includes("readable-table") ? ".doc .readable-table table{min-width:40rem}.doc .readable-table th,.doc .readable-table td{overflow-wrap:anywhere}" : ""}${bodyHtml.includes("mobile-wide-table") ? "@media(max-width:600px){.doc .mobile-wide-table table{min-width:44rem}}" : ""}${(bodyHtml.includes('id="site-plan-builder"') || bodyHtml.includes('data-website-resource=')) ? SITE_PLAN_CSS : ""}${bodyHtml.includes("data-website-resource=") ? RESOURCE_CSS : ""}${hasTradeExamples ? TRADE_EXAMPLES_CSS : ""}${bodyHtml.includes('id="plumber-profile-check"') ? PROFILE_CHECK_CSS : ""}${bodyHtml.includes('class="cleaning-example"') ? CLEANING_EXAMPLE_CSS : ""}${bodyHtml.includes('id="domain-control-check"') ? DOMAIN_CONTROL_CSS : ""}</style>
 ${jsonLd.map(jsonLdScript).join("\n")}
 <script defer src="/analytics-consent.js"></script>
 <script defer src="/posthog-web.js"></script>
@@ -503,7 +557,7 @@ ${bodyHtml}
   }
 })();
 </script>` : ""}
-${bodyHtml.includes("data-website-resource=") ? `<script type="module" src="/assets/website-resources.mjs"></script>\n` : ""}</body>
+${bodyHtml.includes('id="domain-control-check"') ? `${DOMAIN_CONTROL_SCRIPT}\n` : ""}${bodyHtml.includes("data-website-resource=") ? `<script type="module" src="/assets/website-resources.mjs"></script>\n` : ""}</body>
 </html>
 `;
 }
@@ -822,13 +876,13 @@ function main() {
 
   for (const file of files) {
     const raw = readFileSync(join(CONTENT_DIR, file), "utf8");
-    if (raw.includes("\u2014")) {
-      skipped.push({ file, reason: "contains an em dash (U+2014)" });
-      continue;
-    }
     const { data, body, error } = parseFrontMatter(raw);
     if (error) {
       skipped.push({ file, reason: error });
+      continue;
+    }
+    if (body.includes("\u2014")) {
+      skipped.push({ file, reason: "body contains an em dash (U+2014)" });
       continue;
     }
     parsedArticles.push({ file, data, body });
