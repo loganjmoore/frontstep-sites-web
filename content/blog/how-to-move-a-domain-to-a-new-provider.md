@@ -1,6 +1,6 @@
 ---
 title: "How to move a domain to a new provider"
-description: "Move your business domain with a clear plan for account access, transfer codes, locks, DNS, email, and website checks before canceling your old services."
+description: "Learn whether you need a new domain owner or a new provider, then move registrars while protecting website and email DNS."
 slug: "how-to-move-a-domain-to-a-new-provider"
 cluster: "guides"
 answer: "To move a domain to a new registrar, confirm access and transfer eligibility, protect the existing website and email settings, unlock the domain, and use its authorization code at the new provider. A domain transfer does not move website files or mailboxes. Keep old services active until you have verified the transfer and every service that depends on the domain."
@@ -8,7 +8,7 @@ lead: Front Step Sites is a done-for-you website service for small businesses in
 mobileWideTable: "true"
 launchCtaInBody: "true"
 published: "2026-09-26"
-updated: "2026-10-31"
+updated: "2026-12-04"
 ---
 
 ## What moves and what does not
@@ -21,6 +21,16 @@ updated: "2026-10-31"
 | Email and mailboxes | Does not copy messages, mailboxes, aliases, or email settings | Preserve mail DNS and make mailbox backups or a migration plan when the email provider is changing |
 | Booking or portal subdomains | Does not move the service behind a subdomain | Preserve each subdomain's DNS record and confirm the destination service still works |
 | Old subscriptions | Does not cancel registrar, hosting, email, DNS, security, or support subscriptions | Cancel only after every dependent website, mailbox, form, and subdomain passes |
+
+## New owner or new registrar? Choose the right transfer
+
+| Change | What changes | Who confirms the procedure | Website and email DNS |
+|---|---|---|---|
+| Registrant change | The person or business holding the registration rights changes | The current registrar | Should normally be preserved, but confirm before approving the change |
+| Same-registrar account move | Control moves between accounts at the same registrar; ask whether the registrant details also change | The current registrar | Should normally be preserved, but confirm the account move does not alter DNS service or nameservers |
+| Registrar transfer | Registration management moves to a different registrar; this does not by itself change the registrant | The current and destination registrars | Should normally be preserved, but both providers must confirm the nameserver and DNS arrangement |
+
+If the person or business that should hold the registration is changing, contact the current registrar for its registrant-change or account-move process. If only the registrar is changing, continue with the preflight below.
 
 ## Domain transfer preflight checklist
 
@@ -135,6 +145,14 @@ A registrar transfer lock does not necessarily prevent a website move. Ask wheth
 ### Does transferring the domain give me a new website?
 
 No, the transfer changes who manages the domain registration. Website content, hosting, and any redesign need their own arrangements. Confirm exactly what the new provider is delivering.
+
+### Does transferring a domain to a new registrar change its owner?
+
+No. A registrar transfer changes the company that manages the registration; it does not by itself change the registrant. If the person or business holding the registration rights also needs to change, ask the current registrar which separate process applies.
+
+### Can I give a domain to a new owner without moving registrars?
+
+Often, yes, through the registrar's registrant-change or same-registrar account-move process. The current registrar must confirm which procedure applies and whether the registrant details, account, DNS service, or nameservers will change.
 
 ## The short version
 

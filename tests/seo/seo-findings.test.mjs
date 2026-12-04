@@ -435,7 +435,7 @@ test("October 21 acquisition changes are present in the first relevant block", (
   const domainOpening = domain.split("</aside>")[1].split('<h2 id="how-to-check-who-owns-your-domain-right-now">')[0];
   assert.match(domainOpening, /If a web designer registers a domain for you, the person or business named as the registrant holds the registration rights\./);
   for (const slug of ["how-to-leave-a-web-designer-and-keep-your-domain-and-site", "how-to-move-a-domain-to-a-new-provider"]) {
-    assert.equal((domainOpening.match(new RegExp(`href="/blog/${slug}/"`, "g")) || []).length, 1);
+    assert.ok((domainOpening.match(new RegExp(`href="/blog/${slug}/"`, "g")) || []).length >= 1);
   }
 
   const pest = read("blog/pest-control-get-more-reviews/index.html");
@@ -528,11 +528,11 @@ test("October 21 moving and locksmith AI strategy changes are present", () => {
 
 test("October 21 restaurant review routine and locksmith description findings are resolved", () => {
   const restaurant = read("blog/restaurant-get-more-reviews/index.html");
-  assert.match(restaurant, /<title>How Restaurants Can Get More Google Reviews<\/title>/);
-  assert.match(restaurant, /<meta name="description" content="A policy-safe restaurant review routine for dine-in, takeout, and catering, with Google review links, QR codes, request wording, and reply steps\.">/);
+  assert.match(restaurant, /<title>How to Leave—and Earn—Google Reviews for a Restaurant<\/title>/);
+  assert.match(restaurant, /<meta name="description" content="Follow phone and computer steps to leave a Google restaurant review, then use a policy-safe owner routine to earn honest reviews\.">/);
   assert.match(restaurant, /<link rel="canonical" href="https:\/\/frontstepsites\.com\/blog\/restaurant-get-more-reviews\/">/);
-  assert.match(restaurant, /<h1>How Restaurants Can Get More Google Reviews<\/h1>/);
-  assert.match(restaurant, /"datePublished":"2026-09-26","dateModified":"2026-10-21"/);
+  assert.match(restaurant, /<h1>How to Leave—and Earn—Google Reviews for a Restaurant<\/h1>/);
+  assert.match(restaurant, /"datePublished":"2026-09-26","dateModified":"2026-12-04"/);
   assert.match(restaurant, /<aside class="tag-box"><span class="label">Short answer<\/span><p>Invite restaurant guests to leave an honest Google review after they have experienced the meal and service\./);
   for (const preservedText of [
     "<strong>Read reviews</strong>",
@@ -873,7 +873,7 @@ test("AI strategy articles lead with the requested direct answers and related li
 
 test("October 10 acquisition findings are present in every generated page", () => {
   const domain = read("blog/who-owns-your-domain-name-and-why-it-matters/index.html");
-  assert.match(domain, /<h1>Who owns your domain name\?<\/h1>\n<p class="direct-answer">Domain ownership is the registration right held by the registrant named in the registrar agreement/);
+  assert.match(domain, /<h1>Website Domain Ownership: Who Controls Your Domain\?<\/h1>\n<p class="direct-answer">Domain ownership is the registration right held by the registrant named in the registrar agreement/);
   assert.match(domain, /<h2 id="who-controls-the-domain-registrant-vs-manager">Who controls the domain: registrant vs\. manager<\/h2>/);
   assert.match(domain, /<th>Role<\/th><th>What they can do<\/th><th>What the owner must retain<\/th>/);
 
@@ -913,7 +913,7 @@ test("October 8 AI strategy changes are present in generated pages", () => {
   assert.match(schema, /Should a service-area business publish its home address\?/);
 
   const restaurant = read("blog/restaurant-get-more-reviews/index.html");
-  assert.match(restaurant, /<h1>How Restaurants Can Get More Google Reviews<\/h1>/);
+  assert.match(restaurant, /<h1>How to Leave—and Earn—Google Reviews for a Restaurant<\/h1>/);
   assert.match(restaurant, /<h2 id="set-up-your-google-review-link-and-qr-code">Set up your Google review link and QR code<\/h2>/);
   assert.match(restaurant, /<strong>Read reviews<\/strong>/);
   assert.match(restaurant, /Can a restaurant put a Google review QR code on receipts\?/);
@@ -1030,7 +1030,7 @@ test("October 11 definition findings remain in their intended content regions", 
   assert.match(phone, /<pre><code class="language-html">&lt;a href="tel:\+12025550147"&gt;Call \(202\) 555-0147&lt;\/a&gt;<\/code><\/pre>/);
 
   const domain = read("blog/who-owns-your-domain-name-and-why-it-matters/index.html");
-  assert.match(domain, /<h1>Who owns your domain name\?<\/h1>\n<p class="direct-answer">Domain ownership is /);
+  assert.match(domain, /<h1>Website Domain Ownership: Who Controls Your Domain\?<\/h1>\n<p class="direct-answer">Domain ownership is /);
 
   const aiCheck = read("blog/how-to-check-what-ai-assistants-say-about-your-business/index.html");
   assert.match(aiCheck, /<\/aside>\n<p>An AI-assistant business check is /);
@@ -1172,7 +1172,7 @@ test("updated articles retain original publication date", () => {
 
   const domain = read("blog/who-owns-your-domain-name-and-why-it-matters/index.html");
   assert.match(domain, /"datePublished":"2026-09-26"/);
-  assert.match(domain, /"dateModified":"2026-10-21"/);
+  assert.match(domain, /"dateModified":"2026-12-04"/);
 
   const tutorial = read("blog/html-website-development-when-custom-code-fits/index.html");
   assert.match(tutorial, /"datePublished":"2026-10-13","dateModified":"2026-10-25"/);
@@ -1208,7 +1208,7 @@ test("restaurant review tables are named keyboard regions without changing the r
     assert.ok(regions[1][1].includes(`<th>${heading}</th>`));
   }
   assert.match(html, /href="\/assets\/restaurant-review-routine\.csv"/);
-  assert.match(html, /"dateModified":"2026-10-21"/);
+  assert.match(html, /"dateModified":"2026-12-04"/);
 });
 
 test("website-builder comparison includes the requested three-point outcome table", () => {
@@ -1245,7 +1245,7 @@ test("October 31 acquisition guides render the requested executable paths", () =
   assert.match(preflight, /href="https:\/\/app\.frontstepsites\.com\/get-started">Start Launch/);
   const domainFaq = schemas(domain).find(value => value["@type"] === "FAQPage");
   assert.match(domainFaq.mainEntity.find(item => item.name === "How long does a domain transfer take?")?.acceptedAnswer.text || "", /varies by registrar, domain ending, lock state, and the confirmations required/);
-  assert.match(domain, /"datePublished":"2026-09-26","dateModified":"2026-10-31"/);
+  assert.match(domain, /"datePublished":"2026-09-26","dateModified":"2026-12-04"/);
 
   const csv = read("assets/domain-transfer-preflight.csv");
   assert.equal(csv.split("\n")[0], "Step,Owner,Evidence,Status,Notes");

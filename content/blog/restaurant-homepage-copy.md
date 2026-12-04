@@ -1,13 +1,39 @@
 ---
-title: "What to write on a restaurant homepage"
-description: "Write a restaurant homepage that helps diners choose with clear food descriptions, readable menus, service hours, reservation details, and pickup instructions."
+title: "Restaurant Page Description: Homepage Copy Examples"
+description: "Use a fill-in restaurant homepage description framework plus truthful fictional examples for lunch, neighborhood dinner, and reservation-led dining."
 slug: "restaurant-homepage-copy"
 cluster: "trades/restaurant"
 answer: "Your restaurant homepage should tell diners what you serve, where you are, when they can eat, and how to book or order. Put the menu and practical next steps ahead of a long origin story. Describe the real dining experience, explain group arrangements, and keep hours, prices, and booking instructions consistent with daily service."
-updated: "2026-09-26"
+published: "2026-09-26"
+updated: "2026-12-04"
 ---
 
 What should your restaurant homepage say before a visitor decides where to eat? Tell them what kind of meal to expect, where to find you, and how to arrange it. Your story matters, but a hungry customer should not have to read it before finding the menu or checking whether the kitchen is open.
+
+## A restaurant homepage description you can adapt
+
+**Fill-in formula:** "[Cuisine] in [location] for [service style]. Come for [signature detail you can verify]. [Real next action: view the menu, reserve a table, order pickup, call, or get directions]."
+
+### Fictional example: counter-service lunch
+
+This fictional example uses made-up details: "Bright noodle bowls and toasted sandwiches in [neighborhood] for a quick counter-service lunch. Choose from the current lunch menu, order at the counter, and collect your meal when it is ready. View today's menu and check the restaurant's real hours before you visit."
+
+### Fictional example: neighborhood dinner
+
+This fictional example uses made-up details: "A neighborhood dinner spot in [city] serving [cuisine] in a relaxed dining room. The menu centers on [real signature dish or cooking method], with the current food and drink choices listed online. See the dinner menu, then use the restaurant's actual contact or booking route to plan your visit."
+
+### Fictional example: reservation-led dining
+
+This fictional example uses made-up details: "Reservation-led [cuisine] dining in [location], with a paced evening menu built around [verified signature detail]. Review the current menu and service information before choosing a date. When you are ready, use the restaurant's real reservation link to request or confirm a table, according to its actual booking process."
+
+### Replace before publishing
+
+- Replace every bracketed placeholder with a verified restaurant detail.
+- Remove any service style, dish, or action the restaurant does not offer.
+- Make the final action link to the current menu, booking, order, phone, or directions route.
+- Recheck the copy whenever hours, menus, service, or booking procedures change.
+
+For the rest of the page, use the [restaurant website guide](/blog/website-restaurant/). When you want a managed site, [Start my restaurant website](https://app.frontstepsites.com/get-started).
 
 ## Lead with food, place, and the kind of visit
 
@@ -87,6 +113,10 @@ Use a short introduction that explains something meaningful about the food or ex
 ### Should I write that we accommodate all dietary needs?
 
 Only make claims the restaurant can actually support, and avoid blanket assurances. Explain available options accurately and invite a conversation about specific needs. Keep the wording aligned with what your staff can reliably explain.
+
+### How long should a restaurant homepage description be?
+
+There is no universal word count. Use enough clear copy to identify the food, place, service style, and real next action, then check that a diner can make the first-screen decision without reading a long story.
 
 ## The short version
 

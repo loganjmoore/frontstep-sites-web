@@ -1,13 +1,15 @@
 ---
-title: "Who owns your domain name?"
-description: "Find out who controls your business domain, how to check registration and account access, and what to fix before renewals or a website provider change."
+title: "Website Domain Ownership: Who Controls Your Domain?"
+description: "Learn registrant rights, registrar-account access, DNS control, and how to check each part of your website domain ownership."
 slug: "who-owns-your-domain-name-and-why-it-matters"
 cluster: "guides"
 answer: "Your business should be the domain registrant and have reliable control over the account that manages the registration. A web designer can handle the technical work without holding the domain in their own name. Check the registrant details, account access, recovery email, and renewal arrangements before you need to move the website."
 lead: "Domain ownership is the registration right held by the registrant named in the registrar agreement, while practical control also requires independent access to the registrar account and its recovery methods. Paying an invoice or having a designer manage DNS does not transfer ownership."
 published: "2026-09-26"
-updated: "2026-10-21"
+updated: "2026-12-04"
 ---
+
+{{domain-control-check}}
 
 If a web designer registers a domain for you, the person or business named as the registrant holds the registration rights. Your business should be the registrant and control the registrar account and recovery methods, even when the designer handles setup. Before ending the relationship, follow the [leaving a web designer checklist](/blog/how-to-leave-a-web-designer-and-keep-your-domain-and-site/); if the registration also needs a new registrar, use the [domain move guide](/blog/how-to-move-a-domain-to-a-new-provider/).
 
@@ -118,6 +120,10 @@ That is generally the goal, but verify your account control and provider terms f
 ### Should my designer have access to the domain?
 
 They may need appropriate access to do agreed technical work. Keep business control and recovery arrangements clear so their assistance does not become your only route to the account.
+
+### Can a web designer manage DNS without owning my domain?
+
+Yes. A web designer can use delegated technical access to manage DNS while the registrant keeps the registration rights. Keep the business's registrar login, recovery methods, and authority to remove that delegated access separate from the designer's working access.
 
 ## The short version
 
