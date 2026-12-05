@@ -1324,6 +1324,31 @@ test("trade directory exposes the same real hubs to readers, structured data and
   assert.match(read("blog/trade-business-website-examples-8-sections-in-order/index.html"), /href="\/blog\/trade-website-example-tree-service-five-sections\/"/);
 });
 
+test("blog and trade indexes expose every published page with plain HTML anchors", () => {
+  const blogIndex = read("blog/index.html");
+  const tradeIndex = read("blog/trades/index.html");
+  const home = read("index.html");
+  const sourceFiles = readdirSync(new URL("../../content/blog/", import.meta.url))
+    .filter((name) => name.endsWith(".md"));
+  const publishedSlugs = sourceFiles.map((name) => {
+    const source = read(`content/blog/${name}`);
+    return source.match(/^slug:\s*["']?([^"'\n]+)["']?\s*$/m)?.[1];
+  }).filter(Boolean);
+  const tradeHubs = readdirSync(new URL("../../blog/trades/", import.meta.url), { withFileTypes: true })
+    .filter((entry) => entry.isDirectory())
+    .map((entry) => entry.name);
+
+  assert.match(home, /<a class="hide-sm" href="\/blog\/">Blog<\/a>/);
+  for (const slug of publishedSlugs) {
+    assert.match(blogIndex, new RegExp(`<a href="/blog/${slug}/">`), `missing article ${slug}`);
+  }
+  for (const trade of tradeHubs) {
+    const anchor = `<a href="/blog/trades/${trade}/">`;
+    assert.match(blogIndex, new RegExp(anchor), `blog index missing trade ${trade}`);
+    assert.match(tradeIndex, new RegExp(anchor), `trade index missing trade ${trade}`);
+  }
+});
+
 test("November 1 indexing targets are directly discoverable and the Google Sites guide states its limits", () => {
   const blogIndex = read("blog/index.html");
   const cleaningHub = read("blog/trades/cleaning/index.html");
