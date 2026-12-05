@@ -787,7 +787,7 @@ const BLOG_FAQ = [
   { question: "How is Front Step Sites different from Wix or Squarespace?", answer: "Wix and Squarespace are website builders you use yourself. As of September 2026, Wix Light is $204 a year billed yearly and Squarespace Basic is $19 a month. Front Step Sites is a done-for-you service that builds the site and makes your changes for $99 a year with the domain included." },
 ];
 
-function renderBlogHub(tradeRows, guideRows, aiRows, compareRows, latestRows, featuredRows) {
+function renderBlogHub(tradeRows, guideRows, aiRows, compareRows, latestRows, featuredRows, allArticles) {
   const canonical = `${SITE}/blog/`;
   const crumbs = [{ name: "Home", url: "/" }, { name: "Blog", url: null }];
   const jsonLd = [
@@ -803,6 +803,19 @@ function renderBlogHub(tradeRows, guideRows, aiRows, compareRows, latestRows, fe
     rows.length
       ? `<ul class="hub-list">${rows.map((r) => `<li><a href="/blog/${r.slug}/">${escapeHtml(r.title)}</a></li>`).join("")}</ul>`
       : `<p class="updated">Coming soon.</p>`;
+
+  const alreadyLinkedSlugs = new Set([
+    ...featuredRows,
+    ...latestRows,
+    ...guideRows.top,
+    ...aiRows.top,
+    ...compareRows.top,
+  ].map((article) => article.slug));
+  for (const row of tradeRows) {
+    const guideSlug = row.guide?.match(/^\/blog\/([^/]+)\/$/)?.[1];
+    if (guideSlug) alreadyLinkedSlugs.add(guideSlug);
+  }
+  const remainingArticles = allArticles.filter((article) => !alreadyLinkedSlugs.has(article.slug));
 
   const rowHeading = (name, url) => (url ? `<h2><a href="${escapeAttr(url)}">${escapeHtml(name)}</a></h2>` : `<h2>${escapeHtml(name)}</h2>`);
 
@@ -839,6 +852,12 @@ ${renderCrumbs(crumbs)}
 <div class="hub-rail">
   ${rowHeading("Comparisons", compareRows.url)}
   ${renderArticleRows(compareRows.top)}
+</div>
+
+<div class="hub-rail">
+  <h2>More posts</h2>
+  <p>Every other published Front Step Sites article, in one place.</p>
+  ${renderArticleRows(remainingArticles)}
 </div>
 
 <h2 id="frequently-asked-questions">Frequently asked questions</h2>
@@ -1028,7 +1047,7 @@ function main() {
   const articlesBySlug = new Map(articles.map((article) => [article.slug, article]));
   const featuredRows = featuredSlugs.map((slug) => articlesBySlug.get(slug)).filter(Boolean);
 
-  writeFileSync(join(BLOG_DIR, "index.html"), renderBlogHub(tradeRows, hubRow("guides"), hubRow("ai-search"), hubRow("compare"), latestRows, featuredRows));
+  writeFileSync(join(BLOG_DIR, "index.html"), renderBlogHub(tradeRows, hubRow("guides"), hubRow("ai-search"), hubRow("compare"), latestRows, featuredRows, articles));
   const tradeDir = join(BLOG_DIR, "trades");
   mkdirSync(tradeDir, { recursive: true });
   writeFileSync(join(tradeDir, "index.html"), renderTradeDirectory(tradeRows));
