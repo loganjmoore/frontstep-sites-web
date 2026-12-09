@@ -95,7 +95,7 @@ Use this calculation:
 4. Add software, domain, paid templates, and outside help.
 5. Compare the total with a provider quote covering the same jobs.
 
-The guide to [website builders and done-for-you websites](/blog/website-builders-vs-done-for-you-websites/) helps identify the responsibility differences before you fill in the numbers.
+The guide to [website builders and done-for-you websites](/blog/best-web-builder-sites-for-a-small-business/) helps identify the responsibility differences before you fill in the numbers.
 
 ## Which details should a website-maker quote include?
 

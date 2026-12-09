@@ -69,7 +69,7 @@ Do not judge the choice only by the initial cash expense. Count the time spent a
 
 A small website may be enough. Start with a homepage, clear service information, an accurate coverage section, and a contact route. Add more pages when customers need distinct explanations, not because a package gives you space to fill.
 
-If you enjoy updating pages yourself, a website builder may suit you. If writing and upkeep keep getting postponed, getting help may be more practical. Compare those approaches in the [website builders versus done-for-you guide](/blog/website-builders-vs-done-for-you-websites/).
+If you enjoy updating pages yourself, a website builder may suit you. If writing and upkeep keep getting postponed, getting help may be more practical. Compare those approaches in the [website builders versus done-for-you guide](/blog/best-web-builder-sites-for-a-small-business/).
 
 Keep your business identity and domain access under your control whichever route you choose. Review whether customers reach the right service and whether inquiries become booked work. Those observations are more useful than comparing follower counts with website visits.
 

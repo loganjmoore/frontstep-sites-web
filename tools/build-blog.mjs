@@ -489,7 +489,7 @@ const CLEANING_EXAMPLE_CSS = `.cleaning-example{margin:2rem 0;border-top:3px sol
 .cleaning-example figcaption{color:var(--ink-2);font-size:.9rem;margin-top:.45rem}
 .cleaning-example .btn{margin-top:.2rem}
 `;
-function pageShell({ title, description, canonical, ogType = "website", ogImage, preloadImage, bodyHtml, jsonLd = [] }) {
+function pageShell({ title, description, canonical, ogType = "website", ogImage, preloadImage, bodyHtml, jsonLd = [], robots, refresh }) {
   const fontHref = "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=optional";
   const hasTradeExamples = bodyHtml.includes('class="trade-examples"');
   const headerCtaUrl = hasTradeExamples ? "/plumber/" : START_URL;
@@ -502,7 +502,7 @@ function pageShell({ title, description, canonical, ogType = "website", ogImage,
 <title>${escapeHtml(title)}</title>
 <meta name="description" content="${escapeAttr(description)}">
 <link rel="canonical" href="${escapeAttr(canonical)}">
-<link rel="alternate" type="application/rss+xml" title="Front Step Sites blog" href="${SITE}/feed.xml">
+${robots ? `<meta name="robots" content="${escapeAttr(robots)}">\n` : ""}${refresh ? `<meta http-equiv="refresh" content="0; url=${escapeAttr(refresh)}">\n` : ""}<link rel="alternate" type="application/rss+xml" title="Front Step Sites blog" href="${SITE}/feed.xml">
 <meta name="google-site-verification" content="o99-pefOA6pR2C5f_pPemZCLI9MPywug-MAAubRePjQ" />
 ${clarityScript()}
 <meta property="og:title" content="${escapeAttr(title)}">
@@ -612,6 +612,23 @@ function renderCrumbs(crumbs) {
 }
 
 // ---------- article page ----------
+
+function renderStubPage(data) {
+  const target = data.canonicalTarget;
+  const label = data.linkLabel || "the updated page";
+  const bodyHtml = `<article class="doc">
+<h1>${escapeHtml(data.title)}</h1>
+<p>This page has moved. Continue to <a href="${escapeAttr(target)}">${escapeHtml(label)}</a>.</p>
+</article>`;
+  return pageShell({
+    title: data.title,
+    description: data.description,
+    canonical: `${SITE}${target}`,
+    robots: "noindex,follow",
+    refresh: target,
+    bodyHtml,
+  });
+}
 
 function renderArticlePage(article, related, clusterName, clusterUrl) {
   const canonical = `${SITE}/blog/${article.slug}/`;
@@ -915,9 +932,14 @@ function main() {
   allowedBareSlugs.add("trades");
 
   const articles = [];
+  const stubs = [];
   const deadLinksReport = [];
 
   for (const { file, data, body } of parsedArticles) {
+    if (data.canonicalTarget) {
+      stubs.push({ file, data });
+      continue;
+    }
     const ctx = { allowedBareSlugs, deadLinks: [], mobileWideTable: data.mobileWideTable === "true", tableRegionLabel: data.tableRegionLabel || "", launchCtaLabel: data.launchCtaLabel };
     const { html, faqItems } = renderMarkdown(body, ctx);
     if (ctx.deadLinks.length) {
@@ -975,6 +997,15 @@ function main() {
     return picks.slice(0, 4);
   }
 
+  const liveSlugs = new Set(articles.map((article) => article.slug));
+  for (const { file, data } of stubs) {
+    const match = String(data.canonicalTarget).match(/^\/blog\/([a-z0-9-]+)\/$/);
+    if (!match || !liveSlugs.has(match[1]) || match[1] === data.slug) {
+      console.error(`Invalid canonicalTarget in ${file}: ${data.canonicalTarget}`);
+      process.exit(1);
+    }
+  }
+
   // Article pages
   for (const article of articles) {
     const clusterName = clusterHumanName(article.cluster, topicsByCluster);
@@ -983,6 +1014,12 @@ function main() {
     const dir = join(BLOG_DIR, article.slug);
     mkdirSync(dir, { recursive: true });
     writeFileSync(join(dir, "index.html"), html);
+  }
+
+  for (const { data } of stubs) {
+    const dir = join(BLOG_DIR, data.slug);
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, "index.html"), renderStubPage(data));
   }
 
   // Cluster hub pages (only for clusters with at least one built article)
@@ -1026,7 +1063,6 @@ function main() {
   const latestRows = articles.slice(-6).reverse();
   const featuredSlugs = [
     // Keep this indexing target discoverable when newer posts displace top picks.
-    "best-website-builder-three-questions",
     "cleaning-google-business-profile",
     "cleaning-local-seo-checklist",
     "cleaning-homepage-copy",
@@ -1038,7 +1074,6 @@ function main() {
     "writing-website-content-ai-assistants-can-quote",
     "yelp-nextdoor-and-angi-which-listings-are-worth-your-time",
     "html-website-development-when-custom-code-fits",
-    "is-brainpop-a-website-guide",
     "best-web-builder-sites-for-a-small-business",
     "bing-places-and-apple-business-connect-the-listings-most-businesses-sk",
     "blogging-for-local-businesses-does-it-still-work",
@@ -1120,7 +1155,7 @@ function main() {
   writeFileSync(join(WEB, "llms.txt"), llmsLines.join("\n") + "\n");
 
   // ---- summary ----
-  console.log(`Built ${articles.length} article page(s) and ${hubClusters.length} cluster hub page(s).`);
+  console.log(`Built ${articles.length} article page(s), ${stubs.length} stub page(s), and ${hubClusters.length} cluster hub page(s).`);
   if (skipped.length) {
     console.log(`Skipped ${skipped.length} file(s):`);
     for (const s of skipped) console.log(`  - ${s.file}: ${s.reason}`);

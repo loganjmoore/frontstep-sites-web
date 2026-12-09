@@ -201,7 +201,7 @@ Custom HTML fits when the website must perform a business-specific task that sta
 
 Write the unusual requirement as testable behavior. “A customer selects three job conditions, receives the correct service tier, and sends the result into dispatch” is specific enough to estimate and verify. “We want a custom modern website” is not.
 
-A website builder or managed service is usually enough when the site needs service pages, original photos, reviews the business has permission to show, phone links, and a standard contact form. The [website builder versus done-for-you guide](/blog/website-builders-vs-done-for-you-websites/) compares those choices.
+A website builder or managed service is usually enough when the site needs service pages, original photos, reviews the business has permission to show, phone links, and a standard contact form. The [website builder versus done-for-you guide](/blog/best-web-builder-sites-for-a-small-business/) compares those choices.
 
 ## How do you scope the custom parts?
 

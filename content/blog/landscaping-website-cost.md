@@ -33,7 +33,7 @@ As of September 2026, Wix Light is $17 a month billed yearly, or $204 a year. Sq
 
 For a done-for-you option, [Front Step Sites](/) costs $99 a year with the domain included and no setup fee. The domain is registered in your own name; the plan includes 4 coherent marketing updates per Central calendar month. New pages, blog posts, and local SEO setup are included, and customers request changes by writing in their account. Customers can leave any time and take their domain without a transfer fee.
 
-The [builder versus done-for-you guide](/blog/website-builders-vs-done-for-you-websites/) helps compare the work involved. Choose based on how you want updates handled, not just which monthly figure looks smaller.
+The [builder versus done-for-you guide](/blog/best-web-builder-sites-for-a-small-business/) helps compare the work involved. Choose based on how you want updates handled, not just which monthly figure looks smaller.
 
 ## Understand what a freelancer or agency quote covers
 

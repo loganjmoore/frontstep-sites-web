@@ -55,7 +55,7 @@ The Launch plan covers four coherent marketing updates per Central calendar mont
 
 A builder earns its place on control. If you enjoy the editor, like testing layouts yourself, or have a staff member who already keeps the site current, you can change any page at any hour. At these prices, you pay more for that control over three years.
 
-The question is how you feel about the work itself. Some owners find that editing a site is a pleasant way to spend an evening, and others put it off for weeks. Our [website builders vs done-for-you websites](/blog/website-builders-vs-done-for-you-websites/) guide covers how to tell which group you are in. Our comparison of [done-for-you websites and building it yourself](/blog/done-for-you-website-vs-building-it-yourself/) goes further on what the provider does and what stays with you.
+The question is how you feel about the work itself. Some owners find that editing a site is a pleasant way to spend an evening, and others put it off for weeks. Our [website builders vs done-for-you websites](/blog/best-web-builder-sites-for-a-small-business/) guide covers how to tell which group you are in. Our comparison of [done-for-you websites and building it yourself](/blog/best-web-builder-sites-for-a-small-business/) goes further on what the provider does and what stays with you.
 
 ## What should you check before you trust the totals?
 

@@ -67,7 +67,7 @@ Some additions mainly require content; others require development and ongoing te
 
 Do not collect payment details or unnecessary vehicle records through an ordinary inquiry form. Keep the initial request focused on arranging the conversation. Ask the provider how any sensitive workflow is handled before including it in the scope.
 
-The [website builders versus managed websites guide](/blog/website-builders-vs-done-for-you-websites/) can help you compare responsibility as well as price.
+The [website builders versus managed websites guide](/blog/best-web-builder-sites-for-a-small-business/) can help you compare responsibility as well as price.
 
 ## Compare written proposals before choosing
 

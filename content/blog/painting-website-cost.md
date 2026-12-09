@@ -27,7 +27,7 @@ As of September 2026, Wix Light is $17 a month billed yearly, or $204 a year, an
 
 The real question is who will finish the site. A half-built gallery waiting for captions does not help a homeowner choose between you and another painter. Count the time to select photos, explain preparation, and check the estimate form.
 
-For a solo painter with simple needs, that work may be manageable. If your evenings already disappear into estimates and ordering materials, compare the [DIY and done-for-you approaches](/blog/website-builders-vs-done-for-you-websites/) before choosing by subscription price alone.
+For a solo painter with simple needs, that work may be manageable. If your evenings already disappear into estimates and ordering materials, compare the [DIY and done-for-you approaches](/blog/best-web-builder-sites-for-a-small-business/) before choosing by subscription price alone.
 
 ## Compare done-for-you, freelancer, and agency scopes
 

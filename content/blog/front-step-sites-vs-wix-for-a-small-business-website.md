@@ -1,112 +1,96 @@
 ---
-title: Front Step Sites vs. Wix
-description: Compare Front Step Sites and Wix for a small business website, including verified prices, your time, ongoing changes, domain ownership, and who each fits.
-slug: front-step-sites-vs-wix-for-a-small-business-website
-cluster: compare
-answer: Front Step Sites fits owners who want to request website changes instead of building and editing the site themselves. Wix fits owners who want to work directly on their website and have time to maintain it. Compare the ongoing work as well as the price, then check that your chosen option supports the specific things your business needs.
-lead: Front Step Sites is a done-for-you website service for small businesses; Wix is a DIY website builder.
-updated: 2026-10-31
+title: "Front Step Sites vs Wix (2026): $99 a Year Done-for-You vs Building It Yourself"
+h1: "Front Step Sites vs Wix"
+description: "Wix Light is $17 a month before tax on a yearly plan, and you build it. Front Step Sites is $99 a year and we build and maintain it."
+slug: "front-step-sites-vs-wix-for-a-small-business-website"
+cluster: "compare"
+lead: "Wix Light is $17 a month before tax on a yearly plan paid in full, which is $204 before tax for the year, and you build it. Front Step Sites Launch is $99 a year with the domain included, and we build and maintain it. Launch is the lower cash price. Wix costs less only if you ignore your time."
+answer: "Front Step Sites is a done-for-you website service: Launch is $99 a year with the domain included, and we build and update the site. Wix Light is a builder you edit yourself, listed at $17 a month before tax on a yearly plan. Choose Wix for direct editing. Choose Launch to hand off the pages."
+published: "2026-10-31"
+updated: "2026-12-09"
 mobileWideTable: "true"
-tableRegionLabel: "Front Step Sites and Wix annual price inclusion comparison"
+tableRegionLabel: "Front Step Sites and Wix cost, editing, and domain comparison"
+launchCtaInBody: "true"
 ---
 
-This comparison is for owners deciding whether to build and edit a website themselves in Wix, or have Front Step Sites build it and handle the changes for $99 a year.
+Front Step Sites is a done-for-you website service for small businesses in the United States. Wix is a website builder you use yourself. Prices checked 2026-12-09. The wider field is [best website builder for a small business](/blog/best-web-builder-sites-for-a-small-business/). The Squarespace page is [Front Step Sites vs Squarespace](/blog/front-step-sites-vs-squarespace-for-a-local-business/).
 
-Front Step Sites is a done-for-you website service for small businesses, priced at $99 a year with the domain included, while Wix is a do-it-yourself website builder you edit directly. Should you use Wix or have Front Step Sites handle your small business website? The decision starts with how you want to spend your time: working on the pages yourself or sending someone the changes you need. Price matters, but so do the jobs your website must handle and who will keep its information accurate after launch.
+## Is Wix cheaper than a done-for-you site?
 
-## What the stated annual prices include
+Wix Light is $17 a month before tax on a yearly plan paid in full, which is $204 before tax for the year, and you build it. Front Step Sites Launch is $99 a year with the domain included, and we build and maintain it. Launch is the lower cash price. Wix costs less only if you ignore your time.
 
-The like-for-like difference is who does the work. Wix Light suits an owner who wants a DIY builder and direct control of every edit. Front Step Sites Launch suits an owner who wants the provider to write, build, host, and update the site within a defined request allowance.
+## Side by side (cost, setup time, who edits, domain, leaving)
 
-| Included at the stated annual price | Wix Light DIY subscription | Front Step Sites Launch |
-|---|---|---|
-| Price | $204 a year ($17 a month, billed yearly) | $99 a year; no setup fee |
-| Site build | The editor and tools; you build the pages | Front Step Sites builds the site from your answers to a short questionnaire |
-| Website copy | You write and add it | Front Step Sites writes it from your approved business facts; you approve it before launch |
-| Domain | Included for the first year; check the renewal price | Included, registered in your name, with no transfer fee to leave |
-| Future changes | You make them in the Wix editor | You send a plain-English request; Launch includes four coherent marketing updates per Central calendar month |
-| Ongoing work | You maintain the pages and business information | Front Step Sites keeps the site running; you provide accurate business information and review changes |
+There is no setup fee on Launch. Building the pages is your time on Wix and part of the plan on Launch. You approve the Front Step Sites page before it goes live.
 
-For another provider comparison, read [Front Step Sites vs. Squarespace](/blog/front-step-sites-vs-squarespace-for-a-local-business/). To compare a recurring service with a single project, read [website subscription vs. a one-time build](/blog/website-subscription-vs-one-time-website-build/).
+| | Wix Light | Front Step Sites Launch |
+| --- | --- | --- |
+| Price | $17 per month before tax on a yearly plan paid in full ($204 before tax for the year). Checkout total: see vendor pricing. | $99 a year. Grow is $29 a month or $290 a year if you want Google reviews on the site. |
+| Who builds it | You, in the Wix editor | Front Step Sites, from a 10-minute questionnaire |
+| Who edits later | You | You send a request. Four coherent marketing updates per Central calendar month. |
+| Domain | Custom domain for the first year on the yearly Light plan. Renewal after that: see vendor pricing. | Included, registered in your name, no transfer fee to leave |
+| If you leave | Point a domain you control at the next host. Export depends on Wix's current terms. | Cancel from the Billing page. The site stays up through the time you paid for. Take the domain. |
 
-## Compare the published prices with the work involved
+Checked 2026-12-09 on [Wix's plan guide](https://www.wix.com/blog/how-much-is-a-wix-website) and [Wix's plans page](https://www.wix.com/plans). The guide's before-tax yearly rate for Light is $17 per month. The plans page showed $17.77 per month including GST and said prices vary by location. See vendor pricing. Light lists 2 GB of storage and two collaborators. Grow is $29 a month or $290 a year, with Google reviews on the site, and it replaces Launch. A plan versus a one-time project is in [website subscription vs a one-time build](/blog/website-subscription-vs-one-time-website-build/).
 
-Checked October 24, 2026, Wix Light was $17/month billed yearly ($204/year). Front Step Sites is $99 a year with the domain included and no setup fee. Use those figures as a starting point, then check the current purchase terms before choosing.
+## What does Wix cost per year in 2026?
 
-Front Step Sites also offers the Grow plan at $29/month or $290/year. Grow includes four coherent marketing updates per Central calendar month and Google reviews shown on the site. The $99 plan includes four coherent marketing updates per Central calendar month.
+Wix's plan guide, checked 2026-12-09, says Light is $17 per month on a yearly subscription paid in full upfront, before tax. That rate is $204 before tax for the year. The same day's plans page showed $17.77 per month including GST and said prices vary by location. See vendor pricing for the checkout total.
 
-Those prices describe different ways of handling the work. If you build your site yourself, your budget also needs room for your own time. If you request changes from someone else, you need to supply clear instructions and review the result. Neither option removes your responsibility to confirm that the services, prices, and hours are right.
+## Who updates the site?
 
-## Choose Wix if you want to work on the site yourself
+You update a Wix site in the Wix editor. Front Step Sites updates Launch and Grow for you: sign in and write the change in plain English. Each plan includes four coherent marketing updates per Central calendar month. You still confirm that the services, hours, and phone number are right before and after each change.
 
-Wix is a reasonable option if you enjoy adjusting pages and want direct involvement in the build. Its [website template catalog](https://www.wix.com/website/templates) provides starting points you can review for the kind of site you want. A starting design still needs your business information, photos, and decisions about what belongs on each page.
+A new logo or a full redesign is a separate quote. Scope is in [what Front Step Sites does and who it is for](/blog/what-front-step-sites-does-and-who-its-for/).
 
-DIY can fit a shop owner who already sets aside time for marketing and likes trying different layouts. It can also fit a business with an employee who knows the website and has a clear responsibility to maintain it.
+## Can I edit the site myself?
 
-If you want the full order of steps for building the site yourself, read [how to create a small business website](/blog/how-to-create-a-small-business-website/). Google Sites is another builder owners try first, and [Google Sites alternatives for a business](/blog/google-sites-alternatives-for-a-business/) compares it with the other options.
+On Wix, yes. You can change text, photos, and layout in the editor whenever you want. On Front Step Sites, you do not get a do-it-yourself editor. You request the change, and we publish it. Pick Wix if you want to edit tonight. Pick Front Step Sites if you would rather send the request.
 
-Before deciding, try the work you expect to do. Draft a service description, choose a few real photos, and sketch the contact page. If that process interests you, building may be a good use of your time. If it keeps falling behind estimates and customer calls, read [done-for-you versus building it yourself](/blog/done-for-you-website-vs-building-it-yourself/) before committing.
+## Can I take my domain if I leave?
 
-## Choose Front Step Sites if you want to request changes
+You can take a domain that is registered in your name. Wix's plan guide includes a custom domain for the first year on Light, then renewal is separate. Front Step Sites registers the domain in your name. You can leave any time and move it, with no transfer fee, after the registry's 60-day lock on a new registration.
 
-Front Step Sites fits an owner who would rather describe a change than spend time making the edit. Customers ask for changes by writing in their account. New pages, blog posts, and local SEO setup are included.
+The steps are in [how to leave a web designer and keep your domain and site](/blog/how-to-leave-a-web-designer-and-keep-your-domain-and-site/).
 
-Think about your normal month. A lawn care business might need a spring cleanup page and a change to its service area. A repair shop might need to remove a discontinued service and update holiday hours. The relevant question is how often those requests happen and how quickly you need them completed.
+## Which is better for SEO?
 
-The $99 plan allows four coherent marketing updates per Central calendar month. Grow allows four coherent marketing updates per Central calendar month. Match the plan to your actual pace instead of assuming every business needs the same amount of updating. The update allowance should not be confused with a promise that a website will produce a particular number of calls.
+Neither is better for SEO in a way this page can promise. Wix gives you fields you fill in yourself. Front Step Sites includes local SEO setup on the Launch plan. Rankings, calls, and leads are not included in either price. Accurate services, a real service area, and a working phone link matter more than the logo on the builder.
 
-## Write down your required customer actions first
+{{launch-cta}}
 
-A local service website may simply need to explain the work, show the area served, and help someone call for an estimate. Another business may need a more involved booking or sales process. Describe that process before comparing providers.
+## Pick Wix if
 
-For example, "customers can contact us" is vague. "A homeowner sends photos of the damaged fence, gives the property address, and asks for an estimate" describes a real task you can discuss and test.
+Pick Wix if you will finish a real service page yourself, change the layout when you think of it, and check the purchase page because prices vary by location. Keep the domain registrant in your name. Wix is a poor fit if the editor is the task you already postpone.
 
-Bring a short list of requirements:
+## Pick Front Step Sites if
 
-- What the customer must be able to do.
-- What information you need from that customer.
-- Who receives and handles the inquiry.
-- What happens after hours.
-- Any existing service the website must work with.
-
-Ask both options about your specific requirements. Do not assume a feature is included because another business has something similar. Our guide to [questions to ask before hiring a website provider](/blog/what-to-ask-before-you-hire-someone-to-build-your-website/) helps turn broad promises into concrete answers.
-
-## Plan for updates after the first version is live
-
-The launch is only the beginning of keeping a useful site. Hours change, photos become dated, and customers ask questions you did not think to answer. Choose an approach you can sustain when the business gets busy.
-
-If you use Wix yourself, name the person responsible for updates and give that person time to do them. Do not leave ownership of the task at "someone in the office." Decide who checks the page after editing, including how it reads on a phone.
-
-If you send requests, include the page, the exact replacement text, and the date the change matters. For a seasonal service, send the request early enough for the stated turnaround. Confirm what is included in a request if you have several unrelated edits.
-
-Keep your own copy of approved wording and original photos. That makes corrections easier regardless of the platform. The guide to [how often to update your website](/blog/how-often-should-you-update-your-business-website/) gives you a sensible maintenance routine.
-
-## Understand domain ownership and the exit process
-
-A domain is the address customers use to find you. The website itself is a separate thing, so ask what happens to each if you leave. A domain transfer does not automatically move every page or feature to another platform.
-
-With Front Step Sites, the domain is registered in the customer's own name. Customers can leave any time and take their domain, with no transfer fee. Those statements concern domain ownership and departure; ask separately about the materials and website arrangements needed for your next provider.
-
-For either option, keep access details where your business can recover them and understand the cancellation process before buying. Ask what you can download, what would need rebuilding, and how to keep the old site working during a move. Our guide to [leaving a designer and keeping your domain and site](/blog/how-to-leave-a-web-designer-and-keep-your-domain-and-site/) separates those questions.
+Pick Front Step Sites if you want the writing, hosting, and updates handled. Launch is $99 a year, domain included, no setup fee. Grow is $29 a month or $290 a year. You approve the words after a 10-minute questionnaire. Four marketing updates a month is the cap. We do not build a booking system, a payment app, or a store. The [plumbing sample](/plumber/) and the [cleaning example](/examples/cleaning/) are fictional.
 
 ## Frequently asked questions
 
-### Is Wix a bad choice for a local business?
+### Is there a setup fee?
 
-No, Wix can fit an owner who wants to build and maintain the website directly. The important question is whether you have the time and interest to keep it useful. A platform cannot decide your service details or keep your business information accurate without your input.
+No. Launch is $99 a year and Grow is $29 a month or $290 a year, with no setup fee. You pay the plan at checkout. There is no separate build invoice on top of the plan, and the plan is paid before the site is built.
 
-### Does Front Step Sites include a domain?
+### How fast is launch?
 
-Yes, the $99 annual plan includes the domain and has no setup fee. The domain is registered in your own name. You can leave any time and take the domain without a transfer fee.
+After payment you sign in and complete the 10-minute business questionnaire. We build from those answers, and you approve the site before publication. Front Step Sites does not publish a fixed number of days from payment to the day the site goes live.
 
-### Which option will rank higher on Google?
+### What if I want a booking tool?
 
-You cannot decide that from the provider name or subscription price. Choose clear service information and a website you can keep accurate, then assess actual inquiries and search performance over time. Do not buy either option on the assumption that the purchase guarantees rankings or leads.
+We do not build booking, payment, store, or custom backend applications. A link to the booking or payment tool you already use can go on the site. If the business needs that system built, the work is outside Launch and Grow.
 
-### Can I compare only the lowest advertised price?
+### Can I see examples?
 
-Use price as one part of the decision, alongside your required features and the time needed to maintain the site. Ask how changes, ownership, and leaving work before signing up. A low price is useful when the arrangement also fits how you run the business.
+Yes. The [plumbing sample](/plumber/) and the [cleaning example](/examples/cleaning/) are fictional sites you can open. They show the kind of page a local service site uses. They are not a promise about your pages, your town, or your phone volume.
 
-## The short version
+### Is hosting included?
 
-Choose Wix if you want to build and edit your website yourself and can make time for it. Choose a done-for-you arrangement if clear requests fit your working day better than page editing. Confirm your required customer tasks, ongoing changes, and exit terms before deciding. If requesting changes suits you, [Front Step Sites](/) starts at $99 a year with the domain included and no setup fee.
+Yes. Launch and Grow include hosting. You do not buy a separate hosting plan from us for the site we build. Wix hosting is part of the Wix plan you pay Wix for, and you still build the pages yourself.
+
+### How do I cancel?
+
+Cancel any time from the Billing page in your account. Cancelling stops the next renewal. The site stays up through the time you have paid for. The domain is in your name. Move it if you want it renewed after you leave. We do not charge a transfer fee.
+
+{{launch-cta}}

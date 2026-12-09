@@ -65,7 +65,7 @@ Service sections should explain how one job differs from another, including what
 
 A useful service section covers the customer's decision without turning into a textbook. Name the job, the conditions that affect it, what the business checks, and the next step. Keep credentials attached to the person or crew that actually holds them.
 
-For another way to evaluate the underlying platform after the content is planned, the [best website builder questions](/blog/best-website-builder-three-questions/) focus on ownership, changes, and exit terms. Those choices affect who can keep each service page accurate later.
+For another way to evaluate the underlying platform after the content is planned, the [best website builder questions](/blog/best-web-builder-sites-for-a-small-business/) focus on ownership, changes, and exit terms. Those choices affect who can keep each service page accurate later.
 
 ## Where should a trade website place proof?
 
