@@ -28,7 +28,7 @@ Wix Light and Squarespace Basic are do-it-yourself subscription paths. Check the
 
 For a tree service, content collection deserves its own time budget. You may need permission for job photos, accurate crew descriptions, and confirmation of any credential or insurance statement. Those tasks remain necessary regardless of who arranges the pages.
 
-DIY can work if someone will maintain the website after launch. If changing a storm-response notice requires a forgotten login and an evening of relearning the editor, compare the [builder and done-for-you options](/blog/website-builders-vs-done-for-you-websites/) with that ongoing responsibility in mind.
+DIY can work if someone will maintain the website after launch. If changing a storm-response notice requires a forgotten login and an evening of relearning the editor, compare the [builder and done-for-you options](/blog/best-web-builder-sites-for-a-small-business/) with that ongoing responsibility in mind.
 
 ## Understand what done-for-you and custom work cover
 

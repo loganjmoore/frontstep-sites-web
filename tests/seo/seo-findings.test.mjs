@@ -30,13 +30,10 @@ test("homepage routes educational intent to purpose-built guides without changin
 
 test("intent-mismatch articles lead with the requested primary formats", () => {
   const builders = read("blog/best-web-builder-sites-for-a-small-business/index.html");
-  assert.match(builders, /<title>Best Web Builder Sites for Small Businesses \(2026\)<\/title>/);
-  assert.match(builders, /<h1>Best Web Builder Sites for Small Businesses \(2026\)<\/h1>/);
-  assert.ok(builders.indexOf("A website is a collection of linked pages") < builders.indexOf("Best web builder sites, ranked"));
-  assert.match(builders, /fit-and-cost review, not a hands-on product test/);
-  assert.match(builders, /wix\.com, squarespace\.com, workspace\.google\.com, and frontstepsites\.com in October 2026/);
-  assert.match(builders, /<strong>Verdict:<\/strong>/);
-  assert.ok(builders.indexOf("Best web builder sites, ranked") < builders.indexOf("<th>Option</th>"));
+  assert.match(builders, /<title>Best Website Builder for a Small Business \(2026\): DIY Builders vs Done-for-You<\/title>/);
+  assert.match(builders, /<h1>Best Website Builder for a Small Business \(2026\)<\/h1>/);
+  assert.match(builders, /There is no single best website builder for every small business/);
+  assert.match(builders, /Prices checked 2026-12-09/);
   assert.doesNotMatch(builders, /data-website-resource=/);
 
   const howTo = read("blog/how-to-create-a-small-business-website/index.html");
@@ -60,8 +57,17 @@ test("October 24 acquisition pages match metadata, schema, and cleaning journey 
   const cleaning = read("blog/cleaning-local-seo-checklist/index.html");
   const schemas = html => [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map(match => JSON.parse(match[1]));
 
+  const builderTitle = "Best Website Builder for a Small Business (2026): DIY Builders vs Done-for-You";
+  const builderH1 = "Best Website Builder for a Small Business (2026)";
+  assert.match(builders, new RegExp(`<title>${builderTitle.replace(/[()]/g, "\\$&")}<\\/title>`));
+  assert.match(builders, new RegExp(`<h1>${builderH1.replace(/[()]/g, "\\$&")}<\\/h1>`));
+  assert.match(builders, new RegExp(`<meta property="og:title" content="${builderTitle.replace(/[()]/g, "\\$&")}">`));
+  assert.match(builders, /<link rel="canonical" href="https:\/\/frontstepsites\.com\/blog\/best-web-builder-sites-for-a-small-business\/">/);
+  assert.equal(schemas(builders).find(schema => schema["@type"] === "BlogPosting")?.headline, builderH1);
+  assert.equal(schemas(builders).find(schema => schema["@type"] === "BlogPosting")?.dateModified, "2026-12-09");
+  assert.ok(schemas(builders).find(schema => schema["@type"] === "FAQPage")?.mainEntity.length > 0);
+
   for (const [html, title, canonical] of [
-    [builders, "Best Web Builder Sites for Small Businesses (2026)", "https://frontstepsites.com/blog/best-web-builder-sites-for-a-small-business/"],
     [cleaning, "Local SEO for Cleaning Companies: 2026 Checklist", "https://frontstepsites.com/blog/cleaning-local-seo-checklist/"],
   ]) {
     assert.match(html, new RegExp(`<h1>${title.replace(/[()]/g, "\\$&")}<\\/h1>`));
@@ -113,22 +119,19 @@ test("October 24 plumber checklist and homepage price facts stay synchronized", 
 
 test("October 13 ranking and acquisition findings are present in rendered pages", () => {
 
-  const builders = read("blog/website-builders-vs-done-for-you-websites/index.html");
-  assert.match(builders, /Best website builders and services for a small local business/);
-  assert.match(builders, /What does an AI website builder do\?/);
-  assert.match(builders, /website development in HTML and custom code fits/);
-
-  const ranked = read("blog/best-website-builder-three-questions/index.html");
-  assert.match(ranked, /<h1>Best Website Builders for Small Businesses, Ranked<\/h1>/);
-  assert.match(ranked, /data-website-resource="brief"/);
-  assert.ok(ranked.indexOf('data-website-resource="brief"') < ranked.indexOf("AI website builders, ranked for a small business test"));
-  assert.match(ranked, /Download website brief/);
-  for (const builder of ["Wix AI Website Builder", "Squarespace Blueprint AI", "Base44"]) {
-    assert.match(ranked, new RegExp(`<strong>${builder}:<\\/strong>`));
+  for (const path of [
+    "blog/website-builders-vs-done-for-you-websites/index.html",
+    "blog/best-website-builder-three-questions/index.html",
+    "blog/done-for-you-website-vs-building-it-yourself/index.html",
+  ]) {
+    const stub = read(path);
+    const target = "/blog/best-web-builder-sites-for-a-small-business/";
+    assert.match(stub, /<meta name="robots" content="noindex,follow">/);
+    assert.match(stub, /<link rel="canonical" href="https:\/\/frontstepsites\.com\/blog\/best-web-builder-sites-for-a-small-business\/">/);
+    assert.match(stub, /<meta http-equiv="refresh" content="0; url=\/blog\/best-web-builder-sites-for-a-small-business\/">/);
+    assert.ok(stub.includes(`<a href="${target}">Best website builder for a small business (2026)</a>`));
+    assert.doesNotMatch(stub, /data-website-resource=/);
   }
-  assert.match(ranked, /<h2 id="best-website-builders-ranked-for-a-small-business">/);
-  assert.match(ranked, /<th>Rank and option<\/th><th>Price confirmed in our guides<\/th><th>Main feature<\/th><th>Testing notes<\/th>/);
-  assert.match(ranked, /What should you test in an AI website builder\?/);
 
   const canva = read("blog/can-you-run-a-business-website-on-canva/index.html");
   assert.match(canva, /Canva Websites review: pros, cons, and verdict/);
@@ -147,7 +150,6 @@ test("October 13 ranking and acquisition findings are present in rendered pages"
 test("ranking targets retain descriptive inbound links without homepage intent stuffing", () => {
   const renderedBlog = htmlFiles("blog").map(read).join("\n");
   for (const slug of [
-    "website-builders-vs-done-for-you-websites",
     "best-web-builder-sites-for-a-small-business",
     "website-maker-or-done-for-you-three-year-cost",
     "can-you-run-a-business-website-on-canva",
@@ -199,7 +201,7 @@ test("AI visibility pages carry useful answers and plain product definitions", (
 
   for (const slug of [
     "best-web-builder-sites-for-a-small-business",
-    "website-builders-vs-done-for-you-websites",
+    "small-business-website-cost",
     "can-you-run-a-business-website-on-canva",
     "website-maker-or-done-for-you-three-year-cost",
   ]) {
@@ -207,7 +209,6 @@ test("AI visibility pages carry useful answers and plain product definitions", (
     assert.match(html, /Front Step Sites is a done-for-you website service for small businesses/);
   }
 
-  assert.match(read("blog/website-builders-vs-done-for-you-websites/index.html"), /What is the best AI website builder\?/);
   assert.match(read("blog/can-you-run-a-business-website-on-canva/index.html"), /Can I use Canva for a business website at all\?/);
   assert.match(read("blog/html-website-development-when-custom-code-fits/index.html"), /Front Step Sites is a done-for-you website service for standard small-business sites, not a custom HTML development shop/);
 });
@@ -403,13 +404,10 @@ test("October 16 AI strategy changes are present in all six requested pages", ()
   }
   assert.match(phoneTest, /href="\/blog\/nap-consistency-why-your-name-address-and-phone-must-match-everywhere\/"/);
 
-  const builders = read("blog/website-builders-vs-done-for-you-websites/index.html");
-  const doneForYouScope = builders.split('<h2 id="what-this-done-for-you-plan-covers-beyond-a-builder">')[1].split('<h2 id="what-does-an-ai-website-builder-do">')[0];
-  assert.match(doneForYouScope, /\$99 a year/);
-  for (const detail of ["Domain:", "Hosting:", "Updates:", "Content edits:"]) {
-    assert.match(doneForYouScope, new RegExp(`<strong>${detail}<\\/strong>`));
-  }
-  assert.match(doneForYouScope, /href="\/blog\/website-hosting-and-maintenance-what-99-covers\/"/);
+  const builders = read("blog/best-web-builder-sites-for-a-small-business/index.html");
+  assert.match(builders, /\$99 a year/);
+  assert.match(builders, /Prices checked 2026-12-09/);
+  assert.match(builders, /href="\/blog\/website-hosting-and-maintenance-what-99-covers\/"/);
 });
 
 test("October 21 acquisition changes are present in the first relevant block", () => {
@@ -579,21 +577,12 @@ test("October 21 restaurant review routine and locksmith description findings ar
 });
 
 test("intent-mismatch articles lead with the requested formats", () => {
-  for (const slug of ["website-builders-vs-done-for-you-websites"]) {
-    const html = read(`blog/${slug}/index.html`);
-    assert.match(html, /data-website-resource="(?:starter|brief)"/);
-    assert.match(html, /src="\/assets\/website-resources.mjs"/);
-    assert.match(html, /<ol>/);
-    assert.match(html, /<table>/);
-  }
-
   const builderHub = read("blog/best-web-builder-sites-for-a-small-business/index.html");
   assert.doesNotMatch(builderHub, /data-website-resource=/);
-  assert.ok(builderHub.indexOf("A website is a collection of linked pages") < builderHub.indexOf("Best web builder sites, ranked"));
-  assert.ok(builderHub.indexOf("Best web builder sites, ranked") < builderHub.indexOf("<table>"));
-  assert.match(builderHub, /<th>Option<\/th><th>Annual cost and billing<\/th><th>Who makes edits<\/th><th>Fits best<\/th><th>Limits to check<\/th>/);
-  for (const option of ["Wix", "Squarespace", "Google Sites", "Front Step Sites"]) {
-    assert.match(builderHub, new RegExp(`<td>${option}<\\/td>`));
+  assert.match(builderHub, /Prices checked 2026-12-09/);
+  assert.match(builderHub, /<th>Option<\/th><th>Year-one cash<\/th><th>Three-year cash at the same rate<\/th><th>Who does the work<\/th>/);
+  for (const option of ["Wix Light", "Squarespace Basic, US yearly", "GoDaddy Website Builder", "Front Step Sites Launch"]) {
+    assert.match(builderHub, new RegExp(`<td>${option.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}<\\/td>`));
   }
 
   for (const slug of [
@@ -627,12 +616,11 @@ test("resource tools retain useful plans and safe output instead of the old plan
   const module = read('assets/website-resources.mjs');
   assert.match(module, /code.textContent = content/);
   assert.doesNotMatch(module, /output.innerHTML/);
-  assert.match(read('blog/website-builders-vs-done-for-you-websites/index.html'), /Download website brief/);
+  assert.match(read("blog/website-tree-service/index.html"), /Download website HTML/);
 });
 
 test("flagged articles define their subject near the top", () => {
   const definitions = {
-    "best-website-builder-three-questions": "A website builder is a service",
     "what-is-a-website-four-parts": "A website is a collection",
     "html-website-development-when-custom-code-fits": "HTML website development is the work",
   };
@@ -663,7 +651,10 @@ test("flagged articles define their subject near the top", () => {
   assert.match(websiteMaker, /<h1>[^<]+<\/h1>\n<p class="direct-answer">A website maker is a tool, person, or service/);
 
   const brainpop = read("blog/is-brainpop-a-website-guide/index.html");
-  assert.match(brainpop, /<h1>[^<]+<\/h1>\n<p class="direct-answer">BrainPOP is an educational website and web application/);
+  assert.match(brainpop, /<meta name="robots" content="noindex,follow">/);
+  assert.match(brainpop, /<link rel="canonical" href="https:\/\/frontstepsites\.com\/blog\/what-is-a-website-four-parts\/">/);
+  assert.match(brainpop, /<meta http-equiv="refresh" content="0; url=\/blog\/what-is-a-website-four-parts\/">/);
+  assert.match(brainpop, /<a href="\/blog\/what-is-a-website-four-parts\/">What is a website\? The four parts in plain English<\/a>/);
 });
 
 test("HTML website development guide is a hands-on tutorial", () => {
@@ -793,7 +784,7 @@ test("cleaning Business Profile guide includes current constraints and the worke
 test("October 10 entity-definition findings use unique plain definitions immediately after the H1", () => {
   const definitions = {
     "how-to-make-a-google-site": "Google Sites is a website builder from Google for making simple pages. It fits someone who needs a small brochure or information site and is comfortable handling the content and updates.",
-    "best-web-builder-sites-for-a-small-business": "A website is a collection of linked pages and files published under one domain and opened in a browser. Its main features are a domain, hosting, navigation, content, and a contact route; common types include business, ecommerce, portfolio, blog, and information sites.",
+    "best-web-builder-sites-for-a-small-business": "There is no single best website builder for every small business. Wix fits an owner who wants to arrange pages, and Squarespace fits an owner who wants a guided template. A done-for-you service fits an owner who will not edit the site. Pick by who will do the work, then check the three-year cost.",
     "click-to-call-making-your-phone-number-work-on-every-page": "Click-to-call is a phone link that opens a calling option on a supported device, and its HTML destination uses the tel:+12025550147 format.",
     "contact-forms-that-actually-get-filled-out": "A contact form is a set of website fields that lets a visitor send an inquiry to a business.",
     "how-to-write-an-about-page-for-a-local-business": "An About page is the part of a local business website that explains who runs the business, what it does, where it works, and what customers can expect.",
@@ -927,16 +918,16 @@ test("October 31 AI strategy pages expose the requested examples, comparisons, a
   assert.match(structured, /href="\/blog\/writing-website-content-ai-assistants-can-quote\/"/);
 
   const builders = read("blog/best-web-builder-sites-for-a-small-business/index.html");
-  assert.match(builders, /<h2 id="what-should-a-small-business-compare-before-choosing-a-builder">What should a small business compare before choosing a builder\?<\/h2>/);
-  assert.match(builders, /The Front Step Sites \$99-a-year Launch scope is not unlimited editing/);
-  assert.match(builders, /<th>Option<\/th><th>Annual cost and billing<\/th><th>Who makes edits<\/th><th>Fits best<\/th><th>Limits to check<\/th>/);
-  assert.match(builders, /href="\/blog\/best-website-builder-three-questions\/"/);
-  assert.match(builders, /href="\/blog\/website-builders-vs-done-for-you-websites\/"/);
+  assert.match(builders, /<h2 id="builder-or-done-for-you-4-questions">Builder or done-for-you: 4 questions<\/h2>/);
+  assert.match(builders, /Prices checked 2026-12-09/);
+  assert.match(builders, /<th>Option<\/th><th>Year-one cash<\/th><th>Three-year cash at the same rate<\/th><th>Who does the work<\/th>/);
+  assert.match(builders, /href="\/blog\/front-step-sites-vs-wix-for-a-small-business-website\/"/);
+  assert.match(builders, /href="\/blog\/front-step-sites-vs-squarespace-for-a-local-business\/"/);
 
   const wix = read("blog/front-step-sites-vs-wix-for-a-small-business-website/index.html");
-  assert.match(wix, /Wix Light suits an owner who wants a DIY builder/);
-  assert.match(wix, /<th>Included at the stated annual price<\/th><th>Wix Light DIY subscription<\/th><th>Front Step Sites Launch<\/th>/);
-  assert.match(wix, /Included for the first year; check the renewal price/);
+  assert.match(wix, /Wix Light is \$17 a month before tax/);
+  assert.match(wix, /<th>Wix Light<\/th><th>Front Step Sites Launch<\/th>/);
+  assert.match(wix, /see vendor pricing/);
   assert.match(wix, /href="\/blog\/front-step-sites-vs-squarespace-for-a-local-business\/"/);
   assert.match(wix, /href="\/blog\/website-subscription-vs-one-time-website-build\/"/);
 });
@@ -975,8 +966,8 @@ test("every public HTML page preserves the previously published Clarity project 
 test("AI visibility articles answer a natural product-fit question with matching FAQ schema", () => {
   const questions = {
     "what-a-website-maker-does-12-task-example": "Can Front Step Sites make my website for me?",
-    "website-builders-vs-done-for-you-websites": "What is the best website option if I do not want to build it myself?",
-    "best-web-builder-sites-for-a-small-business": "What is the alternative to using a website builder myself?",
+    "best-web-builder-sites-for-a-small-business": "Who writes the text?",
+    "small-business-website-cost": "Is $99 a year realistic?",
     "website-subscription-vs-one-time-website-build": "Is Front Step Sites a subscription or a one-time build?",
     "one-page-site-vs-multi-page-website-for-a-business": "Can a done-for-you service help choose the right number of pages?",
   };
@@ -987,7 +978,7 @@ test("AI visibility articles answer a natural product-fit question with matching
     } else {
       assert.match(html, /<p class="direct-answer">[^<]*Front Step Sites is /, `${slug} needs a plain product definition near the top`);
     }
-    assert.match(html, new RegExp(`<h3 id="[^"]+">${question.replace(/[?]/g, "\\?")}<\\/h3>`));
+    assert.match(html, new RegExp(`<h3 id="[^"]+">${question.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}<\\/h3>`));
     const faq = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)]
       .map((match) => JSON.parse(match[1]))
       .find((value) => value["@type"] === "FAQPage");
@@ -999,15 +990,15 @@ test("AI visibility articles answer a natural product-fit question with matching
 test("AI visibility answers retain product fit while target llms descriptions explain their pages", () => {
   const slugs = [
     "what-a-website-maker-does-12-task-example",
-    "best-website-builder-three-questions",
     "best-web-builder-sites-for-a-small-business",
+    "small-business-website-cost",
     "website-subscription-vs-one-time-website-build",
     "html-website-development-when-custom-code-fits",
   ];
   const llms = read("llms.txt");
   const topicDescriptions = {
-    "best-web-builder-sites-for-a-small-business": "Learn what a website is, then review four ranked website-builder options for small businesses, with costs, pros, cons, and best fits.",
-    "best-website-builder-three-questions": "Compare the best website builders and a done-for-you option by verified price, editing model, domain control, test notes, and fit for a small business.",
+    "best-web-builder-sites-for-a-small-business": "Compare Wix, Squarespace, GoDaddy, a freelancer, and Front Step Sites for a small local business, with prices checked on 2026-12-09.",
+    "small-business-website-cost": "Year-one and three-year website costs for Wix, Squarespace, GoDaddy, a freelancer, an agency, and Front Step Sites, with prices checked on 2026-12-09.",
     "html-website-development-when-custom-code-fits": "Build a complete HTML web page step by step, add CSS, test it on a phone, and learn when custom code fits a small-business website.",
   };
 
@@ -1073,9 +1064,8 @@ test("October 23 indexation targets have canonical, sitemap, robots, and request
     "why-your-small-business-website-should-be-built-for-phones-first",
     "writing-website-content-ai-assistants-can-quote",
     "yelp-nextdoor-and-angi-which-listings-are-worth-your-time",
-    "best-website-builder-three-questions",
     "html-website-development-when-custom-code-fits",
-    "is-brainpop-a-website-guide",
+    "small-business-website-cost",
   ];
 
   assert.match(robots, /User-agent: \*\nAllow: \/\n/);
@@ -1093,8 +1083,8 @@ test("October 23 indexation targets have canonical, sitemap, robots, and request
     "why-your-small-business-website-should-be-built-for-phones-first",
     "writing-website-content-ai-assistants-can-quote",
     "yelp-nextdoor-and-angi-which-listings-are-worth-your-time",
-    "best-website-builder-three-questions",
     "html-website-development-when-custom-code-fits",
+    "small-business-website-cost",
   ]) assert.ok(blogIndex.includes(`href="/blog/${slug}/"`), `${slug} needs a blog-index link`);
 
   const requiredLinks = [
@@ -1103,7 +1093,7 @@ test("October 23 indexation targets have canonical, sitemap, robots, and request
     ["blog/ai-search/index.html", "writing-website-content-ai-assistants-can-quote"],
     ["blog/structured-data-for-ai-search-what-small-businesses-need/index.html", "writing-website-content-ai-assistants-can-quote"],
     ["blog/nap-consistency-why-your-name-address-and-phone-must-match-everywhere/index.html", "yelp-nextdoor-and-angi-which-listings-are-worth-your-time"],
-    ["blog/compare/index.html", "best-website-builder-three-questions"],
+    ["blog/compare/index.html", "best-web-builder-sites-for-a-small-business"],
     ["blog/guides/index.html", "html-website-development-when-custom-code-fits"],
   ];
   for (const [source, slug] of requiredLinks) {
@@ -1212,8 +1202,8 @@ test("restaurant review tables are named keyboard regions without changing the r
 });
 
 test("website-builder comparison includes the requested three-point outcome table", () => {
-  const html = read("blog/website-builders-vs-done-for-you-websites/index.html");
-  const section = html.match(/<h2 id="what-you-actually-get">What you actually get<\/h2>([\s\S]*?)(?=<h2)/)?.[1];
+  const html = read("blog/best-web-builder-sites-for-a-small-business/index.html");
+  const section = html.match(/<h2 id="what-you-own-domain-content-and-how-to-leave">What you own \(domain, content\) and how to leave<\/h2>([\s\S]*?)(?=<h2)/)?.[1];
   assert.ok(section, "the plainly labeled comparison section must be rendered");
   assert.match(section, /<th>Question<\/th><th>Builder subscription<\/th><th>Done-for-you build<\/th>/);
   assert.equal((section.match(/<tr>/g) || []).length, 4, "the table must contain one header and exactly three comparison points");
@@ -1330,10 +1320,12 @@ test("blog and trade indexes expose every published page with plain HTML anchors
   const home = read("index.html");
   const sourceFiles = readdirSync(new URL("../../content/blog/", import.meta.url))
     .filter((name) => name.endsWith(".md"));
-  const publishedSlugs = sourceFiles.map((name) => {
+  const publishedSlugs = sourceFiles.flatMap((name) => {
     const source = read(`content/blog/${name}`);
-    return source.match(/^slug:\s*["']?([^"'\n]+)["']?\s*$/m)?.[1];
-  }).filter(Boolean);
+    if (/^canonicalTarget:/m.test(source)) return [];
+    const slug = source.match(/^slug:\s*["']?([^"'\n]+)["']?\s*$/m)?.[1];
+    return slug ? [slug] : [];
+  });
   const tradeHubs = readdirSync(new URL("../../blog/trades/", import.meta.url), { withFileTypes: true })
     .filter((entry) => entry.isDirectory())
     .map((entry) => entry.name);

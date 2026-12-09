@@ -27,7 +27,7 @@ For a permitted price reference, Wix Light is $17/month billed yearly, or $204/y
 
 An ongoing service can suit you if you would rather send instructions than edit pages after a day on the truck. [Front Step Sites](/) costs $99 a year with the domain included and no setup fee; the $99 plan includes 4 coherent marketing updates per Central calendar month.
 
-Compare how updates work, not just the annual number. Ask who changes your seasonal availability, adds a new driveway project, or removes a service you no longer offer. The [builder versus done-for-you guide](/blog/website-builders-vs-done-for-you-websites/) can help you weigh the time commitment.
+Compare how updates work, not just the annual number. Ask who changes your seasonal availability, adds a new driveway project, or removes a service you no longer offer. The [builder versus done-for-you guide](/blog/best-web-builder-sites-for-a-small-business/) can help you weigh the time commitment.
 
 ## Understand what custom work buys
 

@@ -1,98 +1,128 @@
 ---
-title: "Best Web Builder Sites for Small Businesses (2026)"
-description: "Learn what a website is, then review four ranked website-builder options for small businesses, with costs, pros, cons, and best fits."
+title: "Best Website Builder for a Small Business (2026): DIY Builders vs Done-for-You"
+h1: "Best Website Builder for a Small Business (2026)"
+description: "Wix, Squarespace, GoDaddy or done-for-you? Compare cost over 3 years, time to build, and who fixes things, for small local service businesses."
 slug: "best-web-builder-sites-for-a-small-business"
 cluster: "compare"
-lead: "A website is a collection of linked pages and files published under one domain and opened in a browser. Its main features are a domain, hosting, navigation, content, and a contact route; common types include business, ecommerce, portfolio, blog, and information sites."
-answer: "Front Step Sites is the done-for-you option for a small business owner who wants the provider to build and update the site instead of using an editor. Choose Wix for flexible do-it-yourself editing, Squarespace for guided templates, or Google Sites for a few simple pages."
-sitePlanner: false
+lead: "There is no single best website builder for every small business. Wix fits an owner who wants to arrange pages, and Squarespace fits an owner who wants a guided template. A done-for-you service fits an owner who will not edit the site. Pick by who will do the work, then check the three-year cost."
+answer: "Front Step Sites is the done-for-you option when you want the site written, built, and updated for you. Wix and Squarespace fit owners who will use an editor. Compare the three-year bill and who fixes the pages before you choose."
 published: "2026-10-04"
-updated: "2026-11-24"
+updated: "2026-12-09"
 image: "/assets/blog/best-web-builder-sites-for-a-small-business-cover.svg"
-imageAlt: "Cover for best web builder sites for a small business: Wix at $204 a year, Squarespace at $228 a year, and a done-for-you site at $99 a year with the domain included"
+imageAlt: "Cover comparing Wix Light at $17 a month before tax on a yearly plan, Squarespace Basic at $228 a year, and a done-for-you site at $99 a year"
 mobileWideTable: "true"
-tableRegionLabel: "Web builder cost, editing, fit, and limit comparison"
-llmsDescription: "Learn what a website is, then review four ranked website-builder options for small businesses, with costs, pros, cons, and best fits."
+tableRegionLabel: "Three-year website cost and ownership comparison"
+llmsDescription: "Compare Wix, Squarespace, GoDaddy, a freelancer, and Front Step Sites for a small local business, with prices checked on 2026-12-09."
+launchCtaInBody: "true"
 ---
 
-The ranked list comes first for readers choosing a builder. The table below is a shorter side-by-side reference, followed by details about costs, ownership, and upkeep.
+Front Step Sites is a done-for-you website service for small businesses in the United States: we build, host, and maintain your site on the $99/yr Launch plan, with a domain included. A website builder is the other path. You rent the editor, you write the pages, and you make the later changes. This page is for a plumber, cleaner, landscaper, or similar local service owner choosing between those paths.
 
-**How the ranking was checked:** This is a fit-and-cost review, not a hands-on product test. We checked the primary pricing and product pages on wix.com, squarespace.com, workspace.google.com, and frontstepsites.com in October 2026. Verify current prices, renewal terms, taxes, availability, and plan limits before buying.
+## Builder or done-for-you: 4 questions
 
-## Best web builder sites, ranked by small-business fit
+Ask who writes and updates the pages, what three years of cash cost, whether the domain is in your name, and what you keep if you leave.
 
-1. **Wix:** Best for owners who want the most freedom to arrange pages themselves. **Pros:** flexible page layout; direct control of every change. **Cons:** you do all the writing, layout and upkeep; 2 GB storage on Light. **Verdict:** choose it when you have tested the editor with a real service page and want direct control of future changes.
-2. **Squarespace:** Best for owners who prefer structured, polished templates. **Pros:** guided layouts; domain included for the first year. **Cons:** you make every update; $228 a year before renewal. **Verdict:** choose it when you value a more guided layout and are comfortable making every update.
-3. **Google Sites:** Best for publishing a few simple pages quickly. **Pros:** no separate website plan to buy; fast to publish. **Cons:** basic page controls; custom-domain setup needs separate checks. **Verdict:** choose it for a basic site only after checking its domain setup, page titles, contact route, and mobile navigation.
-4. **Done-for-you site:** Best alternative when you want the finished site and future edits handled for you. **Pros:** $99 a year with the domain included; no editor to learn. **Cons:** you request changes instead of making them; four coherent marketing updates per Central calendar month. **Verdict:** choose it when avoiding the editor matters more than making same-night changes yourself.
+### What is the best website builder for a small business?
 
-The ranking favors self-serve builders because that is what this list compares. If your priority is spending less time in an editor, move the done-for-you option to the top.
+There is no single best website builder for every small business. Wix fits an owner who wants to arrange pages, and Squarespace fits an owner who wants a guided template. A done-for-you service fits an owner who will not edit the site. Pick by who will do the work, then check the three-year cost.
 
-| Option | Annual cost and billing | Who makes edits | Fits best | Limits to check |
-| --- | --- | --- | --- | --- |
-| Wix | Wix Light, $204 a year ($17 a month, billed yearly), checked October 2026 | You, in the Wix editor | Owners who like arranging pages | 2 GB storage; domain included for the first year |
-| Squarespace | Basic, $228 a year ($19 a month, billed annually), checked October 2026 | You, in the Squarespace editor | Owners who want structured templates | Two contributors; domain included for the first year |
-| Google Sites | No separate website plan to select with a Google account | You, in the Google Sites editor | A few simple pages, fast | Basic page controls; custom-domain setup needs separate checks |
-| Front Step Sites | $99 a year, domain included, no setup fee | Front Step Sites, from your requests | Owners who want the edits handled | Four coherent marketing updates per Central calendar month |
+### Is Wix or Squarespace better for a local service business?
 
-Checked October 24, 2026: [Wix’s official plan guide](https://www.wix.com/blog/how-much-is-a-wix-website) lists Light at $17 a month for a yearly subscription paid in full ($204 a year), with 2 GB of storage and a domain for the first year. [Squarespace’s pricing page](https://www.squarespace.com/pricing) lists Basic at $19 a month billed annually ($228 a year) or $25 billed monthly. These displayed-dollar reference prices are not a local checkout quote; your region, currency, taxes, renewal prices, and current plan terms may differ.
+Neither is better for every local service business. Both give you an editor, hosting, and a first-year domain on an annual plan, and both leave the writing and updates to you. Choose the editor you can use with a real service page, a photo, and your phone number before you pay for a year.
 
-## What should a small business compare before choosing a builder?
+See [Front Step Sites vs Wix](/blog/front-step-sites-vs-wix-for-a-small-business-website/) and [Front Step Sites vs Squarespace](/blog/front-step-sites-vs-squarespace-for-a-local-business/).
 
-Compare who builds and edits the site, the full annual cost, domain ownership and renewal, included support, plan limits, and what you keep when you leave. The [three-question builder guide](/blog/best-website-builder-three-questions/) gives a quick decision order, while [website builders vs. done-for-you websites](/blog/website-builders-vs-done-for-you-websites/) compares who does the work.
+### How long does it take to build a site myself?
 
-The Front Step Sites $99-a-year Launch scope is not unlimited editing: it includes four coherent marketing updates per Central calendar month, and you request changes instead of editing the site yourself. A DIY subscription gives you direct editing, but you supply the writing, photos, layout work, and maintenance.
+A builder can publish a page the same day, and the unfinished work is the writing, photos, service list, and phone link. Plan on several evenings if you have not used the editor before. Front Step Sites does not publish a day count. After checkout you complete a 10-minute questionnaire, then review and approve the site before it goes live.
 
-## Which website builder do most websites use?
+### Do I own my domain with a builder?
 
-According to W3Techs, which tracks the software behind websites, WordPress powers 40.2% of all websites as of October 4, 2026. Shopify has 5.4%, Wix has 4.2%, and Squarespace has 2.4%. Those numbers measure popularity. They say little about fit. A platform with a big share can still be a poor match for a plumber who needs a service area page and a button that calls the shop.
+You own the domain only if the registration is in your name at a registrar you can log in to. Wix and Squarespace include one year of domain registration on qualifying annual plans, then renewal is separate. With Front Step Sites the domain is registered in your name, and you can leave with it and no transfer fee.
 
-## What does Squarespace cost in the first year?
+Check the registrant in [who owns your domain name](/blog/who-owns-your-domain-name-and-why-it-matters/).
 
-Squarespace's pricing page says the annual plan includes one year of free domain registration on available domains. That makes the first year easy to price. Paying annually comes to $228. Paying month by month comes to $300. The $72 difference is what you pay for the monthly option.
+## 3-year cost (Wix, Squarespace, GoDaddy, freelancer, Front Step Sites)
 
-The free domain covers year one only. Check the renewal price before year two, because it is not part of the $228. A small business that plans to stay three years should count that renewal before comparing the totals.
+### How much does a website builder cost per year?
 
-## When does a done-for-you site make more sense?
+On 2026-12-09, Wix's plan guide listed Light at $17 per month on a yearly plan paid in full before tax, which is $204 for the year. Squarespace's pricing page listed US Basic at $228 a year, or $25 a month. GoDaddy's builder page did not list a dollar price, so see vendor pricing.
 
-A done-for-you site makes more sense when edits pile up faster than you can make them. Front Step Sites is a done-for-you website service for small businesses. It costs $99 a year with the domain included, no setup fee, and four coherent marketing updates per Central calendar month on the Launch plan. The Grow plan is $29 a month or $290 a year, with four marketing updates per Central calendar month and Google reviews shown on the site.
+Prices checked 2026-12-09. The Wix plans page the same day showed a different number, so the table keeps both and says see vendor pricing for checkout.
 
-The trade-off is control. You cannot make a change yourself at 9 p.m., and you wait for each request to be finished. If you enjoy the editor and can spend an hour a week on the site, a builder gives you more say over every page.
+| Option | Year-one cash | Three-year cash at the same rate | Who does the work |
+| --- | --- | --- | --- |
+| Wix Light | $204 before tax at the plan-guide rate. Checkout total: see vendor pricing. | $612 before tax at that rate. Checkout total: see vendor pricing. | You, in the Wix editor |
+| Squarespace Basic, US yearly | $228 | $684, before a separate domain renewal in years 2 and 3 | You, in the Squarespace editor |
+| Squarespace Basic, US monthly | $300 | $900, before a separate domain renewal | You, in the Squarespace editor |
+| GoDaddy Website Builder | See vendor pricing | See vendor pricing | You |
+| Freelancer project | See vendor pricing | See vendor pricing, plus whatever later edits cost | The freelancer, for the agreed project |
+| Front Step Sites Launch | $99, domain included, no setup fee | $297 | Front Step Sites, from your requests |
+| Front Step Sites Grow, yearly | $290, domain included, no setup fee | $870 | Front Step Sites, from your requests |
+| Front Step Sites Grow, monthly | $348 | $1,044 | Front Step Sites, from your requests |
 
-## Which builder fits which owner?
+[Wix's plan guide](https://www.wix.com/blog/how-much-is-a-wix-website) says Light is $17 per month on a yearly subscription paid in full upfront, before tax. That stated rate is $204 before tax for one year and $612 before tax over three years. The guide also lists 2 GB of storage, two collaborators, and a custom domain for the first year on Light. [Wix's plans page](https://www.wix.com/plans) the same day showed Light at $17.77 per month, said the price includes GST, and said prices vary by location. Do not treat $17.77 as a US total. The final price is on the purchase page.
 
-- Pick Wix or Squarespace if you like the editor and can give the site a regular hour each week. Our side-by-side for [Wix](/blog/front-step-sites-vs-wix-for-a-small-business-website/) and for [Squarespace](/blog/front-step-sites-vs-squarespace-for-a-local-business/) shows where each one asks more of you. If you want the steps for building the site yourself, read [how to create a small business website](/blog/how-to-create-a-small-business-website/).
-- Pick Google Sites for a handful of simple pages you can publish this week. Read [Google Sites alternatives for a business](/blog/google-sites-alternatives-for-a-business/) before you commit, because the limits matter more once the site grows past a few pages.
-- Pick a done-for-you site if you know what you want to say but do not want to build or edit the pages yourself.
+[Squarespace's pricing page](https://www.squarespace.com/pricing) lists US Basic at $228 a year and $25 a month. $228 divided by 12 is $19 a month. Three years on the yearly rate is $684. Three years on the monthly rate is $900. An annual plan includes one year of domain registration, then renewal at Squarespace's standard rate. Basic includes two contributors. [GoDaddy's website builder page](https://www.godaddy.com/websites/website-builder) did not publish a dollar plan price. See vendor pricing.
 
-## Three checks before you pay
+Launch at $99 a year for three years is $297. Grow yearly is $290, or $870 over three years. Grow monthly is $29, which is $348 a year and $1,044 over three years. Grow replaces Launch and shows your Google reviews. Both plans include four coherent marketing updates per Central calendar month. The domain is registered in your name. A freelancer or agency does not have one public price here. See vendor pricing, and ask who writes, who owns the domain, and what a later text change costs. Add your own time on the [three-year website maker worksheet](/blog/website-maker-or-done-for-you-three-year-cost/). This page does not invent an hourly wage.
 
-1. Is the domain included in the price, and what does it cost to renew?
-2. Who makes the edits, and how long does each one take to go live?
-3. What do you keep when you leave: your domain, your files, or both?
+### Is done-for-you cheaper than a builder over three years?
+
+Front Step Sites Launch is $99 a year, or $297 over three years, with the domain included and no setup fee. Three years of Wix Light at the $204 yearly rate is $612 before tax, and three years of Squarespace Basic at $228 is $684, before later domain renewals. The cheaper cash total is Launch if those rates hold.
+
+That comparison is cash, not hours. If you will keep a builder current, the editor can be worth the difference. Neither total includes sales tax or a separate redesign quote.
+
+{{launch-cta}}
+
+## Short reviews
+
+Wix Light is the editor to try when you want layout control. The before-tax yearly rate is the $17 per month figure above. You write the pages and you make every later change. A $0 Wix address uses a Wix subdomain. A custom domain starts on a paid plan. Storage on Light is 2 GB, with two collaborators. Stores, scheduling, and payments sit on higher Wix plans. See vendor pricing before you assume the Light rate covers them.
+
+Squarespace Basic is the US plan at $228 a year or $25 a month. The templates are more guided than a blank layout. You still write and edit. The first-year domain does not repeat in years two and three.
+
+GoDaddy's builder page, checked 2026-12-09, does not list a dollar price. See vendor pricing. A freelancer quote is also see vendor pricing. Ask who owns the domain and what a later text change costs.
+
+Front Step Sites is a done-for-you website service for small businesses. Launch is $99 a year. Grow is $29 a month or $290 a year. There is no setup fee. You do not get an editor. You describe the change, and we publish it, within four coherent marketing updates per Central calendar month. The day-to-day scope is in [what Front Step Sites does and who it is for](/blog/what-front-step-sites-does-and-who-its-for/) and [what $99 covers for hosting and maintenance](/blog/website-hosting-and-maintenance-what-99-covers/). We do not build booking, payment, store, or custom backend applications. We can link to a tool you already use. A full redesign or a new logo needs a separate design quote. Nothing here promises rankings, calls, or leads.
+
+Build it yourself if you can finish a real service page, you will update hours without a reminder, you want to change the layout at night, and the domain registrant is you. Use a done-for-you plan if the editor is the task that keeps slipping.
+
+## What you own (domain, content) and how to leave
+
+The cash table is not the whole exit. Answer these three questions in writing before you pay.
+
+| Question | Builder subscription | Done-for-you build |
+| --- | --- | --- |
+| Who owns the domain? | You, if the registrant is you and you can log in. A first-year domain offer still renews later. | You. Front Step Sites registers it in your name. |
+| Who maintains it? | You, in the editor, for as long as you want the site to stay accurate. | Front Step Sites, from requests, within the plan's monthly update count. |
+| What happens when something breaks? | You fix it, or you pay someone who can log in. | Front Step Sites keeps the site running. You still check that the business facts are true. |
+
+If you own the domain, you can point it somewhere else. Whether the pages export as files depends on that builder's current terms. The steps are in [how to leave a web designer and keep your domain and site](/blog/how-to-leave-a-web-designer-and-keep-your-domain-and-site/). Take the domain, the words you approved, and the photos you supplied. Do not assume a template layout moves intact.
 
 ## Frequently asked questions
 
-### What is the alternative to using a website builder myself?
+### Can I move off Wix later?
 
-A done-for-you service is the alternative when you want a provider to write, build, and maintain the pages from your approved facts. Front Step Sites is one such service for small businesses; a self-serve builder remains the better fit when you want direct control over every edit.
+Yes, if the domain is registered in your name. You point that domain at the next host. Wix does not promise that every design exports as files another tool can open, so read the current export terms before you rely on them. Start with the domain check, then follow the leave guide linked above.
 
-### Is Wix or Squarespace the better builder for a small business?
+### Do builders include a domain?
 
-Neither is better for every business. Pick the one whose editor you can use without help in an afternoon. Build one test page with your services, a photo, and your phone number in each builder before you pay for either.
+Sometimes for the first year, not as a permanent inclusion. Wix's plan guide includes a custom domain for the first year on Light. Squarespace includes one year on an annual plan, then renewal is at its standard rate. Front Step Sites includes the domain on Launch and Grow, in your name.
 
-### Do I need a builder if I already have a Google Site?
+### Is GoDaddy cheaper?
 
-Not right away. A Google Site can carry a basic brochure site. Google says only the owner of a site can connect a custom domain to it, so confirm that you are the owner before you try. If the site has grown beyond a few pages, compare it with a builder before you move customers to a new address.
+This page cannot say yes. GoDaddy's website builder page did not list a dollar price on 2026-12-09. See vendor pricing, then add your time and any domain renewal. A lower sticker price that still leaves you writing and editing is not automatically cheaper than Launch at $99 a year.
 
-### Is the domain included in a builder plan?
+### What about Google Sites?
 
-Check before you pay. Squarespace includes one year of domain registration on plans bought for an annual term, according to its pricing page. For any builder, read the terms for renewal, because the domain may cost extra after the first year.
+Google Sites can hold a few simple pages. This page does not quote a Google Sites price. See vendor pricing, and read [Google Sites alternatives for a business](/blog/google-sites-alternatives-for-a-business/) before you commit a custom domain to it. Separate service pages and someone else updating them is a builder or done-for-you choice.
 
-### How often will I need to edit my site?
+### Do I need a blog?
 
-Count your real updates for one month before you choose. Include new photos, changed hours, new services, and seasonal pages. If that comes to more than a couple of hours a month, a done-for-you service is worth comparing. No platform guarantees a ranking, so keep your service pages accurate and current whichever route you take.
+No. A local service site can be useful with a homepage, service pages, the area you cover, and a working phone link. Add a blog only if you will keep the posts accurate. A blog does not promise rankings or calls. If you will not write it, do not buy it as an extra.
 
-## The short version
+### Who writes the text?
 
-A builder fits an owner who likes the editor and has time each week. A done-for-you site fits an owner who would rather send a request than make the change. Check the domain, the edits, and the exit terms before you pay, then choose the option you will keep current. If you want the edits handled, [Front Step Sites](/) is $99 a year with the domain included and no setup fee.
+You do, on Wix, Squarespace, or GoDaddy, unless you pay a writer. Front Step Sites writes the site from business facts you supply and approve, and you approve the words before they go live. You still have to say which services you offer, which towns you cover, and which claims you will not make.
+
+{{launch-cta}}

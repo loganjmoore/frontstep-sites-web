@@ -45,7 +45,7 @@ Facebook alone is a reasonable temporary choice when your business is small, ref
 
 A website still requires upkeep. Someone must correct service areas, update phone details, replace expired credential information, and remove unavailable services. A stale website can create the same confusion as a stale Facebook page.
 
-If you hire help, ask how changes are requested, who handles them, and what happens if you leave. The guide to [website builders versus done-for-you services](/blog/website-builders-vs-done-for-you-websites/) can help you compare time commitments. Avoid buying a large site simply because a seller promises a flood of tree removal leads.
+If you hire help, ask how changes are requested, who handles them, and what happens if you leave. The guide to [website builders versus done-for-you services](/blog/best-web-builder-sites-for-a-small-business/) can help you compare time commitments. Avoid buying a large site simply because a seller promises a flood of tree removal leads.
 
 Start with the smallest site that answers the recurring questions well. A clear service overview, real evidence, and a working contact route may solve the immediate problem. Add pages when you have a distinct service or useful information that needs its own space.
 

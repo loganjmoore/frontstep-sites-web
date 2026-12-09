@@ -81,7 +81,7 @@ A small-business website usually does not need custom software when its main job
 
 It also does not need a page for every town when each page would repeat the same vague text. One accurate service-area explanation can be more useful. New pages earn their place by answering a different question, describing a real service, or supporting a distinct customer action.
 
-Ownership is simpler than technical sophistication. Know who controls the domain, who updates the content, and who receives form messages. The [builder versus done-for-you guide](/blog/website-builders-vs-done-for-you-websites/) can help you choose who handles the work after launch. If you would rather hand off the writing, build, hosting, and updates, see the [done-for-you website creator from Front Step Sites](/).
+Ownership is simpler than technical sophistication. Know who controls the domain, who updates the content, and who receives form messages. The [builder versus done-for-you guide](/blog/best-web-builder-sites-for-a-small-business/) can help you choose who handles the work after launch. If you would rather hand off the writing, build, hosting, and updates, see the [done-for-you website creator from Front Step Sites](/).
 
 ## Frequently asked questions
 

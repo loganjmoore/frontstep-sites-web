@@ -28,7 +28,7 @@ You do not need to buy a separate hosting account just because someone says ever
 
 Also distinguish hosting from website work. Keeping a site available is different from writing a new service page, replacing photos, or changing your hours. A hosting plan does not automatically mean someone is responsible for those edits.
 
-The [website builder versus done-for-you guide](/blog/website-builders-vs-done-for-you-websites/) can help you decide who should handle the editing. That choice is often more relevant to your working week than the technical name of the hosting package.
+The [website builder versus done-for-you guide](/blog/best-web-builder-sites-for-a-small-business/) can help you decide who should handle the editing. That choice is often more relevant to your working week than the technical name of the hosting package.
 
 ## Ask for the basics your business actually needs
 

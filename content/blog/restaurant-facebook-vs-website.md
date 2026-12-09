@@ -53,7 +53,7 @@ A website becomes more useful as the decisions multiply. Separate meal periods, 
 
 Consider who will maintain it. Menu changes should trigger updates wherever customers read the menu. If nobody owns that task, an outdated website can create disputes over dishes, prices, or hours. Choose a setup that fits the time and support available to your team.
 
-Our guide to [website builders versus done-for-you websites](/blog/website-builders-vs-done-for-you-websites/) helps you think through that responsibility. Focus on keeping the essential information accurate rather than buying features the restaurant will not use.
+Our guide to [website builders versus done-for-you websites](/blog/best-web-builder-sites-for-a-small-business/) helps you think through that responsibility. Focus on keeping the essential information accurate rather than buying features the restaurant will not use.
 
 ## Let each channel point to the same facts
 

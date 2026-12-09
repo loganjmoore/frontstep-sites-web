@@ -73,7 +73,7 @@ A one-page site usually takes less owner time to review, while a multi-page webs
 
 Front Step Sites charges $99 a year for its Launch plan, with the domain included and no setup fee. The plan includes four coherent marketing updates per Central calendar month. That price is the same product fact whether the initial business site needs one page or several straightforward pages; booking, payment, store and custom backend applications are not offered; links to existing providers are allowed.
 
-If you are choosing who will do the work, [website builders and done-for-you websites](/blog/website-builders-vs-done-for-you-websites/) compares control, editing, and responsibility. The [three-year website cost check](/blog/website-maker-or-done-for-you-three-year-cost/) adds subscription and owner-time examples.
+If you are choosing who will do the work, [website builders and done-for-you websites](/blog/best-web-builder-sites-for-a-small-business/) compares control, editing, and responsibility. The [three-year website cost check](/blog/website-maker-or-done-for-you-three-year-cost/) adds subscription and owner-time examples.
 
 ## What does a worked page plan look like?
 

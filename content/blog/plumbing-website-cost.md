@@ -29,7 +29,7 @@ A done-for-you service can suit an owner who wants to send business details and 
 
 Freelancer and agency costs vary widely. A typical custom project is often a few thousand dollars, while more involved work can run substantially higher. Treat that as a broad planning range, not a price promise. An agency may fit a company coordinating multiple locations, advertising campaigns, and a larger marketing effort.
 
-The [done-for-you versus DIY guide](/blog/done-for-you-website-vs-building-it-yourself/) can help you decide how much website work you want on your own plate.
+The [done-for-you versus DIY guide](/blog/best-web-builder-sites-for-a-small-business/) can help you decide how much website work you want on your own plate.
 
 ## Understand what makes a plumbing quote grow
 

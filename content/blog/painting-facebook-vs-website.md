@@ -45,7 +45,7 @@ Facebook and a website both need accurate information. Choosing both does not me
 
 The real cost includes your attention. If you spend evenings answering questions that a clear service page could handle, consider that workload. If your current setup already produces suitable inquiries and you are fully booked, start small rather than building pages you cannot maintain.
 
-Ask a website provider who updates services, prices, photos, and availability, and how you request changes. Confirm who owns the domain and what happens if you leave. Our guide to [website builders versus done-for-you websites](/blog/website-builders-vs-done-for-you-websites/) helps compare the work involved.
+Ask a website provider who updates services, prices, photos, and availability, and how you request changes. Confirm who owns the domain and what happens if you leave. Our guide to [website builders versus done-for-you websites](/blog/best-web-builder-sites-for-a-small-business/) helps compare the work involved.
 
 Avoid choosing based on promised rankings or a fixed number of leads. A website can clarify your offer and make contact easier, but it cannot make every visitor need a repaint or fit your schedule. Evaluate whether it reduces confusion and supports the kind of jobs you want.
 

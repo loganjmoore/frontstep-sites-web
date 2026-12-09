@@ -1,100 +1,97 @@
 ---
-title: Front Step Sites vs. Squarespace
-description: Compare Front Step Sites and Squarespace for your local business, including price, editing work, domain control, and who each website option fits.
-slug: front-step-sites-vs-squarespace-for-a-local-business
-cluster: compare
-answer: Front Step Sites fits a local business owner who wants to request website changes rather than make them personally. Squarespace fits an owner who wants to build and edit their own site. Compare the price, your available time, and how often you need updates, then check that your chosen option handles your actual requirements.
-lead: Front Step Sites is a done-for-you website service for small businesses that want to hand off their website changes; Squarespace is a do-it-yourself website builder for owners who want to edit their own pages.
-updated: 2026-10-03
+title: "Front Step Sites vs Squarespace (2026): $99 a Year Done-for-You vs Building It Yourself"
+h1: "Front Step Sites vs Squarespace"
+description: "Squarespace Basic is $228 a year in the US, and you build it. Front Step Sites is $99 a year and we build and maintain it."
+slug: "front-step-sites-vs-squarespace-for-a-local-business"
+cluster: "compare"
+lead: "Squarespace Basic is $228 a year in the US, or $25 a month, and you build the site. Front Step Sites Launch is $99 a year with the domain included, and we build and maintain it. Launch is the lower cash price on the yearly rate. Squarespace costs less only if you ignore your time."
+answer: "Front Step Sites is a done-for-you website service at $99 a year on Launch, with the domain included. Squarespace Basic is a builder you edit yourself, at $228 a year or $25 a month for US customers. Choose Squarespace for the editor. Choose Launch to hand off the writing and updates."
+published: "2026-10-03"
+updated: "2026-12-09"
+mobileWideTable: "true"
+tableRegionLabel: "Front Step Sites and Squarespace cost, editing, and domain comparison"
+launchCtaInBody: "true"
 ---
 
-Front Step Sites is a done-for-you website service for small businesses, priced at $99 a year with the domain included, while Squarespace is a do-it-yourself website builder you edit directly. Is Front Step Sites or Squarespace the better choice for your local business? Front Step Sites is worth considering if you want to hand off website work, while Squarespace is worth considering if you want to build and edit the pages yourself. The choice comes down to how you want the work done, as well as what you pay.
+Front Step Sites is a done-for-you website service for small businesses in the United States. Squarespace is a website builder you use yourself. Prices checked 2026-12-09. The Wix page is [Front Step Sites vs Wix](/blog/front-step-sites-vs-wix-for-a-small-business-website/). The wider field is [best website builder for a small business](/blog/best-web-builder-sites-for-a-small-business/).
 
-## Front Step Sites vs. Squarespace at a glance
+## Is Squarespace cheaper than a done-for-you site?
 
-| | Squarespace | Front Step Sites |
-|---|---|---|
-| Price/yr | $19/mo billed annually (about $228/yr) | $99/yr |
-| Setup fee | $0 | $0 |
-| Who builds the site | You build it yourself in the Squarespace editor | Built by Front Step Sites from your answers to a short questionnaire |
-| Who writes the copy | You | Front Step Sites writes it, and you approve it before it goes live |
-| Hosting and SSL | Not covered on this page; check Squarespace's current plan terms | Included |
-| Who fixes problems | You do | Front Step Sites keeps the site running; you ask for changes in your account |
-| Domain | Free for the first year on an annual plan, then renews separately | Included, registered in your name, no transfer fee to leave |
-| How changes are made | You edit it yourself in the Squarespace editor | Write a plain-English request in your account (four per Central calendar month on Launch) |
+Squarespace Basic is $228 a year in the US, or $25 a month, and you build the site. Front Step Sites Launch is $99 a year with the domain included, and we build and maintain it. Launch is the lower cash price on the yearly rate. Squarespace costs less only if you ignore your time.
 
-## Compare the stated prices carefully
+## Side by side (cost, setup time, who edits, domain, leaving)
 
-Front Step Sites costs $99 a year with the domain included and no setup fee. For US customers paying in USD, [Squarespace Basic](https://www.squarespace.com/pricing) is $19/month billed annually as of September 2026. Check the current checkout terms before purchasing, including billing arrangements and any separate services you need.
+There is no setup fee on Launch. Building the pages is your time on Squarespace and part of the plan on Launch. You approve the Front Step Sites page before it goes live.
 
-Do not turn those figures into a complete comparison without considering the work. List who will prepare the writing, select photographs, check the pages, and make later changes. Then identify which tasks you want to do yourself and which you would pay someone to handle.
+| | Squarespace Basic (US) | Front Step Sites Launch |
+| --- | --- | --- |
+| Price | $228 a year, or $25 a month ($300 a year at that monthly rate) | $99 a year. Grow is $29 a month or $290 a year. |
+| Who builds it | You, in the Squarespace editor | Front Step Sites, from a 10-minute questionnaire |
+| Who edits later | You | You write a request. Four coherent marketing updates per Central calendar month. |
+| Domain | One year of registration on an annual plan, then renewal at Squarespace's standard rate | Included, registered in your name, no transfer fee to leave |
+| Hosting | Included with the Squarespace plan | Included |
+| If you leave | Move a domain you control. What you can export depends on Squarespace's current terms. | Cancel in Billing. Service runs through the paid term. Take the domain. |
 
-If you want help deciding how much of the work to take on, read our broader guide to [website builders vs done-for-you websites](/blog/website-builders-vs-done-for-you-websites/). A lower bill does not settle every decision. Someone who enjoys editing may value direct control, while a contractor with a full appointment book may prefer requesting changes.
+Checked 2026-12-09 on [Squarespace's pricing page](https://www.squarespace.com/pricing). US Basic is $228.00 a year and $25.00 a month. $228 divided by 12 is $19 a month. Basic includes two contributors. An annual plan includes one year of domain registration on an available domain at the cheapest tier. That domain renews at the standard rate. You can also attach a domain you already own.
 
-## Decide whether you want to build the pages
+Three years of yearly Basic is $684 before later domain renewals. Three years of monthly Basic is $900. Three years of Launch is $297. Grow yearly is $870 over three years. What the service includes is in [what Front Step Sites does and who it is for](/blog/what-front-step-sites-does-and-who-its-for/). A subscription versus a one-time project is in [website subscription vs a one-time build](/blog/website-subscription-vs-one-time-website-build/).
 
-[Squarespace's website builder](https://www.squarespace.com/) provides tools and templates for creating your own website. That approach may suit you if you want to choose the layout and work on it directly. Spend time with the editing process before deciding whether you enjoy it.
+## What does Squarespace cost per year in 2026?
 
-Try working with your actual business material rather than judging a polished sample. A deck builder might use photos showing a completed stairway, explain the materials offered, and describe how site visits work. Those details reveal whether the page supports the business better than a stock photograph does.
+Squarespace's pricing page, checked 2026-12-09, lists US Basic at $228 a year and $25 a month. The annual price is $19 a month when you divide $228 by 12. An annual plan includes one year of domain registration, then renewal is at Squarespace's standard rate. Taxes can change the checkout total.
 
-If you choose a done-for-you approach, you still need to provide the facts. Write down your services, service area, contact details, and anything customers regularly misunderstand. You should also review the finished wording. No one should describe your company as offering emergency repairs or free estimates unless you actually do.
+## Who updates the site?
 
-## Match the change process to your working week
+You update a Squarespace site in the editor. Front Step Sites updates the site when you send a request. Launch and Grow each include four coherent marketing updates per Central calendar month. A full redesign or a new logo is a separate design quote, not one of those updates.
 
-On the Front Step Sites $99 plan, you get four coherent marketing updates per Central calendar month. You ask for changes by writing in your account. Consider whether that request process and pace fit your normal needs.
+## Can I edit the site myself?
 
-The Grow plan is $29/month or $290/year. It includes four coherent marketing updates per Central calendar month and Google reviews shown on the site. New pages, blog posts, and local SEO setup are included. Choose based on work you expect to need, rather than assuming a larger plan is automatically necessary.
+On Squarespace, yes. The editor is the product. On Front Step Sites, no. There is no do-it-yourself editor on Launch or Grow. You describe the change and we publish it. Choose Squarespace when you want that control tonight. Choose Front Step Sites when you want the change done without opening an editor.
 
-For a DIY approach, decide who will actually make edits when business gets busy. If you want to adjust wording yourself as you think of it, working in a builder may suit you better. If updates tend to sit on your list until you can ask someone else, a request-based service may fit better.
+## Can I take my domain if I leave?
 
-## Judge the result by a real local inquiry
+You can take a domain registered in your name. Squarespace's annual plan includes the first year of registration, then you renew it or move it. Front Step Sites registers the domain in your name from the start. You can leave any time, with no transfer fee, after the registry's 60-day lock on a new registration or transfer.
 
-Choose a situation your customers recognize. A homeowner wants a fence repaired after a storm. They need to know whether you repair existing fences, serve their neighborhood, and want photographs before preparing an estimate. The website should answer those questions plainly.
+The sequence is in [how to leave a web designer and keep your domain and site](/blog/how-to-leave-a-web-designer-and-keep-your-domain-and-site/).
 
-Use that situation to test either option:
+## Which is better for SEO?
 
-- Can you find the relevant service without guessing?
-- Is the service area clear?
-- Do the photos show the kind of work being offered?
-- Does the contact method work on a phone?
-- Does the page explain what happens after an inquiry?
+Neither choice is a ranking product. Squarespace gives you fields and a site you maintain. Front Step Sites includes local SEO setup on Launch and still needs your real services, area, and phone number. This page does not promise rankings, calls, or leads. A polished template with the wrong hours will not outperform a plain page with the right ones.
 
-Read our guide to [what makes a local business website trustworthy](/blog/what-makes-a-local-business-website-trustworthy/) for the details that deserve space on the page. A good-looking layout is useful, but it needs honest information and a working route to the business. Do not accept a promise of rankings or a certain number of leads as a substitute.
+{{launch-cta}}
 
-## Separate domain control from website portability
+## Pick Squarespace if
 
-Front Step Sites registers the domain in the customer's own name. You can leave any time and take the domain, with no transfer fee. That is a specific domain promise; it should not be read as a promise that a complete website can move unchanged to another platform.
+Pick Squarespace if you will write the pages, you accept $228 a year or $25 a month in the US, and you have checked the domain renewal after year one. If the last edit is already late, the template is not the problem.
 
-For either option, ask what happens to your pages, images, and any other services if you leave. Keep original photos and approved website text in your own files. Know which account receives renewal notices and who can make account changes.
+## Pick Front Step Sites if
 
-Our guide to [who owns your domain name](/blog/who-owns-your-domain-name-and-why-it-matters/) explains the distinction between registration and the work a website provider does. Resolve those questions while choosing a provider. A familiar business address on signs and work vehicles deserves a clear record of ownership and access.
-
-## Choose according to the work you want to keep
-
-Squarespace may fit better when you want to manage the layout and content personally, enjoy making adjustments, and can reserve time for the website. It can also be a sensible choice if someone in your business already handles the site well. Do not replace a working process just because another option exists. If your site is still a Google Site, the [Google Sites alternatives for a business](/blog/google-sites-alternatives-for-a-business/) guide compares the free option with the other two.
-
-Front Step Sites may fit better when you want to write a request, provide the necessary facts, and have website changes handled for you. Match the plan's request allowance and timing to the way your business runs.
-
-For either choice, list requirements that go beyond ordinary pages and inquiries. Ask for confirmation before buying anything essential to your operations. Use our guide to [what to ask before hiring someone to build your website](/blog/what-to-ask-before-you-hire-someone-to-build-your-website/) to make that conversation concrete.
+Pick Front Step Sites if you want the writing, hosting, and ordinary updates handled. Launch at $99 a year includes the domain and has no setup fee. Grow at $29 a month or $290 a year is the step up when you want Google reviews on the site. You will complete the 10-minute questionnaire and approve the copy. Four marketing updates per Central calendar month covers the changes you make. You do not need a booking app, a payment app, or a store built for you. Open the [plumbing sample](/plumber/) or the [cleaning example](/examples/cleaning/). Both are fictional.
 
 ## Frequently asked questions
 
-### Is Front Step Sites cheaper than Squarespace?
+### Is there a setup fee?
 
-The stated prices are $99 a year for Front Step Sites and US$19/month billed annually for US Squarespace Basic customers as of September 2026. Front Step Sites includes the domain and has no setup fee. Compare the work and any additional services you need before deciding what the complete arrangement will cost.
+No. You pay Launch at $99 a year or Grow at $29 a month or $290 a year. There is no setup fee on top of the plan. Squarespace's price is the subscription on its pricing page. Building those pages is your time, not a second invoice from us.
 
-### Is Squarespace a bad choice for a trades business?
+### How fast is launch?
 
-No, a trades business can reasonably choose a builder when someone wants to manage the website. What matters is whether the site clearly explains the work, coverage area, and way to get in touch. Your willingness to keep it accurate is part of the decision.
+You check out, sign in, and complete the 10-minute business questionnaire. We build from those answers and you approve the site before it is published. We do not advertise a fixed number of days from payment to the day the site goes live.
 
-### Which Front Step Sites plan fits occasional updates?
+### What if I want a booking tool?
 
-The $99 plan includes four coherent marketing updates per Central calendar month. Compare that with the changes you expect, such as new hours or replacing job photos. If you want Google reviews shown on your site, consider whether Grow's terms match those needs.
+We do not build booking, payment, store, or custom backend applications. We can link to a provider you already use. Building that booking system is outside Launch and Grow, so the project needs a different vendor.
 
-### Will switching providers bring more customers?
+### Can I see examples?
 
-A provider change alone does not establish that. First identify the problem you want to solve, such as outdated services or a contact form that does not reach you. Check whether the proposed change fixes that problem, and keep track of actual inquiries afterward.
+Yes. Open the [plumbing sample](/plumber/) and the [cleaning example](/examples/cleaning/). Both are fictional pages. They show how a local service page is laid out. They are not a promise about calls, rankings, or the town you serve.
 
-## The short version
+### Is hosting included?
 
-Choose Squarespace if you want to build and edit your own website and have time to maintain it. Consider a request-based service if you prefer handing off that work. Check the scope, update process, and domain arrangements before deciding. [Front Step Sites](/) offers its $99 yearly plan with the domain included, no setup fee, and four coherent marketing updates per Central calendar month.
+Yes on Launch and on Grow. Front Step Sites does not bill a second hosting line for the site we build. Squarespace includes hosting on the plan you pay Squarespace, and you still edit that Squarespace site yourself after you pay.
+
+### How do I cancel?
+
+Cancel any time from the Billing page. That stops the next renewal. The site remains up through the time you have paid for. Your domain stays in your name, and there is no transfer fee to move it. The usual 60-day registry lock on a new registration still applies.
+
+{{launch-cta}}

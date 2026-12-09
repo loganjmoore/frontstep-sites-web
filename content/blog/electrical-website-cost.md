@@ -29,7 +29,7 @@ A done-for-you service can fit an owner who prefers to supply business informati
 
 Typical freelancer or agency projects often cost a few thousand dollars, with more involved custom work running considerably higher. This is a broad planning range, not a quoted fee. Custom work can make sense for complex project portfolios, multiple audiences, or a larger marketing program.
 
-The [done-for-you versus building-it-yourself guide](/blog/done-for-you-website-vs-building-it-yourself/) can help you choose the level of involvement that fits your working week.
+The [done-for-you versus building-it-yourself guide](/blog/best-web-builder-sites-for-a-small-business/) can help you choose the level of involvement that fits your working week.
 
 ## Pay for explanations that help customers choose
 
