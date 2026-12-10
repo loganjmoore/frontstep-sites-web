@@ -1726,5 +1726,11 @@
   "title": "How Much Does a Small Business Website Cost in 2026?",
   "cluster": "compare",
   "angle": "a cost hub that compares DIY builders, freelancers, agencies, and Front Step Sites with year-one and three-year totals, then links every trade cost page"
+ },
+ {
+  "slug": "tiny-url-sites-compared-pick-by-link-job",
+  "title": "Tiny URL Sites Compared: Pick by Link Job",
+  "cluster": "compare",
+  "angle": "a use-case comparison of one-off, editable, branded, and automated short links, with redirect and provider-dependency checks"
  }
 ]

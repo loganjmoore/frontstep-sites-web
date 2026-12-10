@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "verifier": "seo-worker-v1",
+  "postFile": "content/blog/tiny-url-sites-compared-pick-by-link-job.md",
+  "artifact": ".seo-evidence/aac02e813515857b55dba71c.json",
+  "verifiedAt": "2026-12-10T18:55:30.771Z",
+  "sourceFiles": [
+    {
+      "path": "index.html",
+      "sha256": "ab36f88ee3efb805522cd722065aad13ffb4306e30ac724e9c19835ccdafb479",
+      "excerpt": "            <tr><th scope=\"row\">Launch<small>4 marketing updates/month</small></th><td>$99 yearly</td><td>$99<small>$8.25/month equivalent</small></td></tr>\n            <tr><th scope=\"row\">Grow monthly<small>4 marketing updates/month</small></th><td>$29 monthly</td><td>$348<small>12 monthly payments</small></td></tr>\n            <tr><th scope=\"row\">Grow yearly<small>4 marketing updates/month</small></th><td>$290 yearly</td><td>$290<small>$24.17/month equivalent</small></td></tr>"
+    }
+  ],
+  "example": {
+    "description": "Subtract the tracked Launch annual price from the tracked Grow annual price.",
+    "operation": "subtract",
+    "inputs": [
+      290,
+      99
+    ],
+    "result": 191,
+    "excerpt": "The source-backed cost check shows that a link tool and the destination website belong on separate budget lines. Front Step Sites’ tracked plan table lists Launch at $99 yearly and Grow yearly at $290, so the annual difference is `$290 - $99 = $191`.",
+    "reproducedBy": "worker arithmetic"
+  },
+  "references": [
+    {
+      "url": "https://datatracker.ietf.org/doc/rfc9205/",
+      "status": 200,
+      "sha256": "2a40adbce46087eeb5c1f63f4f2434dfbe0915b8541b1d3bf2cce2782affa561",
+      "sourceExcerpt": "The 3xx series of status codes specified in Section 15.4 of [HTTP] directs the user agent to another resource to satisfy the request. The most common of these are 301, 302, 307, and 308, all of which use the Location response header field to indicate where the client should resend the request.",
+      "supportingClaim": "The Internet Engineering Task Force explains the underlying mechanism in [RFC 9205](https://datatracker.ietf.org/doc/rfc9205/): “The 3xx series of status codes ... directs the user agent to another resource to satisfy the request.”",
+      "primarySourceRationale": "The IETF standards-track RFC defines the HTTP redirection behavior described in the post."
+    },
+    {
+      "url": "https://tinyurl.com/blog/whats-included-in-tinyurls-free-plan/",
+      "status": 200,
+      "sha256": "374890412b2e9260900982bf282ac0d00cec20d913e2911c8635ccd33aaac2a6",
+      "sourceExcerpt": "The TinyURL Free Plan provides essential link-shortening functionality using our default domain: http://tinyurl.com . It’s designed for users who need a simple, reliable way to shorten and share links without worrying about expiration or ongoing maintenance. Key Features of the Free Plan: Shorten URLs with http://tinyurl.com – Create short links instantly. Automatic QR Code generation – Each shortened link comes with a QR code for easy offline sharing. Link history management – View a list of all links you’ve created directly in your account. Custom alias support – Personalize your shortened link’s alias for easier recall. Permanent redirects – Links created on TinyURL never expire, ensuring uninterrupted redirection for your users.",
+      "supportingClaim": "[TinyURL’s April 9, 2026 free-plan page](https://tinyurl.com/blog/whats-included-in-tinyurls-free-plan/) says its free plan uses the tinyurl.com domain and includes QR code generation, link history, custom aliases, and links that do not expire.",
+      "primarySourceRationale": "TinyURL is the authoritative publisher for the features and policy of its own free plan."
+    },
+    {
+      "url": "https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/",
+      "status": 200,
+      "sha256": "6c79cc3457bfeff22b1538fab9f2fb615d216bbf0eaf756784dfd9113b274c1e",
+      "sourceExcerpt": "In 2018, we announced the deprecation and transition of Google URL Shortener because of the changes we’ve seen in how people find content on the internet, and the number of new popular URL shortening services that emerged in that time. This meant that we no longer accepted new URLs to shorten but that we would continue serving existing URLs.",
+      "supportingClaim": "[Google’s developer blog](https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/) says it stopped accepting new goo.gl URLs after announcing deprecation in 2018.",
+      "primarySourceRationale": "Google’s developer team is the authoritative source for the status of Google URL Shortener."
+    }
+  ],
+  "claimRationale": "The comparison separates standardized redirect mechanics from provider feature claims, labels those claims as self-published, and limits the product calculation to prices present in tracked repository source."
+}
