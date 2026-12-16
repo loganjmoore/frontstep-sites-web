@@ -1099,6 +1099,8 @@ function main() {
     { loc: "/blog/trades/", lastmod: unchangedDate("/blog/trades/") },
     ...hubClusters.map((h) => ({ loc: `/blog/${h.cluster}/`, lastmod: unchangedDate(`/blog/${h.cluster}/`) })),
     ...articles.map((a) => ({ loc: `/blog/${a.slug}/`, lastmod: a.updated })),
+    // Help center pages are built by tools/build-help.mjs; keep them in the sitemap.
+    ...(existsSync(join(WEB, "content", "help.json")) ? (() => { const h = JSON.parse(readFileSync(join(WEB, "content", "help.json"), "utf8")); const d = h.published || today; return [{ loc: "/help/", lastmod: d }, ...h.articles.map((a) => ({ loc: `/help/${a.slug}/`, lastmod: d }))]; })() : []),
   ];
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
     .map((u) => `  <url><loc>${SITE}${u.loc}</loc><lastmod>${u.lastmod}</lastmod></url>`)
@@ -1151,6 +1153,10 @@ function main() {
   llmsLines.push("");
   for (const a of articles) {
     llmsLines.push(`- [${a.title}](${SITE}/blog/${a.slug}/): ${a.llmsDescription || (a.slug === "can-you-run-a-business-website-on-canva" ? a.description : firstSentence(a.answer))}`);
+  }
+  if (existsSync(join(WEB, "content", "help.json"))) {
+    const h = JSON.parse(readFileSync(join(WEB, "content", "help.json"), "utf8"));
+    llmsLines.push("", "## Help center", "", `- [${h.hubTitle}](${SITE}/help/): ${h.hubDescription}`, ...h.articles.map((a) => `- [${a.title}](${SITE}/help/${a.slug}/): ${a.description}`));
   }
   writeFileSync(join(WEB, "llms.txt"), llmsLines.join("\n") + "\n");
 

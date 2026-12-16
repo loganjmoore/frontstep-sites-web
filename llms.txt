@@ -290,3 +290,29 @@
 - [Create a Website With Wix: 9-Point Launch Checklist](https://frontstepsites.com/blog/create-a-website-with-wix-launch-checklist/): Create and launch a Wix website with nine pass checks for business facts, pages, mobile layout, domain, search setup, and live contact testing.
 - [How Much Does a Small Business Website Cost in 2026? DIY, Freelancer, Agency and $99/yr](https://frontstepsites.com/blog/small-business-website-cost/): Year-one and three-year website costs for Wix, Squarespace, GoDaddy, a freelancer, an agency, and Front Step Sites, with prices checked on 2026-12-09.
 - [Tiny URL Sites Compared: Pick by Link Job](https://frontstepsites.com/blog/tiny-url-sites-compared-pick-by-link-job/): Compare tiny URL sites by job: one-off sharing, editable links, branded domains, and API or bulk link creation.
+
+## Help center
+
+- [Front Step Sites Help Center](https://frontstepsites.com/help/): Get help with your website, questionnaire, change requests, domain, billing, and leaving Front Step Sites.
+- [Get started after your Launch checkout](https://frontstepsites.com/help/get-started-after-checkout/): Find your next steps after payment, from signing in and answering the questionnaire to reviewing your website before launch.
+- [Complete your business questionnaire](https://frontstepsites.com/help/complete-business-questionnaire/): Provide the business facts Front Step Sites needs to write and build your website after checkout.
+- [Review and approve your website before launch](https://frontstepsites.com/help/approve-your-site-before-launch/): Check your business details, photos, services, and contact route before approving your website for publication.
+- [Request a change to your website](https://frontstepsites.com/help/request-a-website-change/): Send a clear website change request through your customer account and review the result after publication.
+- [Plan your monthly marketing updates](https://frontstepsites.com/help/understand-monthly-marketing-updates/): Understand the four monthly updates, the Central calendar reset, and which requests count toward your allowance.
+- [Update your hours, prices, or contact details](https://frontstepsites.com/help/update-hours-prices-and-contact-details/): Request accurate changes to your website's business hours, prices, phone number, address, or service information.
+- [Request a new page or local blog post](https://frontstepsites.com/help/request-a-page-or-blog-post/): Give Front Step Sites the business facts and customer questions needed for a useful new page or blog post.
+- [Ask for a correction or undo a website change](https://frontstepsites.com/help/correct-or-undo-a-change/): Identify an incorrect update, provide the right information, or ask Front Step Sites to undo a published change.
+- [Arrange the domain included with your website](https://frontstepsites.com/help/arrange-your-included-domain/): Provide your domain needs and understand ownership, included registration, and what happens if you leave.
+- [Connect a domain you already own](https://frontstepsites.com/help/connect-an-existing-domain/): Tell Front Step Sites about your existing domain and arrange to point it at your new business website.
+- [Transfer your existing domain to Front Step Sites](https://frontstepsites.com/help/transfer-an-existing-domain/): Arrange an existing-domain transfer, keep ownership in your name, and account for the registry's transfer lock.
+- [Move your domain to another provider](https://frontstepsites.com/help/move-your-domain-away/): Use Move my domain, receive your transfer code from the registrar, and arrange your next provider.
+- [Link your Google Business Profile](https://frontstepsites.com/help/link-google-business-profile/): Provide the correct Google Business Profile link and check that customers reach the right business listing.
+- [Check where your contact form emails arrive](https://frontstepsites.com/help/check-contact-form-emails/): Confirm your contact email, test the website form, and report missing messages with useful details.
+- [Send photos and a logo for your website](https://frontstepsites.com/help/prepare-photos-and-logo/): Prepare business images, explain where to use them, and request photo changes through your customer account.
+- [Check whether your request is included](https://frontstepsites.com/help/check-service-scope/): Separate included marketing website updates from quoted design work and applications the service does not offer.
+- [Review your billing and automatic renewal](https://frontstepsites.com/help/review-billing-and-renewal/): Understand Launch billing, automatic renewal, cancellation timing, and where to manage your subscription.
+- [Respond to a failed subscription payment](https://frontstepsites.com/help/handle-a-failed-payment/): Use the payment email and your account's Billing page to address an unpaid subscription.
+- [Cancel your subscription and plan your departure](https://frontstepsites.com/help/cancel-your-subscription/): Stop the next renewal, understand your paid service period, and arrange your domain and website files.
+- [Take your website files when you leave](https://frontstepsites.com/help/take-your-website-files/): Coordinate your website files, domain transfer, and cancellation when moving to another provider.
+- [Find privacy information and check content rights](https://frontstepsites.com/help/find-privacy-and-content-information/): Locate the privacy policy, review ownership of supplied content, and ask questions about your information.
+- [Contact Front Step Sites with a clear support request](https://frontstepsites.com/help/contact-support/): Choose the right contact route and include the details needed for website, domain, billing, or privacy questions.
