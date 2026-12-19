@@ -46,6 +46,8 @@ header nav{display:flex;gap:1.2rem;align-items:center;font-weight:600}
 header nav a{text-decoration:none}
 header nav a.hide-sm{display:none}
 @media(min-width:720px){header nav a.hide-sm{display:inline}}
+header nav a.login-link{padding:0 .9rem;white-space:nowrap}
+@media(max-width:520px){header nav{gap:.5rem}header nav a.login-link{padding:0 .6rem}}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font:inherit;font-weight:700;text-decoration:none;border-radius:3px;cursor:pointer;min-height:48px;padding:0 1.2rem;border:2px solid var(--ink);transition:transform .12s ease-out,box-shadow .12s ease-out}
 .btn-primary{background:var(--ink);color:var(--yellow)}
 .btn-primary:hover{box-shadow:0 3px 0 var(--rail-deep);transform:translateY(-1px)}
@@ -246,6 +248,7 @@ footer p{color:var(--ink-2);font-size:.92rem}
       <a class="hide-sm" href="#box">What you get</a>
       <a class="hide-sm" href="#leaving">Leaving</a>
       <a class="hide-sm" href="/blog/">Blog</a>
+      <a class="btn btn-secondary login-link" href="https://app.frontstepsites.com/login">Log in</a>
       <a class="btn btn-primary" href="https://app.frontstepsites.com/get-started">Start Launch — $99/yr</a>
     </nav>
   </div>
