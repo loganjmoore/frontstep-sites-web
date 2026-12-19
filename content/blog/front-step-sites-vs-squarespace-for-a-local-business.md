@@ -1,5 +1,5 @@
 ---
-title: "Front Step Sites vs Squarespace (2026): $99 a Year Done-for-You vs Building It Yourself"
+title: "Front Step Sites vs Squarespace: 2026 Comparison"
 h1: "Front Step Sites vs Squarespace"
 description: "Squarespace Basic is $228 a year in the US, and you build it. Front Step Sites is $99 a year and we build and maintain it."
 slug: "front-step-sites-vs-squarespace-for-a-local-business"
