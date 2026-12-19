@@ -16,213 +16,73 @@ STORY: owner sees what it costs vs doing it themselves, that changes are one pla
 FIRST VIEWPORT: headline top-left; the shelf beneath it with three tags (DIY builder, our Launch tag larger and yellow, Leaving $0); the name box to open a sample directly under the shelf.
 FORM: shelf-tag world, diagnostic comparison-plate staging (seed d7f88bc8).
 -->
+<link rel="stylesheet" href="/assets/home-indigo.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=optional" rel="stylesheet"></noscript>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Roboto+Slab:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --ink:#111312;--ink-2:#474d4b;--ground:#eceeec;--tag:#fff;--yellow:#ffd60a;
-  --rail:#a3aaa9;--rail-deep:#5d6563;--ok:#1d7a45;--line:#cfd4d2;--pending:#9a6700;--ok-wash:#eef7f1;--ink-on-dark:#f1f2f1;--ink-2-on-dark:#c8cdcb;
-  --font:"Archivo","Arial Narrow",system-ui,sans-serif;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:var(--font);font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--ground)}
-a{color:inherit}
-.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
-:focus-visible{outline:3px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 7px var(--yellow)}
-.label{font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-.num{font-stretch:75%;font-weight:800;line-height:.88;letter-spacing:-.01em}
-h1,h2{font-stretch:80%;font-weight:800;line-height:.98;letter-spacing:-.005em;text-wrap:balance}
-h2{font-size:clamp(2rem,4.4vw,3rem);max-width:18ch}
-p.lead{font-size:clamp(1.1rem,2vw,1.3rem);color:var(--ink-2);max-width:52ch}
-
-/* header */
-header{padding:18px 0}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
-.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-weight:800;font-stretch:85%;font-size:1.35rem;letter-spacing:-.005em}
-.brand svg{width:34px;height:34px}
-header nav{display:flex;gap:1.2rem;align-items:center;font-weight:600}
-header nav a{text-decoration:none}
-header nav a.hide-sm{display:none}
-@media(min-width:720px){header nav a.hide-sm{display:inline}}
-header nav a.login-link{padding:0 .9rem;white-space:nowrap}
-@media(max-width:520px){header nav{gap:.5rem}header nav a.login-link{padding:0 .6rem}}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font:inherit;font-weight:700;text-decoration:none;border-radius:3px;cursor:pointer;min-height:48px;padding:0 1.2rem;border:2px solid var(--ink);transition:transform .12s ease-out,box-shadow .12s ease-out}
-.btn-primary{background:var(--ink);color:var(--yellow)}
-.btn-primary:hover{box-shadow:0 3px 0 var(--rail-deep);transform:translateY(-1px)}
-.btn-secondary{background:var(--tag);color:var(--ink)}
-.btn-on-dark{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
-.btn-on-dark:hover{box-shadow:0 3px 0 var(--rail)}
-.btn-secondary:hover{background:var(--ground)}
-@media(max-width:520px){
-  header .wrap{gap:.6rem}
-  .brand{font-size:1.05rem;gap:.4rem}
-  .brand svg{width:30px;height:30px}
-  header .btn{padding:0 .7rem;font-size:.88rem}
-}
-
-/* hero + shelf */
-.hero{padding:20px 0 0}
-.hero h1{font-size:clamp(2.3rem,5vw,3.8rem);max-width:21ch}
-.hero .lead{margin-top:1rem}
-.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:1.2rem}
-.hero-cta p{margin:0;font-weight:700;max-width:36ch}
-.preview-help{margin-top:.8rem;max-width:70ch;color:var(--ink-2);font-size:.95rem}
-.sample-options{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:40px}
-.sample-options .preview-help{flex-basis:100%;margin-top:0}
-.offer-scope{margin-top:24px;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);display:grid}
-.scope-part{padding:14px 0}
-.scope-part + .scope-part{border-top:1px solid var(--line)}
-.scope-part h2{font-size:1rem;line-height:1.2;max-width:none;letter-spacing:0}
-.scope-part ul{margin-top:7px;padding-left:1.1rem;color:var(--ink-2)}
-.scope-part li{margin-top:3px}
-.hub-links{border-top:1px solid var(--line);padding:12px 0;display:flex;flex-wrap:wrap;gap:6px 18px;font-weight:700}
-.hub-links span{color:var(--ink-2);font-weight:600}
-.crawl-index{grid-column:1/-1;border-top:1px solid var(--line);padding:16px 0}
-.crawl-index h2{font-size:1rem;line-height:1.2;max-width:none;letter-spacing:0}
-.crawl-index ul{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:8px;padding:0;list-style:none}
-.crawl-index a{font-weight:700}
-@media(min-width:720px){
-  .offer-scope{grid-template-columns:1fr 1fr}
-  .scope-part{padding-right:20px}
-  .scope-part + .scope-part{border-top:0;border-left:1px solid var(--line);padding-left:20px}
-  .hub-links{grid-column:1/-1}
-}
-.shelf{position:relative;margin-top:40px;padding-bottom:36px}
-.shelf .tags{display:grid;gap:40px;align-items:start;position:relative;z-index:1}
-@media(min-width:860px){.shelf .tags{grid-template-columns:1fr 1.22fr 1fr;gap:28px}}
-/* the steel rail each tag clips onto */
-.rail{position:absolute;left:0;right:0;height:30px;background:linear-gradient(var(--rail),#b9bfbe);border-bottom:5px solid var(--rail-deep)}
-.shelf > .rail{top:34px;display:none}
-@media(min-width:860px){.shelf > .rail{display:block}}
-.slot{position:relative;padding-top:34px}
-.slot > .rail{top:34px;left:-16px;right:-16px}
-@media(min-width:860px){.slot > .rail{display:none}.slot{padding-top:0}}
-@media(min-width:860px){.shelf .tags{padding-top:34px}}
-
-.tag{position:relative;background:var(--tag);border:1.5px solid var(--ink);padding:16px 18px 14px;box-shadow:0 2px 0 rgba(0,0,0,.18);display:grid;grid-template-columns:1fr auto;grid-template-areas:"label label" "desc desc" "price box" "fine fine";gap:6px 12px;transform-origin:50% 0}
-.tag.ours{background:var(--yellow);padding:18px 20px 16px;border-width:2px}
-.tag .label{grid-area:label}
-.tag .desc{grid-area:desc;font-weight:500;color:var(--ink);font-size:1rem;line-height:1.35;max-width:30ch}
-.tag .price{grid-area:price;display:flex;align-items:flex-start;gap:.15rem;margin-top:8px}
-.tag .price .num{font-size:clamp(4.2rem,9vw,5.6rem)}
-.tag.ours .price .num{font-size:clamp(5rem,11vw,7rem)}
-.tag .price .unit{font-weight:700;font-stretch:80%;font-size:1.35rem;margin-top:.35rem}
-.tag .price .cur{font-weight:800;font-stretch:75%;font-size:2rem;margin-top:.25rem}
-.tag .box{grid-area:box;align-self:end;border:1.5px solid var(--ink);background:var(--tag);padding:5px 8px;text-align:left;min-width:92px}
-.tag .box .label{font-size:.62rem;display:block}
-.tag .box b{font-stretch:80%;font-size:1.15rem;white-space:nowrap}
-.tag .fine{grid-area:fine;font-size:.8rem;color:var(--ink-2);border-top:1px dashed rgba(17,19,18,.35);padding-top:8px;margin-top:6px;line-height:1.4}
-.tag.ours .fine{color:var(--ink);border-top-color:rgba(17,19,18,.5)}
-.tag .hole{position:absolute;top:10px;right:12px;width:10px;height:10px;border-radius:50%;background:var(--ground);border:1.5px solid var(--ink)}
-@media (prefers-reduced-motion:no-preference){
-  .tag{animation:clip .7s cubic-bezier(.16,1,.3,1) both}
-  .slot:nth-child(2) .tag{animation-delay:.08s}
-  .slot:nth-child(3) .tag{animation-delay:.16s}
-  @keyframes clip{0%{transform:translateY(-14px) rotate(-1.2deg)}60%{transform:translateY(2px) rotate(.4deg)}100%{transform:none}}
-}
-
-/* try-it bar */
-.try{background:var(--tag);border:1.5px solid var(--ink);margin-top:8px;padding:18px;display:grid;gap:12px}
-@media(min-width:860px){.try{grid-template-columns:auto 1fr 1fr auto;align-items:end}}
-.try h3{font-stretch:85%;font-size:1.3rem;line-height:1.1;max-width:14ch}
-.field{display:grid;gap:4px}
-.field span{font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-input{font:inherit;min-height:48px;padding:0 .8rem;border:1.5px solid var(--ink);border-radius:3px;background:#fff;width:100%}
-input:focus{outline:3px solid var(--ink);outline-offset:1px}
-.try small{grid-column:1/-1;color:var(--ink-2);font-size:.85rem}
-
-.barcode{display:block;width:100%;height:26px;margin:0;color:var(--ink);opacity:.9}
-
-section{padding:80px 0}
-section.white{background:var(--tag)}
-
-/* what's in the box: packing lists */
-.box-cols{display:grid;gap:40px 20px;margin-top:40px;position:relative}
-@media(min-width:860px){.box-cols{grid-template-columns:1fr 1fr 1fr}}
-.pack{position:relative;border:1.5px solid var(--ink);background:var(--tag);box-shadow:0 2px 0 rgba(0,0,0,.18)}
-.pack .hole{position:absolute;top:10px;right:12px;width:10px;height:10px;border-radius:50%;background:var(--ground);border:1.5px solid var(--ink)}
-.box-rail{position:absolute;left:-16px;right:-16px;top:22px;height:30px;background:linear-gradient(var(--rail),#b9bfbe);border-bottom:5px solid var(--rail-deep);display:none}
-@media(min-width:860px){.box-rail{display:block}}
-.box-cols .pack{z-index:1}
-.pack header{padding:14px 16px 12px;border-bottom:1.5px dashed rgba(17,19,18,.4);display:grid;gap:4px}
-.pack header b{font-stretch:75%;font-weight:800;font-size:3.4rem;line-height:.9}
-.pack header b small{font-stretch:80%;font-size:1.1rem;font-weight:700;margin-left:.15rem}
-.pack.ours header{background:var(--yellow)}
-.pack ul{list-style:none;padding:6px 16px 14px}
-.pack li{padding:.55rem 0;border-bottom:1px dashed rgba(17,19,18,.25);display:grid;grid-template-columns:18px 1fr;gap:10px;align-items:start}
-.pack li:last-child{border-bottom:0}
-.pack li::before{content:"";width:15px;height:15px;border:1.5px solid var(--ink);margin-top:.3rem;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.2 6.3l2.4 2.4 5.2-5.4' fill='none' stroke='%23111312' stroke-width='1.8'/%3E%3C/svg%3E") center/11px no-repeat}
-
-/* grow */
-.grow{display:grid;gap:40px;align-items:start}
-@media(min-width:860px){.grow{grid-template-columns:1fr 1.3fr}}
-.grow .tag{max-width:420px}
-.lists{display:grid;gap:24px}
-@media(min-width:640px){.lists{grid-template-columns:1fr 1fr}}
-.lists h3{font-size:1rem;font-weight:800;margin-bottom:.4rem}
-.lists ul{padding-left:1.1rem;color:var(--ink-2)}
-.lists li{margin:.25rem 0}
-.promise{margin-top:20px;border-top:2px solid var(--ink);padding-top:12px;font-weight:600;max-width:60ch}
-
-/* leaving: the real button */
-.leave{display:grid;gap:40px;align-items:center}
-@media(min-width:860px){.leave{grid-template-columns:1fr 1fr}}
-.portal{background:var(--tag);border:1.5px solid var(--ink);box-shadow:0 2px 0 rgba(0,0,0,.18);max-width:460px}
-.portal .bar{display:flex;justify-content:space-between;padding:10px 14px;border-bottom:1px solid var(--line);font-size:.85rem;color:var(--ink-2)}
-.portal .body{padding:18px}
-.portal .status{display:flex;align-items:center;gap:.45rem}
-.portal .status i{width:9px;height:9px;border-radius:50%;background:var(--ok)}
-.portal .dom{font-stretch:80%;font-weight:800;font-size:clamp(1.6rem,4vw,2.1rem);line-height:1;margin:.4rem 0 .2rem;overflow-wrap:anywhere}
-.portal .renew{color:var(--ink-2);font-size:.95rem}
-.portal .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.portal .done{margin-top:16px;border:1.5px solid var(--ok);background:var(--ok-wash);padding:12px 14px;font-size:.98rem;display:none}
-.portal.moved .done{display:block}
-.portal.moved .status i{background:var(--pending)}
-.demo-note{font-size:.8rem;color:var(--ink-2);margin-top:8px}
-.steps{list-style:none;margin-top:20px;display:grid;gap:14px;max-width:52ch}
-.steps li{display:grid;grid-template-columns:36px 1fr;gap:10px}
-.steps li b{font-stretch:75%;font-weight:800;font-size:1.9rem;line-height:1}
-
-/* how it starts */
-.start{display:grid;gap:0;margin-top:40px;border-top:2px solid var(--ink)}
-@media(min-width:860px){.start{grid-template-columns:repeat(3,1fr)}}
-.start li{list-style:none;padding:18px 18px 22px 0;border-bottom:1px solid var(--line)}
-@media(min-width:860px){.start li{border-bottom:0;border-right:1px solid var(--line);padding-left:18px}.start li:first-child{padding-left:0}.start li:last-child{border-right:0}}
-.start .num{font-size:3.2rem;display:block}
-.start h3{font-size:1.15rem;margin:.3rem 0}
-.start p{color:var(--ink-2)}
-
-/* faq */
-.faq{margin-top:40px;border-top:2px solid var(--ink);max-width:820px}
-details{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;padding:1rem 2rem 1rem 0;font-weight:700;font-size:1.12rem;position:relative}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:4px;top:.75rem;font-size:1.5rem;font-weight:500}
-details[open] summary::after{content:"\2212"}
-details p{padding:0 0 1.1rem;color:var(--ink-2);max-width:65ch}
+details[open] .faq-plus{transform:rotate(45deg)}
+.faq-plus{transition:transform .2s;font-weight:400}
 
-footer{padding:40px 0 56px;border-top:2px solid var(--ink)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between;align-items:center}
-footer p{color:var(--ink-2);font-size:.92rem}
-.plan-compare{display:grid;gap:40px;margin-top:28px;align-items:start}
-.plan-compare>*{min-width:0}
-@media(min-width:860px){.plan-compare{grid-template-columns:1fr 1.3fr}}
-.plan-table{width:100%;border-collapse:collapse;background:var(--tag);font-size:1rem}
-.plan-table caption{text-align:left;font-weight:700;margin-bottom:12px}
-.plan-table th,.plan-table td{padding:12px 8px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
-.plan-table thead th{border-bottom:2px solid var(--ink)}
-.plan-table small{display:block;font-size:1rem;font-weight:400;color:var(--ink-2)}
-@media(max-width:359px){.plan-table,.plan-table small{font-size:.875rem}.plan-table th,.plan-table td{padding:12px 6px}}
-.plan-compare label{display:block;font-weight:700;margin-bottom:6px}
-.plan-compare input{display:block;width:100%;max-width:320px;min-height:48px;border:1.5px solid var(--ink);border-radius:3px;font:inherit;padding:10px 12px;background:var(--tag);color:var(--ink)}
-.plan-compare .hint{color:var(--ink-2);margin:8px 0 16px}
-.plan-compare .btn{margin-top:16px}
-.cost-result{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink)}
-.cost-result ul{padding-left:20px;margin-top:8px}
-.cost-result[hidden]{display:none}
-.plan-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+body{font-family:'Inter',system-ui,sans-serif;color:#0f172a;background:#fff;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.display{font-family:'Plus Jakarta Sans','Inter',sans-serif;letter-spacing:-.025em}
+.grad-text{background:linear-gradient(90deg,#4f46e5,#7c3aed);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-bg{background:radial-gradient(60% 60% at 80% 10%,rgba(124,58,237,.14),transparent 70%),radial-gradient(50% 50% at 10% 0%,rgba(79,70,229,.12),transparent 70%),#fff}
+.demo-scene{background:linear-gradient(145deg,#0f3d4c 0%,#115e59 55%,#0e7490 100%)}
+/* Joe's Plumbing sample: trade-site styling, scoped to .jp */
+.jp{font-family:'Source Sans 3','Segoe UI',Arial,sans-serif;color:#222;background:#fbfaf6;text-align:left}
+.jp b{font-weight:700}
+.jp-top{display:flex;justify-content:space-between;gap:8px;background:#1d3557;color:#f3efe6;font-size:9.5px;padding:4px 16px;letter-spacing:.01em}
+.jp-top-hrs{white-space:nowrap}
+.jp-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 16px 7px;background:#fff;border-bottom:3px solid #c8452c}
+.jp-logo{display:flex;align-items:center;gap:7px;white-space:nowrap;flex-shrink:0}
+.jp-logo-mark{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;background:#1d3557;color:#fff;font-family:'Roboto Slab',Georgia,serif;font-weight:700;font-size:11px;letter-spacing:.02em;border-bottom:3px solid #c8452c}
+.jp-logo-txt{display:flex;flex-direction:column;line-height:1}
+.jp-logo-txt b{font-family:'Roboto Slab',Georgia,serif;font-size:14px;color:#1d3557;letter-spacing:-.005em}
+.jp-logo-txt small{font-size:8.5px;color:#6b6256;margin-top:2px;text-transform:uppercase;letter-spacing:.08em}
+.jp-nav{display:none;gap:13px;white-space:nowrap;font-size:10.5px;font-weight:600;color:#333}
+.jp-head-phone{display:flex;flex-direction:column;align-items:flex-end;line-height:1}
+.jp-head-phone small{font-size:8px;color:#6b6256;text-transform:uppercase;letter-spacing:.06em}
+.jp-head-phone b{font-family:'Roboto Slab',Georgia,serif;font-size:13px;color:#c8452c;margin-top:2px;white-space:nowrap}
+.jp-hero{display:grid;grid-template-columns:1fr;background:#f4f0e6;border-bottom:1px solid #e2dccf}
+.jp-hero-txt{padding:14px 16px 14px}
+.jp-kicker{font-size:9.5px;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:#c8452c}
+.jp-h{font-family:'Roboto Slab',Georgia,serif;font-weight:700;font-size:19px;line-height:1.18;color:#1d3557;margin-top:5px}
+.jp-sub{font-size:11px;line-height:1.45;color:#3d3a34;margin-top:7px;max-width:34ch}
+.jp-cta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:10px}
+.jp-call{display:inline-flex;align-items:center;gap:6px;background:#c8452c;color:#fff;padding:5px 11px 5px 9px;font-family:'Roboto Slab',Georgia,serif;font-weight:700;font-size:13px;border-radius:3px;box-shadow:0 2px 0 #8f2f1c}
+.jp-call svg{width:13px;height:13px}
+.jp-call span{display:flex;flex-direction:column;line-height:1.05}
+.jp-call small{font-family:'Source Sans 3',Arial,sans-serif;font-weight:600;font-size:8px;text-transform:uppercase;letter-spacing:.07em;opacity:.9}
+.jp-text{font-size:10px;color:#3d3a34;text-decoration:underline;text-underline-offset:2px}
+.jp-photo{position:relative;margin:0;display:none}
+.jp-photo-m{display:none}
+.jp-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:55% 50%}
+.jp-photo figcaption{position:absolute;left:0;bottom:0;background:rgba(29,53,87,.88);color:#fff;font-size:8.5px;padding:2px 7px}
+.jp-services{display:grid;grid-template-columns:1fr;gap:4px 18px;padding:10px 16px 9px;background:#fff}
+.jp-svc-title{font-family:'Roboto Slab',Georgia,serif;font-weight:700;font-size:12px;color:#1d3557;border-bottom:2px solid #1d3557;padding-bottom:3px}
+.jp-svc-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:14px}
+.jp-svc-list li{padding:4px 0 3px;border-bottom:1px dotted #cfc8b8;line-height:1.2}
+.jp-svc-list b{display:block;font-size:10.5px;color:#222}
+.jp-svc-list span{display:block;font-size:9px;color:#6b6256;margin-top:1px}
+.jp-foot{display:flex;flex-wrap:wrap;gap:2px 16px;padding:5px 16px 6px;background:#ece7db;border-top:1px solid #ddd6c6;font-size:9px;color:#3d3a34}
+@media (min-width:640px){
+  .jp-nav{display:flex}
+  .jp-hero{grid-template-columns:1.35fr 1fr}
+  .jp-hero-txt{padding:16px 14px 16px 16px}
+  .jp-photo{display:block;min-height:190px}
+  .jp-photo img{position:absolute;inset:0}
+  .jp-services{grid-template-columns:92px 1fr;align-items:start}
+  .jp-svc-title{border-bottom:0;border-right:2px solid #1d3557;padding:2px 8px 2px 0}
+  .jp-h{font-size:20px}
+}
+@media (min-width:640px) and (max-width:1199px){.jp-nav{gap:9px;font-size:10px}}
+@media (min-width:640px) and (max-width:1100px){.jp-nav span:nth-child(3){display:none}}
+@media (max-width:639px){.jp-top{font-size:9px;padding:4px 12px}.jp-photo-m{display:block;height:118px;position:relative;overflow:hidden}.jp-photo-m img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}}
+@media (min-width:640px){.jp-photo-m{display:none}}
+.grid-bg{background-image:linear-gradient(rgba(79,70,229,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(79,70,229,.06) 1px,transparent 1px);background-size:32px 32px}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Front Step Sites","url":"https://frontstepsites.com/","description":"Front Step Sites (frontstepsites.com) builds $99/yr done-for-you websites for local service businesses in the United States and is unrelated to FRONTSTEPS, the property-management/HOA software company.","email":"hello@frontstepsites.com","founder":{"@type":"Person","name":"Logan Moore"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I own my website?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your domain is registered in your name, and if you ever leave we send you your site's files. No fees to leave."}},{"@type":"Question","name":"Is this really cheaper than Wix?","acceptedAnswer":{"@type":"Answer","text":"Yes, from day one: $99 a year with your domain included, compared with Wix Light at $17 a month billed yearly ($204 a year) and Squarespace Basic at $19 a month billed annually ($228 a year), checked October 24, 2026. Region, currency, taxes, renewal prices, and current terms may differ."}},{"@type":"Question","name":"How do changes work?","acceptedAnswer":{"@type":"Answer","text":"Sign in and open a request, like \"change Saturday hours to 8 to 2\" or \"swap the top photo for this one\". We make the change, publish it, and reply to you. Launch includes four coherent marketing updates per Central calendar month. Grow includes four marketing updates per Central calendar month."}},{"@type":"Question","name":"Who actually does the work?","acceptedAnswer":{"@type":"Answer","text":"We do, working under strict written rules for your site. That's how we keep it at $99. Every change is saved, so anything can be undone, and a full redesign or new logo needs a separate design quote. Booking, payment, store and backend/database applications are not offered."}},{"@type":"Question","name":"Is there any catch to leaving?","acceptedAnswer":{"@type":"Answer","text":"One, and it isn't ours: registries don't let any domain move in its first 60 days after it's registered or moved. After that, the button works any day of the year."}},{"@type":"Question","name":"What if I already have a domain?","acceptedAnswer":{"@type":"Answer","text":"We move it into your account at no extra cost (it stays in your name), or just point it at your new site. Either way nothing breaks."}},{"@type":"Question","name":"Where are you?","acceptedAnswer":{"@type":"Answer","text":"We work with businesses anywhere in the US, entirely online."}},{"@type":"Question","name":"What isn't included?","acceptedAnswer":{"@type":"Answer","text":"A full redesign or new logo needs a separate design quote. We do not offer booking, payment, store, or bespoke backend/database applications. We can link to your existing providers."}},{"@type":"Question","name":"Is Front Step Sites the same company as FRONTSTEPS?","acceptedAnswer":{"@type":"Answer","text":"No. Front Step Sites (frontstepsites.com) is unrelated to FRONTSTEPS, the property-management/HOA software company."}},{"@type":"Question","name":"Do I need to know HTML or code?","acceptedAnswer":{"@type":"Answer","text":"No. You answer a 10-minute questionnaire, and we write the words and build the site. A hand-coded HTML site is a job for a web developer, and separate design work is quoted before anything costs extra; backend applications are not offered."}}]}</script>
@@ -230,349 +90,230 @@ footer p{color:var(--ink-2);font-size:.92rem}
 <script defer src="/analytics-consent.js"></script>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="bars" viewBox="0 0 240 26" preserveAspectRatio="none">
-      <g fill="currentColor"><rect x="0" width="3" height="26"/><rect x="5" width="1" height="26"/><rect x="8" width="2" height="26"/><rect x="12" width="1" height="26"/><rect x="15" width="4" height="26"/><rect x="21" width="1" height="26"/><rect x="24" width="2" height="26"/><rect x="28" width="3" height="26"/><rect x="33" width="1" height="26"/><rect x="36" width="1" height="26"/><rect x="39" width="3" height="26"/><rect x="44" width="2" height="26"/><rect x="48" width="1" height="26"/><rect x="51" width="4" height="26"/><rect x="57" width="1" height="26"/><rect x="60" width="2" height="26"/><rect x="64" width="1" height="26"/><rect x="67" width="3" height="26"/><rect x="72" width="1" height="26"/><rect x="75" width="2" height="26"/><rect x="79" width="1" height="26"/><rect x="82" width="4" height="26"/><rect x="88" width="1" height="26"/><rect x="91" width="3" height="26"/><rect x="96" width="1" height="26"/><rect x="99" width="2" height="26"/><rect x="103" width="1" height="26"/><rect x="106" width="3" height="26"/><rect x="111" width="2" height="26"/><rect x="115" width="1" height="26"/><rect x="118" width="4" height="26"/><rect x="124" width="1" height="26"/><rect x="127" width="2" height="26"/><rect x="131" width="3" height="26"/><rect x="136" width="1" height="26"/><rect x="139" width="1" height="26"/><rect x="142" width="4" height="26"/><rect x="148" width="2" height="26"/><rect x="152" width="1" height="26"/><rect x="155" width="3" height="26"/><rect x="160" width="1" height="26"/><rect x="163" width="2" height="26"/><rect x="167" width="1" height="26"/><rect x="170" width="4" height="26"/><rect x="176" width="1" height="26"/><rect x="179" width="3" height="26"/><rect x="184" width="2" height="26"/><rect x="188" width="1" height="26"/><rect x="191" width="1" height="26"/><rect x="194" width="3" height="26"/><rect x="199" width="2" height="26"/><rect x="203" width="4" height="26"/><rect x="209" width="1" height="26"/><rect x="212" width="2" height="26"/><rect x="216" width="1" height="26"/><rect x="219" width="3" height="26"/><rect x="224" width="1" height="26"/><rect x="227" width="2" height="26"/><rect x="231" width="4" height="26"/><rect x="237" width="3" height="26"/></g>
-    </symbol>
-  </defs>
-</svg>
-
-<header>
-  <div class="wrap">
-    <a class="brand" href="/" aria-label="Front Step Sites home">
-      <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" fill="#ffd60a"/><path d="M6 27h22v-5H17v-5h-5v-5H6z" fill="#111312"/></svg>
-      Front Step Sites
-    </a>
-    <nav aria-label="Page">
-      <a class="hide-sm" href="#box">What you get</a>
-      <a class="hide-sm" href="#leaving">Leaving</a>
-      <a class="hide-sm" href="/blog/">Blog</a>
-      <a class="btn btn-secondary login-link" href="https://app.frontstepsites.com/login">Log in</a>
-      <a class="btn btn-primary" href="https://app.frontstepsites.com/get-started">Start Launch — $99/yr</a>
+<div class="bg-white">
+<header class="sticky top-0 z-40 bg-white/80 backdrop-blur-md border-b border-slate-200/70">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+    <a id="nav-brand" href="https://frontstepsites.com/" class="flex items-center gap-2 sm:gap-2.5 font-bold text-[15px] sm:text-lg tracking-tight whitespace-nowrap"><span class="inline-flex w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-500 to-violet-600 items-center justify-center shadow-sm"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" aria-hidden="true"><path d="M5 19V9l7-5 7 5v10" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M9 19v-5h6v5" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="hidden min-[360px]:inline">Front Step Sites</span></a>
+    <nav class="flex items-center gap-1.5 sm:gap-3" aria-label="Page">
+      <a id="nav-features" href="#features" class="hidden lg:inline text-sm font-medium text-slate-600 hover:text-slate-900 px-2">Features</a>
+      <a id="nav-pricing" href="#pricing" class="hidden lg:inline text-sm font-medium text-slate-600 hover:text-slate-900 px-2">Pricing</a>
+      <a id="nav-leaving" href="#leaving" class="hidden lg:inline text-sm font-medium text-slate-600 hover:text-slate-900 px-2">Leaving</a>
+      <a id="nav-blog" href="https://frontstepsites.com/blog/" class="hidden lg:inline text-sm font-medium text-slate-600 hover:text-slate-900 px-2">Blog</a>
+      <a id="nav-login" href="https://app.frontstepsites.com/login" class="inline-flex items-center justify-center h-10 px-3 sm:px-4 rounded-lg border border-slate-300 bg-white text-sm font-semibold text-slate-900 shadow-sm whitespace-nowrap shrink-0">Log in</a>
+      <a id="nav-start" href="https://app.frontstepsites.com/get-started" class="inline-flex items-center justify-center h-10 px-3 sm:px-4 rounded-lg bg-indigo-600 text-white text-sm font-semibold shadow-sm whitespace-nowrap shrink-0">Get started<span class="hidden sm:inline">&nbsp;&middot; $99/yr</span></a>
     </nav>
   </div>
 </header>
 
 <main>
-<section class="hero" style="padding-bottom:0" aria-labelledby="h1">
-  <div class="wrap">
-    <h1 id="h1">We build your website. We keep it running. You just ask.</h1>
-    <p class="lead">Front Step Sites is a done-for-you website service for small businesses in the United States: we build, host, and maintain your site on the $99/yr Launch plan, with a domain included.</p>
-    <p class="preview-help">Read <a href="/blog/what-front-step-sites-does-and-who-its-for/">what Front Step Sites does and who it is for</a>, then see <a href="/blog/website-hosting-and-maintenance-what-99-covers/">what the $99/year plan covers</a>.</p>
-    <div class="hero-cta">
-      <a class="btn btn-primary" href="https://app.frontstepsites.com/get-started">Start Launch — $99/yr</a>
-      <p>Next: secure checkout for the $99/year Launch plan; after payment, sign in and complete the 10-minute business questionnaire.</p>
-      <a class="btn btn-secondary" href="mailto:hello@frontstepsites.com?subject=Custom%20website%20preview%20inquiry&amp;body=Business%20name%3A%0D%0ACurrent%20website%20%28if%20any%29%3A%0D%0AServices%3A%0D%0ADesired%20look%3A" aria-describedby="preview-help">Request a custom preview</a>
-    </div>
-    <p class="preview-help" id="preview-help">Email your business name, current website (if any), services, and desired look to discuss whether a preview is a fit.</p>
-
-    <div class="offer-scope" aria-label="What Front Step Sites does and does not do">
-      <div class="scope-part">
-        <h2>What we do</h2>
-        <ul>
-          <li>Write, build, host, and maintain your business website.</li>
-          <li>Register the included domain in your name and make changes when you ask.</li>
-        </ul>
-      </div>
-      <div class="scope-part">
-        <h2>What we do not do</h2>
-        <ul>
-          <li>Give you a do-it-yourself site builder to learn.</li>
-          <li>Build booking, payment, store or custom backend applications. Separate design work needs a quote.</li>
-        </ul>
-      </div>
-      <nav class="hub-links" aria-label="Website learning hubs">
-        <span>Website answers:</span>
-        <a href="/blog/what-is-a-website-four-parts/">What is a website? A plain-English definition</a>
-        <a href="/blog/how-to-create-a-small-business-website/">How a website is created: 8 steps</a>
-        <a href="/blog/best-web-builder-sites-for-a-small-business/">Best website creator sites, ranked</a>
-        <a href="/blog/guides/">All guides</a>
-        <a href="/blog/compare/">All comparisons</a>
-        <a href="/blog/ai-search/">AI search guides</a>
-      </nav>
-      <nav class="crawl-index" aria-labelledby="blog-index-heading">
-        <h2 id="blog-index-heading">Browse all guide and trade sections</h2>
-        <ul>
-          <li><a href="/blog/guides/">Website guides</a></li>
-          <li><a href="/blog/ai-search/">AI search guides</a></li>
-          <li><a href="/blog/compare/">Website comparisons</a></li>
-          <li><a href="/blog/trades/">All trade guides</a></li>
-          <li><a href="/blog/trades/appliance-repair/">Appliance repair</a></li>
-          <li><a href="/blog/trades/auto-detailing/">Auto detailing</a></li>
-          <li><a href="/blog/trades/auto-repair/">Auto repair</a></li>
-          <li><a href="/blog/trades/cleaning/">Cleaning</a></li>
-          <li><a href="/blog/trades/electrical/">Electrical</a></li>
-          <li><a href="/blog/trades/garage-door/">Garage door</a></li>
-          <li><a href="/blog/trades/handyman/">Handyman</a></li>
-          <li><a href="/blog/trades/hvac/">HVAC</a></li>
-          <li><a href="/blog/trades/landscaping/">Landscaping</a></li>
-          <li><a href="/blog/trades/locksmith/">Locksmith</a></li>
-          <li><a href="/blog/trades/moving/">Moving</a></li>
-          <li><a href="/blog/trades/painting/">Painting</a></li>
-          <li><a href="/blog/trades/pest-control/">Pest control</a></li>
-          <li><a href="/blog/trades/plumbing/">Plumbing</a></li>
-          <li><a href="/blog/trades/pressure-washing/">Pressure washing</a></li>
-          <li><a href="/blog/trades/restaurant/">Restaurant</a></li>
-          <li><a href="/blog/trades/roofing/">Roofing</a></li>
-          <li><a href="/blog/trades/salon/">Salon and barber</a></li>
-          <li><a href="/blog/trades/tree-service/">Tree service</a></li>
-        </ul>
-      </nav>
-    </div>
-
-    <div class="shelf" aria-label="Price comparison">
-      <div class="rail" aria-hidden="true"></div>
-      <div class="tags">
-        <div class="slot">
-          <div class="rail" aria-hidden="true"></div>
-          <article class="tag">
-            <span class="hole" aria-hidden="true"></span>
-            <span class="label">Build it yourself</span>
-            <span class="desc">Wix Light. You learn it, build it, and fix it.</span>
-            <div class="price"><span class="cur">$</span><span class="num">17</span><span class="unit">/mo</span></div>
-            <div class="box"><span class="label">Unit price</span><b>$204/yr</b></div>
-            <span class="fine">Prices checked October 24, 2026 on wix.com and squarespace.com; annual billing shown; region, currency, taxes, renewal prices, and current terms may differ.</span>
-          </article>
-        </div>
-        <div class="slot">
-          <div class="rail" aria-hidden="true"></div>
-          <article class="tag ours">
-            <span class="hole" aria-hidden="true"></span>
-            <span class="label">Front Step Sites &middot; Launch</span>
-            <span class="desc">We build it, host it, and make your changes. Domain included.</span>
-            <div class="price"><span class="cur">$</span><span class="num">99</span><span class="unit">/yr</span></div>
-            <div class="box"><span class="label">Unit price</span><b>$8.25/mo</b></div>
-            <span class="fine">No setup fee. We write and build the whole site from your answers. Your domain is included and registered in your name.</span>
-          </article>
-        </div>
-        <div class="slot">
-          <div class="rail" aria-hidden="true"></div>
-          <article class="tag">
-            <span class="hole" aria-hidden="true"></span>
-            <span class="label">Leaving</span>
-            <span class="desc">Your domain is registered in your name. Take it anywhere.</span>
-            <div class="price"><span class="cur">$</span><span class="num">0</span></div>
-            <div class="box"><span class="label">Effort</span><b>1 click</b></div>
-            <span class="fine">No fees, no phone call, no waiting on us. (Registries hold brand-new domains for 60 days, for everyone.) <a href="#leaving">See the button.</a></span>
-          </article>
-        </div>
-      </div>
-    </div>
-
-    <div class="sample-options" aria-label="Sample and preview options">
-      <a class="btn btn-secondary" href="/plumber/">View sample</a>
-      <span>Example plumbing site; no business details needed.</span>
-      <a class="btn btn-secondary" href="/examples/cleaning/">View cleaning design</a>
-      <span>Fictional cleaning-service example with a different layout.</span>
-      <a href="/blog/trade-business-website-examples-8-sections-in-order/">Compare both examples and their customer tasks</a>
-      <span>See what each sample demonstrates before opening it.</span>
-      <a class="btn btn-secondary" href="mailto:hello@frontstepsites.com?subject=Custom%20website%20preview%20inquiry&amp;body=Business%20name%3A%0D%0ACurrent%20website%20%28if%20any%29%3A%0D%0AServices%3A%0D%0ADesired%20look%3A" aria-describedby="sample-preview-help">Request a custom preview</a>
-      <p class="preview-help" id="sample-preview-help">Email your business name, current website (if any), services, and desired look to discuss whether a preview is a fit.</p>
-    </div>
-    <form class="try" id="try" action="/plumber/" method="get">
-      <h3>See it with your name on it</h3>
-      <label class="field"><span>Business name</span><input name="n" autocomplete="organization" placeholder="Bob's Plumbing" required maxlength="60"></label>
-      <label class="field"><span>Town</span><input name="c" autocomplete="address-level2" placeholder="Tulsa" maxlength="40"></label>
-      <button class="btn btn-primary" type="submit">Show me</button>
-      <small>Opens a sample plumbing site with your business on it. Yours is built for your trade, with your photos and prices.</small>
-    </form>
-  </div>
-  <svg class="barcode" style="margin-top:80px" aria-hidden="true"><use href="#bars"/></svg>
-</section>
-
-<section id="box" class="white" aria-labelledby="box-h">
-  <div class="wrap">
-    <h2 id="box-h">What's in the box</h2>
-    <p class="lead" style="margin-top:.8rem">You tell us about your business once. We do the rest, and you approve it before anyone sees it.</p>
-    <div class="box-cols"><div class="box-rail" aria-hidden="true"></div>
-      <div class="pack">
-        <span class="hole" aria-hidden="true"></span><header><span class="label">Building your site</span><b>$0<small>no setup fee</small></b></header>
-        <ul>
-          <li>A 10-minute questionnaire. We write every word.</li>
-          <li>Built for phones first</li>
-          <li>Contact form that lands in your email</li>
-          <li>Linked to your Google Business Profile</li>
-          <li>Domain registered in your name</li>
-          <li>You approve it before it goes live</li>
-        </ul>
-      </div>
-      <div class="pack ours">
-        <span class="hole" aria-hidden="true"></span><header><span class="label">Launch, every year</span><b>$99<small>/yr</small></b></header>
-        <ul>
-          <li>Your domain, included and in your name</li>
-          <li>Hosting and SSL that never go to sleep</li>
-          <li>4 coherent marketing updates per Central calendar month</li>
-          <li>Changes</li>
-          <li>Blog posts written for your area</li>
-          <li>Local SEO: Google-friendly setup for your town and services</li>
-          <li>Renewals handled, nothing to remember</li>
-        </ul>
-      </div>
-      <div class="pack">
-        <span class="hole" aria-hidden="true"></span><header><span class="label">Change requests</span><b>$0<small>included</small></b></header>
-        <ul>
-          <li>Sign in and write it like a text message</li>
-          <li>Attach photos straight from your phone</li>
-          <li>We make the change and publish it</li>
-          <li>You get a reply the moment it's live</li>
-          <li>Don't like it? Ask to undo it</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section aria-labelledby="grow-h">
-  <div class="wrap grow">
+<section class="hero-bg relative overflow-hidden">
+  <div class="absolute inset-0 grid-bg [mask-image:linear-gradient(to_bottom,black,transparent)]" aria-hidden="true"></div>
+  <div class="relative max-w-6xl mx-auto px-5 pt-14 pb-16 md:pt-24 md:pb-24 grid lg:grid-cols-2 gap-12 lg:gap-10 items-center">
     <div>
-      <h2 id="grow-h">Need changes sooner?</h2>
-      <p class="lead" style="margin-top:.8rem">Grow includes a complete marketing website, domain, hosting and SSL, plus updates such as specials, photos and events. Four marketing updates per Central calendar month.</p>
-      <div class="slot" style="margin-top:28px"><div class="rail" aria-hidden="true" style="display:block"></div>
-        <article class="tag ours">
-          <span class="hole" aria-hidden="true"></span>
-          <span class="label">Grow &middot; complete website</span>
-          <span class="desc">Four marketing updates per Central calendar month, your Google reviews on your site.</span>
-          <div class="price"><span class="cur">$</span><span class="num">29</span><span class="unit">/mo</span></div>
-          <div class="box"><span class="label">Or yearly</span><b>$290/yr</b></div>
-          <span class="fine">Yearly saves two months. Cancel whenever you like.</span>
-        </article>
+      <p class="inline-flex items-center gap-2 rounded-full border border-indigo-200 bg-indigo-50 px-3 py-1 text-xs sm:text-sm font-semibold text-indigo-700"><span class="w-1.5 h-1.5 rounded-full bg-indigo-600"></span>Done-for-you websites for small businesses</p>
+      <h1 class="mt-5 font-extrabold leading-[1.08] text-[2rem] min-[390px]:text-[2.25rem] md:text-[3.75rem] lg:text-[2.875rem] xl:text-[3.375rem]"><span class="block">Your website, built</span><span class="block grad-text">and kept up for you.</span></h1>
+      <p class="mt-5 text-lg text-slate-600 max-w-xl leading-relaxed">We write, build, host, and maintain your business website for <strong class="text-slate-900 font-semibold">$99 a year</strong>, domain included. No setup fee. Need a change? Just ask in plain English.</p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-3">
+        <a id="hero-start" href="https://app.frontstepsites.com/get-started" class="inline-flex items-center justify-center h-12 px-6 rounded-xl bg-indigo-600 text-white font-semibold shadow-lg shadow-indigo-600/20">Start Launch — $99/yr</a>
+        <a id="hero-sample" href="https://frontstepsites.com/plumber/" class="inline-flex items-center justify-center h-12 px-6 rounded-xl border border-slate-300 bg-white text-slate-900 font-semibold shadow-sm">See a sample site</a>
       </div>
+      <ul class="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-600 font-medium">
+        <li class="flex items-center gap-1.5"><span class="text-indigo-600"><svg class="w-5 h-5 shrink-0 mt-0.5" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="currentColor" opacity=".12"/><path d="M6 10.3l2.6 2.6L14 7.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Domain included</li>
+        <li class="flex items-center gap-1.5"><span class="text-indigo-600"><svg class="w-5 h-5 shrink-0 mt-0.5" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="currentColor" opacity=".12"/><path d="M6 10.3l2.6 2.6L14 7.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>No setup fee</li>
+        <li class="flex items-center gap-1.5"><span class="text-indigo-600"><svg class="w-5 h-5 shrink-0 mt-0.5" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="currentColor" opacity=".12"/><path d="M6 10.3l2.6 2.6L14 7.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Leave any time</li>
+      </ul>
     </div>
-    <div>
-      <div class="lists">
-        <div>
-          <h3>Included within your four monthly updates</h3>
-          <ul>
-            <li>Prices, hours, phone, address</li>
-            <li>New photos, swapped photos</li>
-            <li>Adding or removing a service</li>
-            <li>Holiday hours, promos, "we're hiring"</li>
-            <li>Small tweaks to an existing page</li>
-            <li>Adding a new page</li>
-            <li>Your Google reviews, kept current</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Scope boundaries</h3>
-          <ul>
-            <li>A full redesign or new logo</li>
-            <li>Booking, payment and store applications are not offered</li>
-            <li>No bespoke backend or database applications</li>
-          </ul>
+    <div class="relative">
+      <div class="relative">
+      <div class="rounded-2xl bg-white border border-slate-200 shadow-2xl shadow-indigo-900/10 overflow-hidden">
+        <div class="flex items-center gap-1.5 px-4 py-2.5 border-b border-slate-200/80 bg-slate-100/80"><span class="w-2.5 h-2.5 rounded-full bg-[#ff5f57]"></span><span class="w-2.5 h-2.5 rounded-full bg-[#febc2e]"></span><span class="w-2.5 h-2.5 rounded-full bg-[#28c840]"></span><span class="ml-3 flex-1 max-w-[240px] inline-flex items-center gap-1.5 text-[11px] text-slate-600 bg-white border border-slate-200 rounded-md px-2.5 py-1"><svg viewBox="0 0 24 24" class="w-3 h-3 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>joesplumbing.com</span></div>
+<div class="demo-site jp">
+          <div class="jp-top"><span>Serving Gadsden, Rainbow City, Attalla &amp; Southside</span><span class="jp-top-hrs">Mon&ndash;Fri 7:30&ndash;5 &middot; Sat 8&ndash;noon</span></div>
+          <div class="jp-head">
+            <span class="jp-logo"><span class="jp-logo-mark">JP</span><span class="jp-logo-txt"><b>Joe's Plumbing</b><small>Gadsden, Alabama</small></span></span>
+            <span class="jp-nav"><span>Services</span><span>Water Heaters</span><span>Service Area</span><span>Contact</span></span>
+            <span class="jp-head-phone"><small>Call or text</small><b>(256) 555-0142</b></span>
+          </div>
+          <div class="jp-hero">
+            <div class="jp-hero-txt">
+              <p class="jp-kicker">Local plumber in Gadsden, AL</p>
+              <p class="jp-h">Drain cleaning, leak repair &amp; water heaters</p>
+              <p class="jp-sub">Kitchen and bath drains, slab leaks, faucets, toilets and water heater replacement. We give you the price before we start.</p>
+              <div class="jp-cta">
+                <span class="jp-call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span><small>Call Joe</small>(256) 555-0142</span></span>
+                <span class="jp-text">or text a photo of the problem</span>
+              </div>
+            </div>
+            <figure class="jp-photo">
+              <img src="/assets/joes-plumbing-sink.jpg" width="720" height="713" alt="Sink drain pipe and shutoff valves under a kitchen sink" loading="eager" decoding="async">
+              <figcaption>Under-sink leak repair</figcaption>
+            </figure>
+          </div>
+          <div class="jp-photo-m"><img src="/assets/joes-plumbing-sink.jpg" width="720" height="713" alt="Sink drain pipe and shutoff valves under a kitchen sink" loading="eager" decoding="async"></div>
+          <div class="jp-services">
+            <p class="jp-svc-title">What we fix</p>
+            <ul class="jp-svc-list">
+              <li><b>Clogged drains &amp; sewer lines</b><span>Snaking, camera checks, roots</span></li>
+              <li><b>Water heater repair &amp; replacement</b><span>Tank and tankless</span></li>
+              <li><b>Leaks, faucets &amp; toilets</b><span>Under sinks, slabs, running toilets</span></li>
+              <li><b>Garbage disposals</b><span>Repair and new installs</span></li>
+            </ul>
+          </div>
+          <div class="jp-foot"><span><b>Hours:</b> Mon&ndash;Fri 7:30am&ndash;5pm, Sat 8am&ndash;noon</span><span><b>Service area:</b> Gadsden, Rainbow City, Attalla, Southside, Glencoe</span></div>
         </div>
       </div>
-      <p class="promise">Links to your own booking or payment provider can be included. We do not build those applications.</p>
+      <div class="hidden sm:block absolute -bottom-[112px] -left-6 w-[290px] rounded-xl bg-white border border-slate-200 shadow-xl p-4">
+        <div class="flex items-center justify-between"><p class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Change request</p><span class="text-xs font-semibold text-emerald-700 bg-emerald-50 rounded-full px-2 py-0.5">Published</span></div>
+        <p class="mt-2 text-sm text-slate-800">"Change Saturday hours to 8 to 2."</p>
+        <p class="mt-1 text-xs text-slate-500">We made the change and replied when it was live.</p>
+      </div>
+      </div>
+      <p class="mt-3 sm:mt-32 text-xs text-slate-500 text-right">Sample site and request shown as examples.</p>
     </div>
   </div>
 </section>
 
-<section id="plans" class="white" aria-labelledby="plans-h">
-  <div class="wrap">
-    <h2 id="plans-h">What will your year cost?</h2>
-    <p class="lead" style="margin-top:.8rem">Compare the published plan prices with your own website spending. Both Launch and Grow include four marketing updates per Central calendar month; their scope is described above.</p>
-    <div class="plan-compare">
-      <form id="cost-form">
-        <label for="current-cost">Your current website cost per month ($)</label>
-        <input id="current-cost" disabled type="number" min="0" max="1000000" step="0.01" inputmode="decimal" required aria-describedby="cost-hint">
-        <p class="hint" id="cost-hint">Optional comparison. Use your own hosting, domain and maintenance costs. Divide an annual bill by 12. Enter 0 if you have no website.</p>
-        <button class="btn btn-primary" type="submit" disabled>Compare my annual cost</button>
-        <div id="cost-result" class="cost-result" role="status" aria-live="polite" hidden></div>
-        <noscript><p>The plan totals are shown here. To compare your own cost, multiply your monthly cost by 12.</p></noscript>
+<section id="features" class="bg-slate-50 border-y border-slate-200/70">
+  <div class="max-w-6xl mx-auto px-5 py-16 md:py-24">
+    <div class="max-w-2xl">
+      <p class="text-sm font-semibold text-indigo-600">How it works</p>
+      <h2 class="mt-2 text-3xl md:text-[2.6rem] font-extrabold leading-tight">You answer a few questions. We handle the rest.</h2>
+    </div>
+    <div class="mt-12 grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl bg-white border border-slate-200 p-7 shadow-sm"><span class="inline-flex w-10 h-10 items-center justify-center rounded-lg bg-indigo-50 text-indigo-700 font-bold">1</span><h3 class="mt-5 text-xl font-bold">Tell us about your business</h3><p class="mt-2 text-slate-600 leading-relaxed">Start Launch, then complete a 10-minute business questionnaire. No code and no builder to learn.</p></div>
+      <div class="rounded-2xl bg-white border border-slate-200 p-7 shadow-sm"><span class="inline-flex w-10 h-10 items-center justify-center rounded-lg bg-indigo-50 text-indigo-700 font-bold">2</span><h3 class="mt-5 text-xl font-bold">We write and build your site</h3><p class="mt-2 text-slate-600 leading-relaxed">We write every word and build a site made for phones first. You approve it before anyone sees it.</p></div>
+      <div class="rounded-2xl bg-white border border-slate-200 p-7 shadow-sm"><span class="inline-flex w-10 h-10 items-center justify-center rounded-lg bg-indigo-50 text-indigo-700 font-bold">3</span><h3 class="mt-5 text-xl font-bold">Ask for changes like a text</h3><p class="mt-2 text-slate-600 leading-relaxed">Sign in, write what you want changed, and attach photos from your phone. We publish it and reply when it's live.</p></div>
+    </div>
+    <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="rounded-xl bg-white border border-slate-200 px-5 py-4 text-sm font-semibold text-slate-700">Contact form that lands in your email</div>
+      <div class="rounded-xl bg-white border border-slate-200 px-5 py-4 text-sm font-semibold text-slate-700">Linked to your Google Business Profile</div>
+      <div class="rounded-xl bg-white border border-slate-200 px-5 py-4 text-sm font-semibold text-slate-700">Hosting and SSL that never go to sleep</div>
+      <div class="rounded-xl bg-white border border-slate-200 px-5 py-4 text-sm font-semibold text-slate-700">Local SEO for your town and services</div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="bg-white">
+  <div class="max-w-6xl mx-auto px-5 py-16 md:py-24">
+    <div class="text-center max-w-2xl mx-auto">
+      <p class="text-sm font-semibold text-indigo-600">Pricing</p>
+      <h2 class="mt-2 text-3xl md:text-[2.6rem] font-extrabold leading-tight">Simple pricing. No setup fee.</h2>
+      <p class="mt-3 text-slate-600 text-lg">Both plans include your domain, hosting, and 4 marketing updates per Central calendar month.</p>
+    </div>
+    <div class="mt-12 grid md:grid-cols-3 gap-6 items-stretch">
+      <div class="rounded-2xl border border-slate-200 p-7 flex flex-col">
+        <p class="text-sm font-semibold text-slate-500">Build it yourself</p>
+        <h3 class="mt-1 text-xl font-bold">Wix Light</h3>
+        <p class="mt-5"><span class="text-4xl font-extrabold">$204</span><span class="text-slate-500 font-medium">/yr</span></p>
+        <p class="text-sm text-slate-500 mt-1">$17/mo, billed yearly</p>
+        <ul class="mt-6 space-y-3 text-slate-600 text-[15px]"><li>You learn it, build it, and fix it.</li></ul>
+      </div>
+      <div class="rounded-2xl border-2 border-indigo-600 p-7 flex flex-col relative shadow-xl shadow-indigo-600/10">
+        <span class="absolute -top-3 left-7 rounded-full bg-indigo-600 text-white text-xs font-semibold px-3 py-1">Done for you</span>
+        <p class="text-sm font-semibold text-indigo-600">Front Step Sites</p>
+        <h3 class="mt-1 text-xl font-bold">Launch</h3>
+        <p class="mt-5"><span class="text-5xl font-extrabold">$99</span><span class="text-slate-500 font-medium">/yr</span></p>
+        <p class="text-sm text-slate-500 mt-1">About $8.25/month &middot; no setup fee</p>
+        <ul class="mt-6 space-y-3 text-slate-700 text-[15px]">
+          <li class="flex gap-3"><span class="text-indigo-600"><svg class="w-5 h-5 shrink-0 mt-0.5" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="currentColor" opacity=".12"/><path d="M6 10.3l2.6 2.6L14 7.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>We write and build the whole site</span></li><li class="flex gap-3"><span class="text-indigo-600"><svg class="w-5 h-5 shrink-0 mt-0.5" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="currentColor" opacity=".12"/><path d="M6 10.3l2.6 2.6L14 7.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Your domain, included and in your name</span></li><li class="flex gap-3"><span class="text-indigo-600"><svg class="w-5 h-5 shrink-0 mt-0.5" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="currentColor" opacity=".12"/><path d="M6 10.3l2.6 2.6L14 7.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Hosting, SSL, and renewals handled</span></li><li class="flex gap-3"><span class="text-indigo-600"><svg class="w-5 h-5 shrink-0 mt-0.5" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="currentColor" opacity=".12"/><path d="M6 10.3l2.6 2.6L14 7.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>4 marketing updates per month</span></li><li class="flex gap-3"><span class="text-indigo-600"><svg class="w-5 h-5 shrink-0 mt-0.5" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="currentColor" opacity=".12"/><path d="M6 10.3l2.6 2.6L14 7.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Blog posts written for your area</span></li>
+        </ul>
+        <a id="pricing-start" href="https://app.frontstepsites.com/get-started" class="mt-7 inline-flex items-center justify-center h-12 rounded-xl bg-indigo-600 text-white font-semibold">Start Launch — $99/yr</a>
+      </div>
+      <div class="rounded-2xl border border-slate-200 p-7 flex flex-col">
+        <p class="text-sm font-semibold text-slate-500">Front Step Sites</p>
+        <h3 class="mt-1 text-xl font-bold">Grow</h3>
+        <p class="mt-5"><span class="text-4xl font-extrabold">$29</span><span class="text-slate-500 font-medium">/mo</span></p>
+        <p class="text-sm text-slate-500 mt-1">Or $290/yr &middot; yearly saves two months</p>
+        <ul class="mt-6 space-y-3 text-slate-700 text-[15px]">
+          <li class="flex gap-3"><span class="text-indigo-600"><svg class="w-5 h-5 shrink-0 mt-0.5" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="currentColor" opacity=".12"/><path d="M6 10.3l2.6 2.6L14 7.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Complete website, domain, hosting and SSL</span></li><li class="flex gap-3"><span class="text-indigo-600"><svg class="w-5 h-5 shrink-0 mt-0.5" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="currentColor" opacity=".12"/><path d="M6 10.3l2.6 2.6L14 7.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Updates like specials, photos and events</span></li><li class="flex gap-3"><span class="text-indigo-600"><svg class="w-5 h-5 shrink-0 mt-0.5" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="currentColor" opacity=".12"/><path d="M6 10.3l2.6 2.6L14 7.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Your Google reviews on your site</span></li><li class="flex gap-3"><span class="text-indigo-600"><svg class="w-5 h-5 shrink-0 mt-0.5" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="currentColor" opacity=".12"/><path d="M6 10.3l2.6 2.6L14 7.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Cancel whenever you like</span></li>
+        </ul>
+        <a id="pricing-grow" href="#pricing" class="mt-auto pt-0 inline-flex items-center justify-center h-12 rounded-xl border border-slate-300 text-slate-900 font-semibold">Review Grow scope</a>
+      </div>
+    </div>
+    <p class="mt-6 text-center text-xs text-slate-500">Wix prices checked October 24, 2026 on wix.com; annual billing shown. Already subscribed? <a id="pricing-signin" href="https://app.frontstepsites.com/login" class="underline text-slate-700 font-medium">Sign in to manage billing</a>.</p>
+  </div>
+</section>
+
+<section class="bg-slate-50 border-y border-slate-200/70">
+  <div class="max-w-6xl mx-auto px-5 py-16 md:py-24 grid lg:grid-cols-2 gap-10 items-center">
+    <div>
+      <p class="text-sm font-semibold text-indigo-600">Preview</p>
+      <h2 class="mt-2 text-3xl md:text-[2.6rem] font-extrabold leading-tight">See it with your name on it</h2>
+      <p class="mt-3 text-slate-600 text-lg">Opens a sample plumbing site with your business on it. Yours is built for your trade, with your photos and prices.</p>
+      <form class="mt-7 grid sm:grid-cols-[1fr_1fr_auto] gap-3" action="/plumber/" method="get">
+        <input name="n" maxlength="60" required autocomplete="organization" aria-label="Business name" placeholder="Business name" class="h-12 px-4 rounded-xl border border-slate-300 bg-white shadow-sm">
+        <input name="c" maxlength="40" autocomplete="address-level2" aria-label="Town" placeholder="Town" class="h-12 px-4 rounded-xl border border-slate-300 bg-white shadow-sm">
+        <button type="submit" class="h-12 px-6 rounded-xl bg-slate-900 text-white font-semibold">Show me</button>
       </form>
-      <div>
-        <table class="plan-table">
-          <caption>Choose one plan. Grow replaces Launch.</caption>
-          <thead><tr><th scope="col">Plan</th><th scope="col">Billed</th><th scope="col">12-month total</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Launch<small>4 marketing updates/month</small></th><td>$99 yearly</td><td>$99<small>$8.25/month equivalent</small></td></tr>
-            <tr><th scope="row">Grow monthly<small>4 marketing updates/month</small></th><td>$29 monthly</td><td>$348<small>12 monthly payments</small></td></tr>
-            <tr><th scope="row">Grow yearly<small>4 marketing updates/month</small></th><td>$290 yearly</td><td>$290<small>$24.17/month equivalent</small></td></tr>
-          </tbody>
-        </table>
-        <p class="hint">Yearly Grow costs $58 less than 12 monthly payments. Monthly equivalents are for comparison; yearly plans are billed in one payment.</p>
-        <p class="hint">These totals compare the advertised subscription prices before any applicable tax or separately quoted work. Booking, payment, store and custom backend applications are outside this service. This compares prices, not features or expected customer revenue.</p>
-        <div class="plan-actions">
-          <a class="btn btn-secondary" href="https://app.frontstepsites.com/get-started">Start Launch — $99/yr</a>
-          <a class="btn btn-secondary" href="#grow-h">Review Grow scope and billing</a>
-        </div>
-        <p class="hint">Already subscribed? <a href="https://app.frontstepsites.com/login">Sign in to manage billing</a> instead of starting another plan.</p>
-      </div>
+      <p class="mt-4 text-sm text-slate-600"><a id="sample-plumbing" href="https://frontstepsites.com/plumber/" class="font-semibold text-indigo-700 underline underline-offset-4">View sample</a> &middot; <a id="sample-cleaning" href="https://frontstepsites.com/examples/cleaning/" class="font-semibold text-indigo-700 underline underline-offset-4">View cleaning design</a> &middot; <a id="sample-preview" href="mailto:hello@frontstepsites.com?subject=Custom%20website%20preview%20inquiry" class="font-semibold text-indigo-700 underline underline-offset-4">Request a custom preview</a></p>
+    </div>
+    <div class="grid grid-cols-2 gap-4">
+      <div class="rounded-2xl bg-white border border-slate-200 shadow-sm overflow-hidden"><div class="h-28 bg-gradient-to-br from-indigo-500 to-violet-500"></div><div class="p-4"><p class="font-semibold">Sample plumbing site</p><p class="text-sm text-slate-500">Example only</p></div></div>
+      <div class="rounded-2xl bg-white border border-slate-200 shadow-sm overflow-hidden mt-8"><div class="h-28 bg-gradient-to-br from-slate-700 to-slate-900"></div><div class="p-4"><p class="font-semibold">Cleaning design</p><p class="text-sm text-slate-500">A different layout</p></div></div>
     </div>
   </div>
 </section>
 
-<svg class="barcode" aria-hidden="true"><use href="#bars"/></svg>
-<section id="leaving" class="white" aria-labelledby="leave-h">
-  <div class="wrap leave">
+<section id="leaving" class="bg-white">
+  <div class="max-w-6xl mx-auto px-5 py-16 md:py-24 grid lg:grid-cols-2 gap-10 items-center">
     <div>
-      <h2 id="leave-h">Leaving takes one click. Here's the button.</h2>
-      <p class="lead" style="margin-top:.8rem">Some web shops register your domain in their own name, so leaving means begging for it back. Yours is registered in your name from day one.</p>
-      <ol class="steps">
-        <li><b>1</b><span>Sign in to your account and press <strong>Move my domain</strong>.</span></li>
-        <li><b>2</b><span>The domain unlocks, and the registrar emails the transfer code straight to you. We don't touch it.</span></li>
-        <li><b>3</b><span>Give the code to your new provider. Cancel your plan on the same page (no call, no offer to stay), and we send you your site's files.</span></li>
+      <p class="text-sm font-semibold text-indigo-600">No lock-in</p>
+      <h2 class="mt-2 text-3xl md:text-[2.6rem] font-extrabold leading-tight">Leaving takes one click. Here's the button.</h2>
+      <p class="mt-4 text-slate-600 text-lg leading-relaxed">Your domain is registered in your name from day one, so you never have to ask anyone for it back.</p>
+      <ol class="mt-6 space-y-4 text-slate-700">
+        <li class="flex gap-3"><span class="inline-flex w-7 h-7 shrink-0 items-center justify-center rounded-full bg-indigo-50 text-indigo-700 text-sm font-bold">1</span><span>Sign in to your account and press <b>Move my domain</b>.</span></li>
+        <li class="flex gap-3"><span class="inline-flex w-7 h-7 shrink-0 items-center justify-center rounded-full bg-indigo-50 text-indigo-700 text-sm font-bold">2</span><span>The domain unlocks, and the registrar emails the transfer code straight to you.</span></li>
+        <li class="flex gap-3"><span class="inline-flex w-7 h-7 shrink-0 items-center justify-center rounded-full bg-indigo-50 text-indigo-700 text-sm font-bold">3</span><span>Give the code to your new provider and cancel your plan on the same page. We send you your site's files.</span></li>
       </ol>
     </div>
-    <div>
-      <div class="portal" id="portal">
-        <div class="bar"><span>Front Step Sites &middot; Your account</span><span>Joe A.</span></div>
-        <div class="body">
-          <div class="status label"><i></i><span id="st">Active</span></div>
-          <div class="dom">joesplumbing.com</div>
-          <div class="renew" id="renew">Renews March 3, 2027 &middot; auto-renew on</div>
-          <div class="acts">
-            <button class="btn btn-secondary" type="button" id="move">Move my domain</button>
-          </div>
-          <div class="done" role="status" aria-live="polite">Done. Your domain is unlocked, and the registrar just emailed the transfer code to joe@joesplumbing.com. Auto-renew is off, so you won't be charged again.</div>
-        </div>
+    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8">
+      <div class="rounded-xl bg-white border border-slate-200 shadow-sm p-5">
+        <div class="flex items-center justify-between"><p class="text-sm font-semibold text-slate-500">Your account</p><span class="text-xs font-semibold text-emerald-700 bg-emerald-50 rounded-full px-2 py-0.5">Active</span></div>
+        <p class="mt-4 text-xl font-bold">joesplumbing.com</p>
+        <p class="text-sm text-slate-500">Renews March 3, 2027 &middot; auto-renew on</p>
+        <button type="button" class="mt-5 h-11 px-5 rounded-lg border border-slate-300 font-semibold text-slate-900">Move my domain</button>
       </div>
-      <p class="demo-note">A working copy of the real button, with a made-up customer. Press it.</p>
+      <p class="mt-3 text-xs text-slate-500">A working copy of the real button, with a made-up customer.</p>
     </div>
   </div>
 </section>
 
-<svg class="barcode" aria-hidden="true"><use href="#bars"/></svg>
-<section class="white" aria-labelledby="faq-h">
-  <div class="wrap">
-    <h2 id="faq-h">Plain answers</h2>
-    <div class="faq">
-      <details><summary>Do I own my website?</summary><p>Yes. Your domain is registered in your name, and if you ever leave we send you your site's files. No fees to leave.</p></details>
-      <details><summary>Is this really cheaper than Wix?</summary><p>Yes, from day one: $99 a year with your domain included, compared with Wix Light at $17 a month billed yearly ($204 a year) and Squarespace Basic at $19 a month billed annually ($228 a year), checked October 24, 2026. Region, currency, taxes, renewal prices, and current terms may differ.</p></details>
-      <details><summary>What is included in a request?</summary><p>One coherent update to marketing pages, contact forms, blog posts, photos or content. Both new plans include four updates per America/Chicago calendar month, reset at midnight on the first, with no rollover. Rejected requests and withdrawals before work starts do not use your allowance. Corrections to our work are included. Existing paid unlimited contracts retain their existing entitlement. New contracts include four accepted marketing updates per Central calendar month. Booking systems, stores, payments and custom backend or database apps are outside this service.</p></details>
-      <details><summary>How do changes work?</summary><p>Sign in and open a request, like "change Saturday hours to 8 to 2" or "swap the top photo for this one". We make the change, publish it, and reply to you. Launch includes 4 marketing updates per Central calendar month. Grow includes four marketing updates per Central calendar month.</p></details>
-      <details><summary>Who actually does the work?</summary><p>We do, working under strict written rules for your site. That's how we keep it at $99. Every change is saved, so anything can be undone, and a full redesign or new logo needs a separate design quote. Booking, payment, store and backend/database applications are not offered.</p></details>
-      <details><summary>Is there any catch to leaving?</summary><p>One, and it isn't ours: registries don't let any domain move in its first 60 days after it's registered or moved. After that, the button works any day of the year.</p></details>
-      <details><summary>What if I already have a domain?</summary><p>We move it into your account at no extra cost (it stays in your name), or just point it at your new site. Either way nothing breaks.</p></details>
-      <details><summary>Where are you?</summary><p>We work with businesses anywhere in the US, entirely online.</p></details>
-      <details><summary>What isn't included?</summary><p>A full redesign or new logo needs a separate design quote. We do not offer booking, payment, store, or bespoke backend/database applications. We can link to your existing providers.</p></details>
-      <details><summary>Is Front Step Sites the same company as FRONTSTEPS?</summary><p>No. Front Step Sites (frontstepsites.com) is unrelated to FRONTSTEPS, the property-management/HOA software company.</p></details>
-      <details><summary>Do I need to know HTML or code?</summary><p>No. You answer a 10-minute questionnaire, and we write the words and build the site. A hand-coded HTML site is a job for a web developer, and separate design work is quoted before anything costs extra; backend applications are not offered.</p></details>
+<section class="bg-slate-50 border-t border-slate-200/70">
+  <div class="max-w-3xl mx-auto px-5 py-16 md:py-24">
+    <h2 class="text-3xl md:text-[2.6rem] font-extrabold leading-tight text-center">Plain answers</h2>
+    <div class="mt-10 space-y-3"><details class="rounded-xl bg-white border border-slate-200 px-5 py-4"><summary class="font-semibold text-slate-900 cursor-pointer text-[17px] flex items-center justify-between gap-4 list-none"><span>Do I own my website?</span><span class="faq-plus shrink-0" aria-hidden="true">+</span></summary><p class="mt-3 text-slate-600 leading-relaxed">Yes. Your domain is registered in your name, and if you ever leave we send you your site's files. No fees to leave.</p></details>
+<details class="rounded-xl bg-white border border-slate-200 px-5 py-4"><summary class="font-semibold text-slate-900 cursor-pointer text-[17px] flex items-center justify-between gap-4 list-none"><span>Is this really cheaper than Wix?</span><span class="faq-plus shrink-0" aria-hidden="true">+</span></summary><p class="mt-3 text-slate-600 leading-relaxed">Yes, from day one: $99 a year with your domain included, compared with Wix Light at $17 a month billed yearly ($204 a year) and Squarespace Basic at $19 a month billed annually ($228 a year), checked October 24, 2026. Region, currency, taxes, renewal prices, and current terms may differ.</p></details>
+<details class="rounded-xl bg-white border border-slate-200 px-5 py-4"><summary class="font-semibold text-slate-900 cursor-pointer text-[17px] flex items-center justify-between gap-4 list-none"><span>How do changes work?</span><span class="faq-plus shrink-0" aria-hidden="true">+</span></summary><p class="mt-3 text-slate-600 leading-relaxed">Sign in and open a request, like &quot;change Saturday hours to 8 to 2&quot; or &quot;swap the top photo for this one&quot;. We make the change, publish it, and reply to you. Launch and Grow each include 4 marketing updates per Central calendar month.</p></details>
+<details class="rounded-xl bg-white border border-slate-200 px-5 py-4"><summary class="font-semibold text-slate-900 cursor-pointer text-[17px] flex items-center justify-between gap-4 list-none"><span>Who actually does the work?</span><span class="faq-plus shrink-0" aria-hidden="true">+</span></summary><p class="mt-3 text-slate-600 leading-relaxed">We do. Every change is saved, so anything can be undone. A full redesign or new logo needs a separate design quote. Booking, payment, store and backend/database applications are not offered.</p></details>
+<details class="rounded-xl bg-white border border-slate-200 px-5 py-4"><summary class="font-semibold text-slate-900 cursor-pointer text-[17px] flex items-center justify-between gap-4 list-none"><span>Is there any catch to leaving?</span><span class="faq-plus shrink-0" aria-hidden="true">+</span></summary><p class="mt-3 text-slate-600 leading-relaxed">One, and it isn't ours: registries don't let any domain move in its first 60 days after it's registered or moved. After that, the button works any day of the year.</p></details>
+<details class="rounded-xl bg-white border border-slate-200 px-5 py-4"><summary class="font-semibold text-slate-900 cursor-pointer text-[17px] flex items-center justify-between gap-4 list-none"><span>What if I already have a domain?</span><span class="faq-plus shrink-0" aria-hidden="true">+</span></summary><p class="mt-3 text-slate-600 leading-relaxed">We move it into your account at no extra cost (it stays in your name), or just point it at your new site. Either way nothing breaks.</p></details>
+<details class="rounded-xl bg-white border border-slate-200 px-5 py-4"><summary class="font-semibold text-slate-900 cursor-pointer text-[17px] flex items-center justify-between gap-4 list-none"><span>Where are you?</span><span class="faq-plus shrink-0" aria-hidden="true">+</span></summary><p class="mt-3 text-slate-600 leading-relaxed">We work with businesses anywhere in the US, entirely online.</p></details>
+<details class="rounded-xl bg-white border border-slate-200 px-5 py-4"><summary class="font-semibold text-slate-900 cursor-pointer text-[17px] flex items-center justify-between gap-4 list-none"><span>Do I need to know HTML or code?</span><span class="faq-plus shrink-0" aria-hidden="true">+</span></summary><p class="mt-3 text-slate-600 leading-relaxed">No. You answer a 10-minute questionnaire, and we write the words and build the site.</p></details></div>
+  </div>
+</section>
+
+<section class="bg-white">
+  <div class="max-w-6xl mx-auto px-5 py-16">
+    <div class="rounded-3xl bg-gradient-to-br from-indigo-600 to-violet-700 px-6 py-12 md:px-14 md:py-16 text-white flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+      <div><h2 class="text-3xl md:text-4xl font-extrabold leading-tight">Get a website you never have to touch.</h2><p class="mt-3 text-indigo-100 text-lg">$99 a year, domain included, no setup fee.</p></div>
+      <a id="final-start" href="https://app.frontstepsites.com/get-started" class="inline-flex items-center justify-center h-12 px-6 rounded-xl bg-white text-indigo-700 font-semibold shrink-0">Start Launch — $99/yr</a>
     </div>
   </div>
 </section>
 </main>
-
-
-
-<footer>
-  <div class="wrap">
-    <a class="brand" href="/" aria-label="Front Step Sites home"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" fill="#ffd60a"/><path d="M6 27h22v-5H17v-5h-5v-5H6z" fill="#111312"/></svg>Front Step Sites</a>
-    <p>Built and run by Logan Moore &middot; <a href="mailto:hello@frontstepsites.com">hello@frontstepsites.com</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="https://app.frontstepsites.com/login">Customer sign in</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; Competitor prices checked October 24, 2026 &middot; &copy; <span id="yr">2026</span></p>
-  <address style="font-style: normal; font-size: 14px; line-height: 1.6; margin-top: 16px;"><strong>Mailing address</strong><br />3060 Mercer University Dr Ste 110<br />Atlanta, GA 30341</address></div>
+<footer class="bg-slate-900 text-white">
+  <div class="max-w-6xl mx-auto px-5 py-12 grid gap-8 md:grid-cols-[1.2fr_1fr]">
+    <div>
+      <a id="footer-brand" href="https://frontstepsites.com/" class="flex items-center gap-2.5 font-bold text-lg"><span class="inline-flex w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-500 to-violet-600 items-center justify-center shadow-sm"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" aria-hidden="true"><path d="M5 19V9l7-5 7 5v10" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M9 19v-5h6v5" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg></span>Front Step Sites</a>
+      <p class="mt-3 text-sm text-slate-400 max-w-sm">Done-for-you websites for small businesses anywhere in the US. Built and run by Logan Moore.</p>
+    </div>
+    <div class="text-sm text-slate-400 md:text-right space-y-2">
+      <p><a id="footer-email" href="mailto:hello@frontstepsites.com" class="underline underline-offset-4">hello@frontstepsites.com</a> &middot; <a id="footer-blog" href="https://frontstepsites.com/blog/" class="underline underline-offset-4">Blog</a> &middot; <a id="footer-signin" href="https://app.frontstepsites.com/login" class="underline underline-offset-4">Customer sign in</a> &middot; <a id="footer-privacy" href="https://frontstepsites.com/privacy/" class="underline underline-offset-4">Privacy</a> &middot; <a id="footer-terms" href="https://frontstepsites.com/terms/" class="underline underline-offset-4">Terms</a></p>
+      <p>Competitor prices checked October 24, 2026 &middot; &copy; 2026 Front Step Sites</p>
+      <address class="not-italic text-sm text-slate-400 mt-3 md:text-right"><strong>Mailing address</strong><br />3060 Mercer University Dr Ste 110<br />Atlanta, GA 30341</address>
+    </div>
+  </div>
 </footer>
-
-<script>
-document.getElementById("yr").textContent = new Date().getFullYear();
-document.getElementById("move").addEventListener("click", function () {
-  var p = document.getElementById("portal");
-  p.classList.add("moved");
-  document.getElementById("st").textContent = "Moving out";
-  document.getElementById("renew").textContent = "Paid through March 3, 2027 \u00b7 auto-renew off";
-  this.disabled = true;
-  this.textContent = "Code sent";
-});
-</script>
-<script type="module" src="/assets/plan-cost.mjs"></script>
+</div>
 </body>
 </html>
