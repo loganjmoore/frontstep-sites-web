@@ -30,9 +30,9 @@ test("homepage routes educational intent to purpose-built guides without changin
 
 test("intent-mismatch articles lead with the requested primary formats", () => {
   const builders = read("blog/best-web-builder-sites-for-a-small-business/index.html");
-  assert.match(builders, /<title>Best Website Builder for a Small Business \(2026\): DIY Builders vs Done-for-You<\/title>/);
+  assert.match(builders, /<title>Best Small Business Website Builders: 2026 Comparison<\/title>/);
   assert.match(builders, /<h1>Best Website Builder for a Small Business \(2026\)<\/h1>/);
-  assert.match(builders, /There is no single best website builder for every small business/);
+  assert.match(builders, /A website is a collection of linked pages published at one domain/);
   assert.match(builders, /Prices checked 2026-12-09/);
   assert.doesNotMatch(builders, /data-website-resource=/);
 
@@ -57,7 +57,7 @@ test("October 24 acquisition pages match metadata, schema, and cleaning journey 
   const cleaning = read("blog/cleaning-local-seo-checklist/index.html");
   const schemas = html => [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map(match => JSON.parse(match[1]));
 
-  const builderTitle = "Best Website Builder for a Small Business (2026): DIY Builders vs Done-for-You";
+  const builderTitle = "Best Small Business Website Builders: 2026 Comparison";
   const builderH1 = "Best Website Builder for a Small Business (2026)";
   assert.match(builders, new RegExp(`<title>${builderTitle.replace(/[()]/g, "\\$&")}<\\/title>`));
   assert.match(builders, new RegExp(`<h1>${builderH1.replace(/[()]/g, "\\$&")}<\\/h1>`));
@@ -784,7 +784,7 @@ test("cleaning Business Profile guide includes current constraints and the worke
 test("October 10 entity-definition findings use unique plain definitions immediately after the H1", () => {
   const definitions = {
     "how-to-make-a-google-site": "Google Sites is a website builder from Google for making simple pages. It fits someone who needs a small brochure or information site and is comfortable handling the content and updates.",
-    "best-web-builder-sites-for-a-small-business": "There is no single best website builder for every small business. Wix fits an owner who wants to arrange pages, and Squarespace fits an owner who wants a guided template. A done-for-you service fits an owner who will not edit the site. Pick by who will do the work, then check the three-year cost.",
+    "best-web-builder-sites-for-a-small-business": "A website is a collection of linked pages published at one domain. Common types include business sites, online stores, portfolios, blogs, and web applications. For a small-business site, compare builders with done-for-you services by who writes and updates the pages, what three years cost, and who controls the domain.",
     "click-to-call-making-your-phone-number-work-on-every-page": "Click-to-call is a phone link that opens a calling option on a supported device, and its HTML destination uses the tel:+12025550147 format.",
     "contact-forms-that-actually-get-filled-out": "A contact form is a set of website fields that lets a visitor send an inquiry to a business.",
     "how-to-write-an-about-page-for-a-local-business": "An About page is the part of a local business website that explains who runs the business, what it does, where it works, and what customers can expect.",

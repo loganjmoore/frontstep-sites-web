@@ -1,5 +1,5 @@
 ---
-title: "How Much Does a Small Business Website Cost in 2026? DIY, Freelancer, Agency and $99/yr"
+title: "Small Business Website Cost in 2026: Options Compared"
 h1: "How Much Does a Small Business Website Cost? (2026)"
 description: "Small business website costs in 2026: DIY builders, freelancers, agencies and done-for-you services, with year-one and 3-year totals and what is included."
 slug: "small-business-website-cost"

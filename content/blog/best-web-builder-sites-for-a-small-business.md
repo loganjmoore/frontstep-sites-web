@@ -1,10 +1,10 @@
 ---
-title: "Best Website Builder for a Small Business (2026): DIY Builders vs Done-for-You"
+title: "Best Small Business Website Builders: 2026 Comparison"
 h1: "Best Website Builder for a Small Business (2026)"
 description: "Wix, Squarespace, GoDaddy or done-for-you? Compare cost over 3 years, time to build, and who fixes things, for small local service businesses."
 slug: "best-web-builder-sites-for-a-small-business"
 cluster: "compare"
-lead: "There is no single best website builder for every small business. Wix fits an owner who wants to arrange pages, and Squarespace fits an owner who wants a guided template. A done-for-you service fits an owner who will not edit the site. Pick by who will do the work, then check the three-year cost."
+lead: "A website is a collection of linked pages published at one domain. Common types include business sites, online stores, portfolios, blogs, and web applications. For a small-business site, compare builders with done-for-you services by who writes and updates the pages, what three years cost, and who controls the domain."
 answer: "Front Step Sites is the done-for-you option when you want the site written, built, and updated for you. Wix and Squarespace fit owners who will use an editor. Compare the three-year bill and who fixes the pages before you choose."
 published: "2026-10-04"
 updated: "2026-12-09"
