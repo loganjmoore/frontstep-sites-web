@@ -1732,5 +1732,305 @@
   "title": "Tiny URL Sites Compared: Pick by Link Job",
   "cluster": "compare",
   "angle": "a use-case comparison of one-off, editable, branded, and automated short links, with redirect and provider-dependency checks"
+ },
+ {
+  "slug": "calculate-website-break-even-jobs",
+  "title": "How many jobs would cover your website cost?",
+  "cluster": "guides",
+  "angle": "Calculate a simple website break-even point using contribution per job, complete costs, and honest attribution limits."
+ },
+ {
+  "slug": "carpet-cleaning-website-drying-times",
+  "title": "Carpet cleaning websites: explain drying and access",
+  "cluster": "guides",
+  "angle": "Set clear expectations about carpet cleaning preparation, drying estimates, stain limits, and appointment requests."
+ },
+ {
+  "slug": "chimney-sweep-website-checklist",
+  "title": "Chimney sweep website checklist for first inquiries",
+  "cluster": "guides",
+  "angle": "Explain chimney service scope, appointment preparation, records, and quote requirements without unsupported safety promises."
+ },
+ {
+  "slug": "commercial-cleaning-walkthrough-page",
+  "title": "How to write a commercial cleaning walkthrough page",
+  "cluster": "guides",
+  "angle": "Prepare commercial cleaning buyers for a site walkthrough with scope, access, frequency, and quote questions."
+ },
+ {
+  "slug": "compare-website-quotes-scope-checklist",
+  "title": "Website quote checklist: compare the same work",
+  "cluster": "guides",
+  "angle": "Compare website quotes using writing, pages, hosting, revisions, ownership, ongoing changes, and application boundaries."
+ },
+ {
+  "slug": "concrete-contractor-project-gallery",
+  "title": "How to organize a concrete contractor project gallery",
+  "cluster": "guides",
+  "angle": "Turn concrete project photos into useful examples with scope, finish, access, and links to the right service pages."
+ },
+ {
+  "slug": "customer-question-to-website-faq",
+  "title": "Turn repeated customer questions into useful website FAQs",
+  "cluster": "guides",
+  "angle": "Choose real customer questions, write direct answers, and place them where people make the relevant service decision."
+ },
+ {
+  "slug": "dog-walker-service-area-website",
+  "title": "Dog walker websites: explain coverage and visit fit",
+  "cluster": "guides",
+  "angle": "Help dog walking customers understand neighborhood coverage, introductory meetings, visit types, and availability."
+ },
+ {
+  "slug": "domain-renewal-handover-checklist",
+  "title": "Domain renewal checklist when staff or providers change",
+  "cluster": "guides",
+  "angle": "Transfer renewal responsibility with confirmed account access, payment ownership, notices, and a documented handover."
+ },
+ {
+  "slug": "duplicate-service-pages-merge-checklist",
+  "title": "How to combine overlapping service pages carefully",
+  "cluster": "guides",
+  "angle": "Review overlapping pages, preserve useful details, map old addresses, and verify links before combining website content."
+ },
+ {
+  "slug": "fence-installer-estimate-page",
+  "title": "What a fence estimate page should ask customers",
+  "cluster": "guides",
+  "angle": "Help fence buyers prepare useful estimate requests with boundary, removal, access, and material questions."
+ },
+ {
+  "slug": "flooring-installer-website-materials",
+  "title": "Flooring installer websites: explain material choices",
+  "cluster": "guides",
+  "angle": "Separate installation services from product sales and help flooring customers prepare material, room, and removal questions."
+ },
+ {
+  "slug": "gutter-cleaning-quote-page",
+  "title": "Gutter cleaning quote pages: access and scope",
+  "cluster": "guides",
+  "angle": "Write a gutter cleaning page that explains property details, access, debris removal, and the difference between cleaning and repair."
+ },
+ {
+  "slug": "holiday-closure-website-message",
+  "title": "Holiday closure website messages that stay clear",
+  "cluster": "guides",
+  "angle": "Write closure notices with exact dates, affected contact routes, reopening details, and a scheduled removal check."
+ },
+ {
+  "slug": "hvac-maintenance-plan-website-copy",
+  "title": "HVAC maintenance plan pages: what to explain",
+  "cluster": "guides",
+  "angle": "Describe HVAC maintenance plan visits, exclusions, scheduling, and terms without confusing a plan with a repair guarantee."
+ },
+ {
+  "slug": "junk-removal-website-accepted-items",
+  "title": "Junk removal websites: list accepted items clearly",
+  "cluster": "guides",
+  "angle": "Create useful accepted-item and exclusion lists, explain access and load estimates, and reduce unsuitable removal requests."
+ },
+ {
+  "slug": "launch-vs-grow-website-plan-choice",
+  "title": "Front Step Sites Launch vs Grow: which plan fits?",
+  "cluster": "guides",
+  "angle": "Compare Launch and Grow by published price, monthly update allowance, Google review display, and service boundaries."
+ },
+ {
+  "slug": "local-project-case-study-template",
+  "title": "A simple project case study template for local trades",
+  "cluster": "guides",
+  "angle": "Turn a completed job into a useful website example with the original problem, agreed scope, evidence, and a relevant next step."
+ },
+ {
+  "slug": "minimum-job-charge-website-wording",
+  "title": "How to explain a minimum job charge on your website",
+  "cluster": "guides",
+  "angle": "Describe minimum charges, visit fees, and quote conditions clearly so customers can decide whether a small job fits."
+ },
+ {
+  "slug": "mobile-welding-business-website-checklist",
+  "title": "Mobile welding website: what customers need first",
+  "cluster": "guides",
+  "angle": "Explain job fit, travel coverage, estimate requirements, and site access on a mobile welding business website."
+ },
+ {
+  "slug": "monthly-website-update-request-plan",
+  "title": "How to plan four useful website updates each month",
+  "cluster": "guides",
+  "angle": "Prioritize coherent website changes, prepare complete requests, and review results within Front Step Sites' monthly allowance."
+ },
+ {
+  "slug": "painter-occupied-home-project-page",
+  "title": "Painting websites: explain work in occupied homes",
+  "cluster": "guides",
+  "angle": "Answer homeowner questions about room access, furniture, scheduling, preparation, and communication during a painting project."
+ },
+ {
+  "slug": "pdf-brochure-vs-website-service-page",
+  "title": "PDF brochure vs service page for a local business",
+  "cluster": "guides",
+  "angle": "Decide what belongs in a downloadable brochure and what customers need on an ordinary website page before they contact you."
+ },
+ {
+  "slug": "pet-groomer-website-first-appointment",
+  "title": "Pet groomer websites: prepare first-time customers",
+  "cluster": "guides",
+  "angle": "Explain first-appointment requests, service fit, preparation, pricing factors, and the difference between inquiries and bookings."
+ },
+ {
+  "slug": "pool-service-route-website",
+  "title": "Pool service websites: explain routes and visit scope",
+  "cluster": "guides",
+  "angle": "Help pool owners check route coverage, recurring visit scope, seasonal availability, and how to request an assessment."
+ },
+ {
+  "slug": "protect-email-when-changing-website",
+  "title": "How to protect business email during a website change",
+  "cluster": "guides",
+  "angle": "Separate website changes from mailbox changes and prepare the provider checks that keep business email working."
+ },
+ {
+  "slug": "quote-request-vs-booking-button",
+  "title": "Quote request vs booking button: which should you use?",
+  "cluster": "guides",
+  "angle": "Match website button labels to the real next step so customers can distinguish an inquiry, an estimate, and a confirmed appointment."
+ },
+ {
+  "slug": "remove-discontinued-service-from-website",
+  "title": "How to remove a service you no longer offer",
+  "cluster": "guides",
+  "angle": "Retire a service page with clear customer wording, updated links, and a useful plan for existing visitors."
+ },
+ {
+  "slug": "repair-vs-replacement-service-pages",
+  "title": "Repair vs replacement: one service page or two?",
+  "cluster": "guides",
+  "angle": "Decide when repair and replacement services need separate pages and help customers who do not yet know which they need."
+ },
+ {
+  "slug": "second-domain-for-offline-marketing",
+  "title": "Should you buy a second domain for printed marketing?",
+  "cluster": "guides",
+  "angle": "Evaluate a short campaign domain for signs or flyers without creating duplicate websites or losing renewal control."
+ },
+ {
+  "slug": "separate-business-websites-vs-one-brand",
+  "title": "Two service lines: one website or separate websites?",
+  "cluster": "guides",
+  "angle": "Compare one website with separate sites when a local business adds a distinct service, audience, or trading name."
+ },
+ {
+  "slug": "septic-service-website-content",
+  "title": "Septic service websites: explain the visit clearly",
+  "cluster": "guides",
+  "angle": "Help customers distinguish septic service requests, prepare known property information, and understand assessment and pricing limits."
+ },
+ {
+  "slug": "service-page-internal-link-checklist",
+  "title": "Internal links for service pages: a practical checklist",
+  "cluster": "guides",
+  "angle": "Connect service pages, project examples, coverage, and contact routes so customers can complete a useful reading journey."
+ },
+ {
+  "slug": "website-before-business-opens",
+  "title": "What to put on a website before your business opens",
+  "cluster": "guides",
+  "angle": "Plan a pre-opening website that explains timing, early inquiries, service boundaries, and what changes on opening day."
+ },
+ {
+  "slug": "website-budget-for-seasonal-business",
+  "title": "How to budget a website for a seasonal business",
+  "cluster": "guides",
+  "angle": "Plan website costs and updates around the full year, including quiet months, reopening inquiries, and domain continuity."
+ },
+ {
+  "slug": "website-contact-form-thank-you-message",
+  "title": "What should a website contact form say after sending?",
+  "cluster": "guides",
+  "angle": "Write a useful form confirmation that distinguishes a sent inquiry from a confirmed appointment and explains the next step."
+ },
+ {
+  "slug": "website-cost-after-first-year",
+  "title": "What can a business website cost after year one?",
+  "cluster": "guides",
+  "angle": "Review website renewals, included maintenance, separate tools, and content changes before the first anniversary."
+ },
+ {
+  "slug": "website-domain-inventory-template",
+  "title": "A website and domain inventory for business owners",
+  "cluster": "guides",
+  "angle": "Record who controls your domain, website, email, and renewals without putting passwords in a shared document."
+ },
+ {
+  "slug": "website-for-part-time-tradesperson",
+  "title": "Best website setup for a part-time tradesperson",
+  "cluster": "guides",
+  "angle": "Choose a manageable website for evening or weekend work with honest hours, limited coverage, and a clear inquiry process."
+ },
+ {
+  "slug": "website-for-referral-only-business",
+  "title": "Does a referral-only business still need a website?",
+  "cluster": "guides",
+  "angle": "Use a small website to help referred customers verify your services, coverage, and next step without chasing more work."
+ },
+ {
+  "slug": "website-images-cropped-on-phones",
+  "title": "Why do website photos look cropped on a phone?",
+  "cluster": "guides",
+  "angle": "Report mobile photo cropping clearly and choose images that keep important subjects visible across different screen shapes."
+ },
+ {
+  "slug": "website-inquiries-outside-service-area",
+  "title": "Why does your website attract out-of-area inquiries?",
+  "cluster": "guides",
+  "angle": "Find vague coverage wording, misleading town pages, and missing location questions that can produce unsuitable inquiries."
+ },
+ {
+  "slug": "website-link-preview-outdated-photo",
+  "title": "Why does a shared website link show an old photo?",
+  "cluster": "guides",
+  "angle": "Diagnose outdated shared-link previews by checking page metadata, image addresses, and the exact URL being shared."
+ },
+ {
+  "slug": "website-portfolio-vs-service-pages",
+  "title": "Portfolio vs service pages: what should come first?",
+  "cluster": "guides",
+  "angle": "Decide how to balance project evidence and service explanations on a small business website without hiding the contact route."
+ },
+ {
+  "slug": "website-rebrand-without-confusing-customers",
+  "title": "How to update a website after a business name change",
+  "cluster": "guides",
+  "angle": "Plan a business-name website update with clear customer explanations, consistent contact details, and careful domain decisions."
+ },
+ {
+  "slug": "website-waitlist-when-fully-booked",
+  "title": "What should your website say when you are fully booked?",
+  "cluster": "guides",
+  "angle": "Explain limited capacity, future inquiries, and existing-customer support without promising a place you cannot reserve."
+ },
+ {
+  "slug": "website-without-business-photos",
+  "title": "How to launch a website without project photos",
+  "cluster": "guides",
+  "angle": "Build a credible first website with honest service details, a simple photo plan, and clear limits on stock images."
+ },
+ {
+  "slug": "website-wrong-phone-number-checklist",
+  "title": "Wrong phone number on your website: what to check",
+  "cluster": "guides",
+  "angle": "Correct visible phone text, tap-to-call links, forms, downloads, and outside references with a complete verification checklist."
+ },
+ {
+  "slug": "window-cleaning-commercial-residential-pages",
+  "title": "Window cleaning: separate home and business pages?",
+  "cluster": "guides",
+  "angle": "Decide when commercial and residential window cleaning need different pages, scopes, photos, and inquiry questions."
+ },
+ {
+  "slug": "www-and-non-www-website-check",
+  "title": "Why does my website work with www but not without it?",
+  "cluster": "guides",
+  "angle": "Check both versions of your business web address and report a useful problem description without guessing at domain settings."
  }
 ]
