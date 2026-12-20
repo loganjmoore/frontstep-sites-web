@@ -76,7 +76,7 @@ function page({ title, description, path, body, lds, crumb }) {
   + '<meta name="robots" content="index, follow">\n'
   + '<meta name="google-site-verification" content="o99-pefOA6pR2C5f_pPemZCLI9MPywug-MAAubRePjQ" />\n'
   + '<meta property="og:title" content="' + esc(fullTitle(title)) + '">\n<meta property="og:description" content="' + esc(description) + '">\n<meta property="og:type" content="article">\n<meta property="og:url" content="' + SITE + path + '">\n'
-  + '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'">\n'
+  + '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=optional" rel="stylesheet" media="print" onload="this.media=\'all\'">\n'
   + '<link rel="stylesheet" href="/assets/read.css">\n<style>' + HELP_CSS + "</style>\n"
   + lds.map(ld).join("\n") + "\n"
   + '<script defer src="/analytics-consent.js"><\/script>\n<script defer src="/posthog-web.js"><\/script>\n</head>\n<body data-layout="' + (path === HELP + "/" ? "help-index" : "article") + '">\n'

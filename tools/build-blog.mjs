@@ -489,7 +489,7 @@ const CLEANING_EXAMPLE_CSS = `.cleaning-example{margin:2rem 0;border-top:3px sol
 .cleaning-example .btn{margin-top:.2rem}
 `;
 function pageShell({ title, description, canonical, ogType = "website", ogImage, preloadImage, bodyHtml, jsonLd = [], robots, refresh }) {
-  const fontHref = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap";
+  const fontHref = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=optional";
   const hasTradeExamples = bodyHtml.includes('class="trade-examples"');
   const headerCtaUrl = hasTradeExamples ? "/plumber/" : START_URL;
   const headerCtaLabel = hasTradeExamples ? "Try the plumbing sample" : START_LABEL;
