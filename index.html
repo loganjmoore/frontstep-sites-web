@@ -17,6 +17,10 @@ FIRST VIEWPORT: headline top-left; the shelf beneath it with three tags (DIY bui
 FORM: shelf-tag world, diagnostic comparison-plate staging (seed d7f88bc8).
 -->
 <link rel="stylesheet" href="/assets/home-indigo.css">
+<style>
+.pricing-two { display:grid; gap:1.5rem; align-items:stretch; }
+@media (min-width:768px) { .pricing-two { grid-template-columns:repeat(2,minmax(0,1fr)); max-width:48rem; margin-left:auto; margin-right:auto; } }
+</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Roboto+Slab:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -202,14 +206,7 @@ h1,h2,h3,.display{font-family:'Plus Jakarta Sans','Inter',sans-serif;letter-spac
       <h2 class="mt-2 text-3xl md:text-[2.6rem] font-extrabold leading-tight">Simple pricing. No setup fee.</h2>
       <p class="mt-3 text-slate-600 text-lg">Both plans include your domain, hosting, and 4 marketing updates per Central calendar month.</p>
     </div>
-    <div class="mt-12 grid md:grid-cols-3 gap-6 items-stretch">
-      <div class="rounded-2xl border border-slate-200 p-7 flex flex-col">
-        <p class="text-sm font-semibold text-slate-500">Build it yourself</p>
-        <h3 class="mt-1 text-xl font-bold">Wix Light</h3>
-        <p class="mt-5"><span class="text-4xl font-extrabold">$204</span><span class="text-slate-500 font-medium">/yr</span></p>
-        <p class="text-sm text-slate-500 mt-1">$17/mo, billed yearly</p>
-        <ul class="mt-6 space-y-3 text-slate-600 text-[15px]"><li>You learn it, build it, and fix it.</li></ul>
-      </div>
+    <div class="mt-12 pricing-two">
       <div class="rounded-2xl border-2 border-indigo-600 p-7 flex flex-col relative shadow-xl shadow-indigo-600/10">
         <span class="absolute -top-3 left-7 rounded-full bg-indigo-600 text-white text-xs font-semibold px-3 py-1">Done for you</span>
         <p class="text-sm font-semibold text-indigo-600">Front Step Sites</p>
@@ -232,7 +229,7 @@ h1,h2,h3,.display{font-family:'Plus Jakarta Sans','Inter',sans-serif;letter-spac
         <a id="pricing-grow" href="#pricing" class="mt-auto pt-0 inline-flex items-center justify-center h-12 rounded-xl border border-slate-300 text-slate-900 font-semibold">Review Grow scope</a>
       </div>
     </div>
-    <p class="mt-6 text-center text-xs text-slate-500">Wix prices checked October 24, 2026 on wix.com; annual billing shown. Already subscribed? <a id="pricing-signin" href="https://app.frontstepsites.com/login" class="underline text-slate-700 font-medium">Sign in to manage billing</a>.</p>
+    <p class="mt-6 text-center text-xs text-slate-500">Already subscribed? <a id="pricing-signin" href="https://app.frontstepsites.com/login" class="underline text-slate-700 font-medium">Sign in to manage billing</a>.</p>
   </div>
 </section>
 
