@@ -8,7 +8,6 @@ const WEB = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://frontstepsites.com";
 const HELP = "/help";
 const help = JSON.parse(readFileSync(join(WEB, "content", "help.json"), "utf8"));
-const READ_CSS = readFileSync(join(WEB, "assets", "read.css"), "utf8");
 const ORG = { "@type": "Organization", name: "Front Step Sites", url: SITE + "/" };
 const CONTACT_HTML = 'Email <a href="mailto:hello@frontstepsites.com">hello@frontstepsites.com</a> or <a href="https://app.frontstepsites.com/login">sign in to your account</a> to send a request.';
 
@@ -77,11 +76,11 @@ function page({ title, description, path, body, lds, crumb }) {
   + '<meta name="robots" content="index, follow">\n'
   + '<meta name="google-site-verification" content="o99-pefOA6pR2C5f_pPemZCLI9MPywug-MAAubRePjQ" />\n'
   + '<meta property="og:title" content="' + esc(fullTitle(title)) + '">\n<meta property="og:description" content="' + esc(description) + '">\n<meta property="og:type" content="article">\n<meta property="og:url" content="' + SITE + path + '">\n'
-  + '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=optional" rel="stylesheet" media="print" onload="this.media=\'all\'">\n'
-  + "<style>" + READ_CSS + HELP_CSS + "</style>\n"
+  + '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'">\n'
+  + '<link rel="stylesheet" href="/assets/read.css">\n<style>' + HELP_CSS + "</style>\n"
   + lds.map(ld).join("\n") + "\n"
-  + '<script defer src="/analytics-consent.js"><\/script>\n<script defer src="/posthog-web.js"><\/script>\n</head>\n<body>\n'
-  + '<header class="site"><div class="wrap">\n  <a class="brand" href="/" aria-label="Front Step Sites home"><img src="/assets/frontstep-sites-logo.png" alt="Front Step Sites" width="694" height="160"></a>\n  <nav>\n    <a class="hide-sm" href="/help/">Help</a>\n    <a class="hide-sm" href="/blog/">Blog</a>\n    <a class="hide-sm" href="https://app.frontstepsites.com/login">Sign in</a>\n    <a class="btn" href="https://app.frontstepsites.com/get-started">Start Launch — $99/yr</a>\n  </nav>\n</div></header>\n'
+  + '<script defer src="/analytics-consent.js"><\/script>\n<script defer src="/posthog-web.js"><\/script>\n</head>\n<body data-layout="' + (path === HELP + "/" ? "help-index" : "article") + '">\n'
+  + '<header class="site"><div class="wrap">\n  <a class="brand" href="/" aria-label="Front Step Sites home"><img src="/assets/frontstep-sites-logo.png" alt="Front Step Sites" width="694" height="160"></a>\n  <nav aria-label="Main navigation">\n    <a class="hide-sm" href="/#examples">Website Examples</a>\n    <a class="hide-sm" href="/#pricing">Pricing</a>\n    <a class="hide-sm" href="/help/">Help</a>\n    <a class="hide-sm" href="/blog/">Blog</a>\n    <a class="hide-sm" href="https://app.frontstepsites.com/login">Sign in</a>\n    <a class="btn" href="https://app.frontstepsites.com/get-started">Start Launch — $99/yr</a>\n  </nav>\n</div></header>\n'
   + '<main class="read"><div class="wrap">\n<article class="doc">\n<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">&rsaquo;</span>' + crumb + "</nav>\n"
   + "<h1>" + esc(title) + '</h1>\n<p class="updated">Updated ' + UPDATED_LABEL + "</p>\n" + body + "\n</article>\n</div></main>\n"
   + '<footer class="site"><div class="wrap">\n  <span>Front Step Sites &middot; <a href="mailto:hello@frontstepsites.com">hello@frontstepsites.com</a></span>\n  <span><a href="/help/">Help</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="https://app.frontstepsites.com/login">Customer sign in</a></span>\n  <span class="disambig">Front Step Sites (frontstepsites.com) is unrelated to FRONTSTEPS, the property-management/HOA software company.</span>\n<address style="font-style: normal; font-size: 14px; line-height: 1.6; margin-top: 16px;"><strong>Mailing address</strong><br />3060 Mercer University Dr Ste 110<br />Atlanta, GA 30341</address></div></footer>\n</body>\n</html>\n';

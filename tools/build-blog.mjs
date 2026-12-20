@@ -13,7 +13,6 @@ const WEB = fileURLToPath(new URL("..", import.meta.url));
 const CONTENT_DIR = join(WEB, "content", "blog");
 const BLOG_DIR = join(WEB, "blog");
 const HUB_DIR = join(WEB, "content", "hubs");
-const READ_CSS = readFileSync(join(WEB, "assets", "read.css"), "utf8");
 const SITE = "https://frontstepsites.com";
 const LOGIN_URL = "https://app.frontstepsites.com/login";
 const START_URL = "https://app.frontstepsites.com/get-started";
@@ -490,7 +489,7 @@ const CLEANING_EXAMPLE_CSS = `.cleaning-example{margin:2rem 0;border-top:3px sol
 .cleaning-example .btn{margin-top:.2rem}
 `;
 function pageShell({ title, description, canonical, ogType = "website", ogImage, preloadImage, bodyHtml, jsonLd = [], robots, refresh }) {
-  const fontHref = "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=optional";
+  const fontHref = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap";
   const hasTradeExamples = bodyHtml.includes('class="trade-examples"');
   const headerCtaUrl = hasTradeExamples ? "/plumber/" : START_URL;
   const headerCtaLabel = hasTradeExamples ? "Try the plumbing sample" : START_LABEL;
@@ -513,15 +512,19 @@ ${ogImage ? `<meta property="og:image" content="${escapeAttr(ogImage)}">\n` : ""
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="${fontHref}" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="${fontHref}" rel="stylesheet"></noscript>
-<style>${READ_CSS}${bodyHtml.includes("readable-table") ? ".doc .readable-table table{min-width:40rem}.doc .readable-table th,.doc .readable-table td{overflow-wrap:anywhere}" : ""}${bodyHtml.includes("mobile-wide-table") ? "@media(max-width:600px){.doc .mobile-wide-table table{min-width:44rem}}" : ""}${(bodyHtml.includes('id="site-plan-builder"') || bodyHtml.includes('data-website-resource=')) ? SITE_PLAN_CSS : ""}${bodyHtml.includes("data-website-resource=") ? RESOURCE_CSS : ""}${hasTradeExamples ? TRADE_EXAMPLES_CSS : ""}${bodyHtml.includes('id="plumber-profile-check"') ? PROFILE_CHECK_CSS : ""}${bodyHtml.includes('class="cleaning-example"') ? CLEANING_EXAMPLE_CSS : ""}${bodyHtml.includes('id="domain-control-check"') ? DOMAIN_CONTROL_CSS : ""}</style>
+<link rel="stylesheet" href="/assets/read.css">
+<style>${bodyHtml.includes("readable-table") ? ".doc .readable-table table{min-width:40rem}.doc .readable-table th,.doc .readable-table td{overflow-wrap:anywhere}" : ""}${bodyHtml.includes("mobile-wide-table") ? "@media(max-width:600px){.doc .mobile-wide-table table{min-width:44rem}}" : ""}${(bodyHtml.includes('id="site-plan-builder"') || bodyHtml.includes('data-website-resource=')) ? SITE_PLAN_CSS : ""}${bodyHtml.includes("data-website-resource=") ? RESOURCE_CSS : ""}${hasTradeExamples ? TRADE_EXAMPLES_CSS : ""}${bodyHtml.includes('id="plumber-profile-check"') ? PROFILE_CHECK_CSS : ""}${bodyHtml.includes('class="cleaning-example"') ? CLEANING_EXAMPLE_CSS : ""}${bodyHtml.includes('id="domain-control-check"') ? DOMAIN_CONTROL_CSS : ""}</style>
 ${jsonLd.map(jsonLdScript).join("\n")}
 <script defer src="/analytics-consent.js"></script>
 <script defer src="/posthog-web.js"></script>
 </head>
-<body>
+<body data-layout="${ogType === "article" ? "article" : "collection"}">
 <header class="site"><div class="wrap">
   <a class="brand" href="/" aria-label="Front Step Sites home">${brandImage()}</a>
-  <nav>
+  <nav aria-label="Main navigation">
+    <a class="hide-sm" href="/#examples">Website Examples</a>
+    <a class="hide-sm" href="/#pricing">Pricing</a>
+    <a class="hide-sm" href="/help/">Help</a>
     <a class="hide-sm" href="/blog/">Blog</a>
     <a class="hide-sm" href="${LOGIN_URL}">Sign in</a>
     <a class="btn" href="${headerCtaUrl}">${headerCtaLabel}</a>

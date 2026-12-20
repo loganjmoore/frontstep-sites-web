@@ -76,6 +76,8 @@ for (const [slug, trade] of Object.entries(TRADES)) {
   page = replace(page, /<ul class="board">[\s\S]*?<\/ul>/, '<ul class="board">' + trade.services.map(service => '<li><h3>' + service + '</h3><div class="price">Ask about pricing</div></li>').join('\n') + '</ul>');
   page = page.replaceAll('https://frontstepsites.com/plumber/', 'https://frontstepsites.com/' + slug + '/');
   page = page.replaceAll('Sample Plumbing Site', 'Sample ' + trade.word + ' Site').replaceAll('Sample plumbing website', 'Sample ' + trade.word.toLowerCase() + ' website').replaceAll('showing a plumbing layout', 'showing a ' + trade.noun + ' layout').replaceAll('Water heater leaking in the garage', 'Example enquiry');
+  const photoAlt = {roofer:'Illustrative roofing work',landscaper:'Illustrative landscaped yard',cleaner:'Illustrative clean kitchen',painter:'Illustrative interior painting',hvac:'Illustrative HVAC maintenance'};
+  page = page.replaceAll('/assets/frontstep-faucet-hero.webp', '/assets/trade-' + slug + '.webp').replaceAll('Illustrative plumbing detail', photoAlt[slug]);
   mkdirSync(slug, { recursive: true });
   writeFileSync(slug + '/index.html', page);
   console.log('wrote ' + slug + '/index.html');
