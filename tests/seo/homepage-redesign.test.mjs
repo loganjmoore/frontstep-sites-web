@@ -9,6 +9,7 @@ test('homepage keeps existing navigation and buyer flows', () => {
   for (const [,anchor] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(anchor), anchor);
   for (const id of ['hero-start','nav-start','pricing-start','final-start']) assert.match(html,new RegExp(`id="${id}"[^>]*href="https://app\\.frontstepsites\\.com/get-started"`));
   assert.match(html,/id="nav-login"[^>]*href="https:\/\/app\.frontstepsites\.com\/login"/);
+  assert.match(html,/id="pricing-grow"[^>]*href="https:\/\/app\.frontstepsites\.com\/pricing"/);
   assert.match(html,/action="\/plumber\/" method="get"/);
   assert.match(html,/name="n"[^>]*required/);
   assert.match(html,/href="\/examples\/cleaning\/"/);
