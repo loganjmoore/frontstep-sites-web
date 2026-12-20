@@ -28,9 +28,9 @@ a{color:inherit}
 .wrap{width:min(1120px,100% - 32px);margin-inline:auto}
 header.site{padding:18px 0;border-bottom:1.5px solid var(--ink);background:var(--tag)}
 header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
-.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-weight:800;font-stretch:85%;font-size:1.3rem}
-.brand svg{width:32px;height:32px}
-header.site nav{display:flex;gap:1.1rem;align-items:center;font-weight:600}
+.brand{display:flex;align-items:center;min-width:0;text-decoration:none}
+.brand img{display:block;width:190.85px;max-width:100%;height:auto}
+header.site nav{display:flex;flex-shrink:0;gap:1.1rem;align-items:center;font-weight:600}
 header.site nav a:not(.btn){text-decoration:none}
 header.site nav a:not(.btn):hover{text-decoration:underline}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border-radius:3px;background:var(--ink);color:var(--yellow);font-weight:700;text-decoration:none}
@@ -38,8 +38,7 @@ header.site nav a:not(.btn):hover{text-decoration:underline}
 @media(max-width:640px){
   header.site nav .hide-sm{display:none}
   header.site .wrap{gap:.5rem}
-  header.site .brand{gap:.35rem;font-size:.95rem}
-  header.site .brand svg{width:28px;height:28px}
+  header.site .brand img{width:156.15px}
   header.site .btn{padding:0 .6rem;font-size:.82rem;white-space:nowrap}
 }
 main.read{padding:48px 0 72px}
@@ -116,7 +115,7 @@ footer.site a{color:var(--ink)}
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <a class="brand" href="/" aria-label="Front Step Sites home"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" fill="#ffd60a"/><path d="M6 27h22v-5H17v-5h-5v-5H6z" fill="#111312"/></svg>Front Step Sites</a>
+  <a class="brand" href="/" aria-label="Front Step Sites home"><img src="/assets/frontstep-sites-logo.png" alt="Front Step Sites" width="694" height="160"></a>
   <nav>
     <a class="hide-sm" href="/help/">Help</a>
     <a class="hide-sm" href="/blog/">Blog</a>

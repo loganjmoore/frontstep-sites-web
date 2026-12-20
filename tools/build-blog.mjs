@@ -263,8 +263,8 @@ function clusterHumanName(cluster, topicsByCluster) {
 
 // ---------- page shell ----------
 
-function brandSvg() {
-  return `<svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" fill="#ffd60a"/><path d="M6 27h22v-5H17v-5h-5v-5H6z" fill="#111312"/></svg>`;
+function brandImage() {
+  return `<img src="/assets/frontstep-sites-logo.png" alt="Front Step Sites" width="694" height="160">`;
 }
 
 function renderLaunchCta(label = START_LABEL) {
@@ -520,7 +520,7 @@ ${jsonLd.map(jsonLdScript).join("\n")}
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <a class="brand" href="/" aria-label="Front Step Sites home">${brandSvg()}Front Step Sites</a>
+  <a class="brand" href="/" aria-label="Front Step Sites home">${brandImage()}</a>
   <nav>
     <a class="hide-sm" href="/blog/">Blog</a>
     <a class="hide-sm" href="${LOGIN_URL}">Sign in</a>

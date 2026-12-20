@@ -36,17 +36,20 @@ h1,h2,h3,.display{font-family:'Plus Jakarta Sans','Inter',sans-serif;letter-spac
 .grad-text{background:linear-gradient(90deg,#4f46e5,#7c3aed);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero-bg{background:radial-gradient(60% 60% at 80% 10%,rgba(124,58,237,.14),transparent 70%),radial-gradient(50% 50% at 10% 0%,rgba(79,70,229,.12),transparent 70%),#fff}
 .demo-scene{background:linear-gradient(145deg,#0f3d4c 0%,#115e59 55%,#0e7490 100%)}
+#nav-brand{display:block;min-width:0;flex:0 1 190.85px}
+#nav-brand img{display:block;width:190.85px;max-width:100%;height:auto}
+#nav-brand + nav{flex-shrink:0}
+#footer-brand{display:inline-flex;padding:6px 8px;border-radius:8px;background:#fff}
+#footer-brand img{display:block;width:190.85px;height:auto}
+@media(max-width:639px){#nav-brand{flex-basis:156.15px}#nav-brand img{width:156.15px}}
+.jp-logo{display:block;width:185.09px;max-width:42%;min-width:0;height:auto;flex-shrink:1}
+@media(max-width:639px){.jp-logo{width:143.03px}}
 /* Joe's Plumbing sample: trade-site styling, scoped to .jp */
 .jp{font-family:'Source Sans 3','Segoe UI',Arial,sans-serif;color:#222;background:#fbfaf6;text-align:left}
 .jp b{font-weight:700}
 .jp-top{display:flex;justify-content:space-between;gap:8px;background:#1d3557;color:#f3efe6;font-size:9.5px;padding:4px 16px;letter-spacing:.01em}
 .jp-top-hrs{white-space:nowrap}
 .jp-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 16px 7px;background:#fff;border-bottom:3px solid #c8452c}
-.jp-logo{display:flex;align-items:center;gap:7px;white-space:nowrap;flex-shrink:0}
-.jp-logo-mark{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;background:#1d3557;color:#fff;font-family:'Roboto Slab',Georgia,serif;font-weight:700;font-size:11px;letter-spacing:.02em;border-bottom:3px solid #c8452c}
-.jp-logo-txt{display:flex;flex-direction:column;line-height:1}
-.jp-logo-txt b{font-family:'Roboto Slab',Georgia,serif;font-size:14px;color:#1d3557;letter-spacing:-.005em}
-.jp-logo-txt small{font-size:8.5px;color:#6b6256;margin-top:2px;text-transform:uppercase;letter-spacing:.08em}
 .jp-nav{display:none;gap:13px;white-space:nowrap;font-size:10.5px;font-weight:600;color:#333}
 .jp-head-phone{display:flex;flex-direction:column;align-items:flex-end;line-height:1}
 .jp-head-phone small{font-size:8px;color:#6b6256;text-transform:uppercase;letter-spacing:.06em}
@@ -99,7 +102,7 @@ h1,h2,h3,.display{font-family:'Plus Jakarta Sans','Inter',sans-serif;letter-spac
 <div class="bg-white">
 <header class="sticky top-0 z-40 bg-white/80 backdrop-blur-md border-b border-slate-200/70">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
-    <a id="nav-brand" href="https://frontstepsites.com/" class="flex items-center gap-2 sm:gap-2.5 font-bold text-[15px] sm:text-lg tracking-tight whitespace-nowrap"><span class="inline-flex w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-500 to-violet-600 items-center justify-center shadow-sm"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" aria-hidden="true"><path d="M5 19V9l7-5 7 5v10" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M9 19v-5h6v5" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="hidden min-[360px]:inline">Front Step Sites</span></a>
+    <a id="nav-brand" href="https://frontstepsites.com/"><img src="/assets/frontstep-sites-logo.png" alt="Front Step Sites" width="694" height="160"></a>
     <nav class="flex items-center gap-1.5 sm:gap-3" aria-label="Page">
       <a id="nav-features" href="#features" class="hidden lg:inline text-sm font-medium text-slate-600 hover:text-slate-900 px-2">Features</a>
       <a id="nav-pricing" href="#pricing" class="hidden lg:inline text-sm font-medium text-slate-600 hover:text-slate-900 px-2">Pricing</a>
@@ -136,7 +139,7 @@ h1,h2,h3,.display{font-family:'Plus Jakarta Sans','Inter',sans-serif;letter-spac
 <div class="demo-site jp">
           <div class="jp-top"><span>Serving Gadsden, Rainbow City, Attalla &amp; Southside</span><span class="jp-top-hrs">Mon&ndash;Fri 7:30&ndash;5 &middot; Sat 8&ndash;noon</span></div>
           <div class="jp-head">
-            <span class="jp-logo"><span class="jp-logo-mark">JP</span><span class="jp-logo-txt"><b>Joe's Plumbing</b><small>Gadsden, Alabama</small></span></span>
+            <img class="jp-logo" src="/assets/joes-plumbing-logo.png" alt="Joe's Plumbing" width="631" height="150">
             <span class="jp-nav"><span>Services</span><span>Water Heaters</span><span>Service Area</span><span>Contact</span></span>
             <span class="jp-head-phone"><small>Call or text</small><b>(256) 555-0142</b></span>
           </div>
@@ -303,7 +306,7 @@ h1,h2,h3,.display{font-family:'Plus Jakarta Sans','Inter',sans-serif;letter-spac
 <footer class="bg-slate-900 text-white">
   <div class="max-w-6xl mx-auto px-5 py-12 grid gap-8 md:grid-cols-[1.2fr_1fr]">
     <div>
-      <a id="footer-brand" href="https://frontstepsites.com/" class="flex items-center gap-2.5 font-bold text-lg"><span class="inline-flex w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-500 to-violet-600 items-center justify-center shadow-sm"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" aria-hidden="true"><path d="M5 19V9l7-5 7 5v10" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M9 19v-5h6v5" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg></span>Front Step Sites</a>
+      <a id="footer-brand" href="https://frontstepsites.com/"><img src="/assets/frontstep-sites-logo.png" alt="Front Step Sites" width="694" height="160"></a>
       <p class="mt-3 text-sm text-slate-400 max-w-sm">Done-for-you websites for small businesses anywhere in the US. Built and run by Logan Moore.</p>
     </div>
     <div class="text-sm text-slate-400 md:text-right space-y-2">
