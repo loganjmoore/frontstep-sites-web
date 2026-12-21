@@ -2032,5 +2032,605 @@
   "title": "Why does my website work with www but not without it?",
   "cluster": "guides",
   "angle": "Check both versions of your business web address and report a useful problem description without guessing at domain settings."
+ },
+ {
+  "slug": "contractor-license-number-on-website",
+  "title": "Where should you put your contractor license number on your website?",
+  "cluster": "guides",
+  "angle": "Place your contractor license number in the footer, about page, and quote forms so homeowners and state boards can verify it fast."
+ },
+ {
+  "slug": "dba-vs-llc-name-on-business-website",
+  "title": "Should your website show your DBA name or your LLC name?",
+  "cluster": "guides",
+  "angle": "Use your customer-facing DBA name in headlines and navigation, and note your legal LLC name in the footer and privacy policy."
+ },
+ {
+  "slug": "update-website-when-moving-business-new-city",
+  "title": "How to update your website when moving your business to a new city",
+  "cluster": "guides",
+  "angle": "Step-by-step checklist for updating service areas, addresses, phone numbers, and local pages when relocating a service business."
+ },
+ {
+  "slug": "seasonal-winterization-service-page-checklist",
+  "title": "How to write a seasonal winterization service page that books early",
+  "cluster": "guides",
+  "angle": "Structure a winterization service page with clear checklists, booking cutoffs, and homeowner prep steps before the first freeze."
+ },
+ {
+  "slug": "subcontractor-disclosure-website-wording",
+  "title": "How to explain subcontractors honestly on a contractor website",
+  "cluster": "guides",
+  "angle": "Clear, reassuring ways for general contractors and trades to explain licensed trade partners on their website without hurting trust."
+ },
+ {
+  "slug": "bilingual-spanish-service-page-local-business",
+  "title": "Should a local service business add a Spanish page to its website?",
+  "cluster": "guides",
+  "angle": "When a bilingual or Spanish service page makes sense for a local trade business, and how to make sure you can actually answer those calls."
+ },
+ {
+  "slug": "service-warranty-wording-on-website",
+  "title": "How to write clear warranty wording on a service business website",
+  "cluster": "guides",
+  "angle": "Explain workmanship warranties and manufacturer coverage on your website clearly so customers trust you without creating legal ambiguity."
+ },
+ {
+  "slug": "showing-insurance-and-bonding-on-website",
+  "title": "How to show insurance and bonding on your website accurately",
+  "cluster": "guides",
+  "angle": "Explain general liability, workers' compensation, and bonding on your business website without posting sensitive policy numbers."
+ },
+ {
+  "slug": "estimate-turnaround-time-on-website",
+  "title": "Should you put your estimate turnaround time on your website?",
+  "cluster": "guides",
+  "angle": "Set realistic callback and written-estimate timelines on your website so leads wait for your reply instead of calling five competitors."
+ },
+ {
+  "slug": "truck-wrap-website-url-tips",
+  "title": "How to make your website URL easy to read on a service truck",
+  "cluster": "guides",
+  "angle": "Choose, format, and place your website address on service vans and trucks so drivers actually remember it and visit later."
+ },
+ {
+  "slug": "yard-sign-qr-code-website-landing-page",
+  "title": "Where should a yard sign or door hanger QR code point on your website?",
+  "cluster": "guides",
+  "angle": "Point yard sign and door hanger QR codes to a fast, mobile-friendly page with your services, neighborhood proof, and one-tap quote form."
+ },
+ {
+  "slug": "chamber-of-commerce-directory-website-links",
+  "title": "Are local chamber of commerce website directories worth joining?",
+  "cluster": "guides",
+  "angle": "How to decide whether a local chamber of commerce membership and directory listing make sense for your service business."
+ },
+ {
+  "slug": "buying-retiring-contractor-website-domain",
+  "title": "What to check on a website and domain when buying a retiring contractor's business",
+  "cluster": "guides",
+  "angle": "Verify domain ownership, Google Business Profile access, email routing, and hosting before closing on an existing local service business."
+ },
+ {
+  "slug": "adding-second-location-page-service-business",
+  "title": "How to add a second location page to your service business website",
+  "cluster": "guides",
+  "angle": "Build a genuine second-location page with local address details, team coverage, and unique local proof instead of duplicating your homepage."
+ },
+ {
+  "slug": "after-hours-emergency-surcharge-website-wording",
+  "title": "How to explain after-hours and emergency fees on your website",
+  "cluster": "guides",
+  "angle": "Communicate after-hours dispatch fees and emergency availability clearly so urgent callers trust you and non-urgent callers book regular hours."
+ },
+ {
+  "slug": "financing-options-page-copy-contractors",
+  "title": "How to write a financing options page for a local contractor website",
+  "cluster": "guides",
+  "angle": "Present third-party financing options clearly and accurately on your contractor website without making misleading payment promises."
+ },
+ {
+  "slug": "free-estimate-vs-paid-diagnostic-website-wording",
+  "title": "How to explain free estimates vs. paid diagnostics on your website",
+  "cluster": "guides",
+  "angle": "Avoid awkward driveway arguments by clearly separating free replacement quotes from paid troubleshooting or diagnostic visits on your site."
+ },
+ {
+  "slug": "senior-military-discount-website-rules",
+  "title": "How to list senior, military, or first-responder discounts on your website",
+  "cluster": "guides",
+  "angle": "Display community discounts clearly with simple eligibility notes so customers appreciate the gesture without billing confusion."
+ },
+ {
+  "slug": "weather-delay-rescheduling-website-notice",
+  "title": "How to explain rain delays and weather rescheduling on your website",
+  "cluster": "guides",
+  "angle": "Set clear weather-delay policies for outdoor trades so customers understand safety and quality rules before storm weeks hit."
+ },
+ {
+  "slug": "multi-trade-business-homepage-structure",
+  "title": "How to organize a homepage when your business offers multiple trades",
+  "cluster": "guides",
+  "angle": "Structure your homepage cleanly when you handle two or more related services like HVAC and plumbing or lawn care and fencing."
+ },
+ {
+  "slug": "sole-proprietor-home-address-privacy-website",
+  "title": "Should you put your home address on your business website?",
+  "cluster": "guides",
+  "angle": "Protect your family's privacy while staying trustworthy and locally visible when running a service-area business from home."
+ },
+ {
+  "slug": "business-card-website-address-tips",
+  "title": "How to list your website and email on a small business card",
+  "cluster": "guides",
+  "angle": "Keep your business card clean, readable, and consistent with your live website so referrals actually look you up and call."
+ },
+ {
+  "slug": "commercial-vs-residential-separate-websites",
+  "title": "Should you build separate websites for commercial and residential work?",
+  "cluster": "guides",
+  "angle": "Decide whether to serve homeowners and commercial accounts on one site or split them into two websites based on your team and sales process."
+ },
+ {
+  "slug": "partnership-split-website-domain-ownership",
+  "title": "Who keeps the business website and domain when partners split?",
+  "cluster": "guides",
+  "angle": "Prevent website lockouts and domain disputes during a business partnership split by documenting ownership and registrar access early."
+ },
+ {
+  "slug": "franchise-vs-independent-local-website-rules",
+  "title": "Can a franchise owner build their own local business website?",
+  "cluster": "guides",
+  "angle": "What franchise owners should check in their franchise agreement before registering a local domain or launching a local site."
+ },
+ {
+  "slug": "septic-pumping-tank-location-prep-page",
+  "title": "What should a septic pumping website explain about tank access?",
+  "cluster": "guides",
+  "angle": "Save crew time and prevent digging surprises by explaining septic tank lids, risers, hose reach, and driveway access on your service page."
+ },
+ {
+  "slug": "well-pump-repair-urgent-symptoms-page",
+  "title": "How to structure a well pump repair page for urgent no-water calls",
+  "cluster": "guides",
+  "angle": "Help rural homeowners describe well pump symptoms clearly so your crew brings the right parts and dispatches faster."
+ },
+ {
+  "slug": "crawl-space-encapsulation-inspection-page",
+  "title": "What to include on a crawl space encapsulation service page",
+  "cluster": "guides",
+  "angle": "Explain moisture inspections, vapor barrier thickness, drainage, and dehumidifiers clearly so homeowners trust your crawl space quotes."
+ },
+ {
+  "slug": "stump-grinding-utility-marking-prep-page",
+  "title": "What a stump grinding page should say about utilities, depth, and wood chips",
+  "cluster": "guides",
+  "angle": "Answer the top homeowner questions about 811 utility locates, grind depth, gate width, and wood chip cleanup on your stump grinding page."
+ },
+ {
+  "slug": "driveway-sealcoating-cure-time-weather-page",
+  "title": "What to put on a driveway sealcoating page about cure times and weather",
+  "cluster": "guides",
+  "angle": "Explain asphalt prep, crack filling, rain rules, and how long cars must stay off fresh sealcoat so homeowners prepare properly."
+ },
+ {
+  "slug": "epoxy-garage-floor-prep-cure-page",
+  "title": "How to explain floor prep and cure times on an epoxy garage floor website",
+  "cluster": "guides",
+  "angle": "Educate homeowners on diamond grinding, moisture testing, flake finishes, and return-to-service times so they choose pro coatings over DIY kits."
+ },
+ {
+  "slug": "paver-patio-base-depth-drainage-page",
+  "title": "What a paver patio website should explain about base prep and drainage",
+  "cluster": "guides",
+  "angle": "Explain excavation depth, compacted aggregate base, edge restraints, and slope drainage so homeowners understand quality hardscape pricing."
+ },
+ {
+  "slug": "sod-installation-watering-schedule-page",
+  "title": "Why every sod installation website needs a post-install watering guide",
+  "cluster": "guides",
+  "angle": "Explain soil grading, local grass varieties, and the first 14-day watering schedule on your sod installation page to protect new lawns."
+ },
+ {
+  "slug": "irrigation-backflow-testing-seasonal-page",
+  "title": "How to build an irrigation and backflow testing website page",
+  "cluster": "guides",
+  "angle": "Capture annual municipal backflow compliance calls and seasonal sprinkler startups with a clear, deadline-focused irrigation page."
+ },
+ {
+  "slug": "snow-removal-priority-route-website-page",
+  "title": "How to structure a snow removal website before winter hits",
+  "cluster": "guides",
+  "angle": "Explain trigger depths, seasonal contracts vs. per-push billing, and commercial priority routes clearly before the first snowstorm."
+ },
+ {
+  "slug": "power-washing-soft-wash-surface-safety-page",
+  "title": "How to explain soft washing vs. pressure washing on your website",
+  "cluster": "guides",
+  "angle": "Reassure homeowners that you will not etch siding or damage shingles by clearly separating soft washing from high-pressure concrete cleaning."
+ },
+ {
+  "slug": "dryer-vent-cleaning-fire-safety-page",
+  "title": "What should a dryer vent cleaning page cover to earn homeowner trust?",
+  "cluster": "guides",
+  "angle": "Explain warning signs of clogged dryer vents, rooftop vs. ground exits, and airflow checks without using scare tactics."
+ },
+ {
+  "slug": "air-duct-cleaning-honest-scope-page",
+  "title": "How to write an honest air duct cleaning page that beats bait-and-switch ads",
+  "cluster": "guides",
+  "angle": "Stand out from '$49 whole-house' coupon scams by explaining real negative-air equipment, per-vent scope, and when duct cleaning is actually needed."
+ },
+ {
+  "slug": "water-heater-tank-vs-tankless-page",
+  "title": "How to write a tank vs. tankless water heater comparison page for your plumbing site",
+  "cluster": "guides",
+  "angle": "Help homeowners compare upfront cost, gas line or electrical requirements, lifespan, and recovery rate before booking a water heater quote."
+ },
+ {
+  "slug": "generator-installation-transfer-switch-page",
+  "title": "What a standby generator website should explain about sizing and transfer switches",
+  "cluster": "guides",
+  "angle": "Explain whole-home vs. essential-circuits coverage, fuel supply, permits, and site placement on your generator installation page."
+ },
+ {
+  "slug": "solar-panel-cleaning-safety-page",
+  "title": "What to include on a solar panel cleaning website page",
+  "cluster": "guides",
+  "angle": "Explain purified deionized water, soft brushes, roof safety, and bird-proofing on your solar panel cleaning page."
+ },
+ {
+  "slug": "foundation-repair-crack-inspection-page",
+  "title": "How to write a reassuring, non-alarmist foundation repair page",
+  "cluster": "guides",
+  "angle": "Help homeowners tell cosmetic hairline cracks from structural warning signs and explain piers, wall anchors, and inspection measurements clearly."
+ },
+ {
+  "slug": "masonry-tuckpointing-mortar-match-page",
+  "title": "What a masonry and tuckpointing website should explain about mortar matching",
+  "cluster": "guides",
+  "angle": "Explain mortar hardness, color matching, chimney crown repair, and brick spalling on your masonry service page."
+ },
+ {
+  "slug": "drywall-patch-texture-matching-page",
+  "title": "What to put on a drywall repair page about texture matching and dust control",
+  "cluster": "guides",
+  "angle": "Reassure homeowners worried about messy patches and visible seams by explaining dust containment, feathering, and paint-ready finishes."
+ },
+ {
+  "slug": "cabinet-refacing-vs-replacement-page",
+  "title": "How to write a cabinet painting or refacing vs. replacement page",
+  "cluster": "guides",
+  "angle": "Help homeowners compare cabinet painting, door refacing, and full cabinet replacement honestly by budget, timeline, and cabinet-box condition."
+ },
+ {
+  "slug": "countertop-templating-seam-placement-page",
+  "title": "What a countertop fabrication website should explain about templating and seams",
+  "cluster": "guides",
+  "angle": "Explain slab viewing, laser templating, sink cutouts, and seam placement on your countertop website so kitchen projects run smoothly."
+ },
+ {
+  "slug": "bathtub-refinishing-ventilation-cure-page",
+  "title": "What a bathtub refinishing website should explain about odor, prep, and cure time",
+  "cluster": "guides",
+  "angle": "Answer homeowner questions about ventilation, slip-resistant bottoms, peeling prevention, and when the shower can be used again."
+ },
+ {
+  "slug": "upholstery-cleaning-fabric-code-page",
+  "title": "What an upholstery cleaning page should explain about fabric codes and drying",
+  "cluster": "guides",
+  "angle": "Educate homeowners on W, S, WS, and X furniture care tags, pet odor treatment, and drying times on your upholstery cleaning page."
+ },
+ {
+  "slug": "mold-remediation-testing-vs-removal-page",
+  "title": "How to explain mold testing vs. mold remediation on your website",
+  "cluster": "guides",
+  "angle": "Build homeowner trust by explaining conflict-of-interest rules, containment, HEPA filtration, and moisture-source fixes on your remediation page."
+ },
+ {
+  "slug": "biohazard-cleanup-discretion-insurance-page",
+  "title": "How to write a compassionate, discreet biohazard cleanup website page",
+  "cluster": "guides",
+  "angle": "Communicate unmarked vehicles, compassionate care, OSHA/disposal standards, and homeowners insurance guidance calmly on a biohazard cleanup page."
+ },
+ {
+  "slug": "google-business-profile-primary-vs-secondary-categories",
+  "title": "How to choose Google Business Profile primary and secondary categories",
+  "cluster": "guides",
+  "angle": "Pick the exact primary category that matches your highest-value local searches and use secondary categories cleanly without diluting relevance."
+ },
+ {
+  "slug": "gbp-service-area-radius-vs-storefront",
+  "title": "Google Business Profile service area vs. storefront: which setting is right?",
+  "cluster": "guides",
+  "angle": "Avoid profile suspensions by choosing the correct storefront, service-area, or hybrid setup in Google Business Profile."
+ },
+ {
+  "slug": "responding-to-fake-or-mistaken-google-review",
+  "title": "How to handle a fake or mistaken 1-star Google review",
+  "cluster": "guides",
+  "angle": "Respond calmly for future customers first, then flag clear policy violations to Google without getting dragged into an online argument."
+ },
+ {
+  "slug": "asking-for-google-reviews-by-text-after-job",
+  "title": "How to ask for a Google review by text right after finishing a job",
+  "cluster": "guides",
+  "angle": "Simple timing, wording, and direct-link tips for requesting Google reviews by text message without feeling pushy."
+ },
+ {
+  "slug": "gbp-photo-habits-that-actually-help",
+  "title": "What photos should you upload to your website and Google Business Profile?",
+  "cluster": "guides",
+  "angle": "Skip photo geotagging myths and focus on real crew, truck, and completed-job photos that make local homeowners pick up the phone."
+ },
+ {
+  "slug": "gbp-hours-24-hour-vs-appointment-only",
+  "title": "How to set accurate business hours on your website and Google profile",
+  "cluster": "guides",
+  "angle": "Avoid disappointed callers and bad reviews by matching your website hours, Google hours, and holiday schedules to real phone coverage."
+ },
+ {
+  "slug": "why-website-ranks-on-bing-not-google",
+  "title": "Why does my business website show up on Bing or DuckDuckGo but not Google?",
+  "cluster": "guides",
+  "angle": "Diagnose the most common indexing, age, and verification reasons a new local website appears on Bing before Google."
+ },
+ {
+  "slug": "local-citation-cleanup-after-moving-or-rebrand",
+  "title": "How to clean up local directory listings after changing your phone or address",
+  "cluster": "guides",
+  "angle": "Fix mismatched business names, old phone numbers, and outdated addresses across major directories without paying recurring citation fees."
+ },
+ {
+  "slug": "apple-business-connect-local-setup-guide",
+  "title": "How to claim and optimize Apple Business Connect for iPhone customers",
+  "cluster": "guides",
+  "angle": "Ensure iPhone users searching Siri and Apple Maps see your right phone number, website link, hours, and real job photos."
+ },
+ {
+  "slug": "nextdoor-business-page-vs-website",
+  "title": "How to use a Nextdoor business page alongside your website",
+  "cluster": "guides",
+  "angle": "Turn neighbor recommendations on Nextdoor into real website visits and booked estimates without spamming neighborhood feeds."
+ },
+ {
+  "slug": "cutting-quote-form-fields-more-leads",
+  "title": "Which fields should you cut from a small business quote form?",
+  "cluster": "guides",
+  "angle": "Remove unnecessary form fields that make mobile visitors quit halfway, while keeping the 4 to 5 inputs you need to call back prepared."
+ },
+ {
+  "slug": "reducing-contact-form-spam-simple-fixes",
+  "title": "Why is my business website contact form getting spam, and how do I reduce it?",
+  "cluster": "guides",
+  "angle": "Cut down junk pitches and form spam using simple honeypot fields and lightweight checks without making real customers solve frustrating puzzles."
+ },
+ {
+  "slug": "writing-clear-call-to-action-buttons",
+  "title": "What should your website buttons say instead of 'Submit' or 'Learn More'?",
+  "cluster": "guides",
+  "angle": "Use specific, plain-English button labels on your small business website so visitors immediately know what happens when they tap."
+ },
+ {
+  "slug": "fixing-slow-iphone-photos-on-website",
+  "title": "Why iPhone photos slow down small business websites (and how to fix them)",
+  "cluster": "guides",
+  "angle": "Resize and compress phone job-site photos before uploading so your local service website loads fast on cellular data."
+ },
+ {
+  "slug": "writing-alt-text-for-job-site-photos",
+  "title": "How to write useful alt text for local business website photos",
+  "cluster": "guides",
+  "angle": "Write plain, accurate image descriptions that help screen-reader users and search engines understand your real project photos without keyword stuffing."
+ },
+ {
+  "slug": "hiring-careers-page-local-trade-business",
+  "title": "What to put on a careers page to hire reliable local technicians",
+  "cluster": "guides",
+  "angle": "Attract dependable field techs and crew members by listing real pay ranges, schedules, benefits, and a simple phone-friendly application."
+ },
+ {
+  "slug": "commercial-bid-packet-vendor-page-website",
+  "title": "How to build a commercial vendor page for property managers and GCs",
+  "cluster": "guides",
+  "angle": "Give facility managers, HOAs, and general contractors the exact insurance, billing, and contact details they need to add you to their bid list."
+ },
+ {
+  "slug": "showing-manufacturer-certifications-accurately",
+  "title": "How to show manufacturer certifications and dealer badges on your website",
+  "cluster": "guides",
+  "angle": "Display factory certifications accurately so homeowners trust your credentials without violating brand trademark rules."
+ },
+ {
+  "slug": "tracking-phone-calls-without-breaking-nap",
+  "title": "How to track website phone calls without breaking your local SEO",
+  "cluster": "guides",
+  "angle": "Measure which calls come from your website or ads while keeping your primary local phone number consistent for Google and directories."
+ },
+ {
+  "slug": "facebook-page-link-vs-website-link-in-local-ads",
+  "title": "Should your local posts and flyers link to your Facebook page or your website?",
+  "cluster": "guides",
+  "angle": "Send local customers to your own fast website instead of a Facebook page so they never hit login walls or get distracted by other posts."
+ },
+ {
+  "slug": "service-hours-header-vs-footer-placement",
+  "title": "Should your business hours and service area go in your header or footer?",
+  "cluster": "guides",
+  "angle": "Place your core service area right in the opening hero, keep the header uncluttered, and put full weekly hours in both the footer and contact page."
+ },
+ {
+  "slug": "mobile-tap-targets-outdoor-homeowners",
+  "title": "How to make your website easy to use on a phone in bright sunlight",
+  "cluster": "guides",
+  "angle": "Use high-contrast text, large tap buttons, and clean phone links so busy homeowners and property managers can call you outdoors."
+ },
+ {
+  "slug": "equipment-and-fleet-page-trade-website",
+  "title": "Should your trade website have an equipment and fleet page?",
+  "cluster": "guides",
+  "angle": "Show commercial buyers and homeowners that you own the right trucks, lifts, and tools for the job without turning your site into a gear catalog."
+ },
+ {
+  "slug": "linking-supplier-pages-without-losing-leads",
+  "title": "Should your contractor website link to supplier or brand product pages?",
+  "cluster": "guides",
+  "angle": "Help homeowners browse shingle colors, paint swatches, or paver styles without sending them to manufacturer dealer finders that list your competitors."
+ },
+ {
+  "slug": "gbp-qa-section-owner-answers",
+  "title": "How to use the Google Business Profile Q&A section properly",
+  "cluster": "guides",
+  "angle": "Answer common customer questions directly inside Google Maps and mirror those answers on your website FAQ page."
+ },
+ {
+  "slug": "annual-small-business-website-audit-checklist",
+  "title": "The 30-minute annual website audit checklist for local business owners",
+  "cluster": "guides",
+  "angle": "Check phone numbers, forms, prices, seasonal pages, SSL, and domain renewal once a year so small website problems never silently cost leads."
+ },
+ {
+  "slug": "updating-prices-on-website-without-breaking-links",
+  "title": "How to update service prices on your website without losing search history",
+  "cluster": "guides",
+  "angle": "Keep your permanent pricing and service URLs intact when rates change instead of deleting pages or confusing repeat customers."
+ },
+ {
+  "slug": "cancellation-and-rescheduling-policy-page",
+  "title": "How to write a fair cancellation and rescheduling policy for your website",
+  "cluster": "guides",
+  "angle": "Set clear notice windows for appointment changes and deposits in plain, respectful language that prevents no-shows without sounding harsh."
+ },
+ {
+  "slug": "multi-state-border-town-contractor-website",
+  "title": "How to set up a service business website when you serve a state-border area",
+  "cluster": "guides",
+  "angle": "Clarify state licenses, towns served, and service boundaries clearly when your local market crosses a state line."
+ },
+ {
+  "slug": "what-to-put-on-404-page-local-service",
+  "title": "What should a small business website 404 'Page Not Found' page say?",
+  "cluster": "guides",
+  "angle": "Turn broken bookmarks and mistyped URLs into real calls by putting your phone number, top services, and homepage link on your 404 page."
+ },
+ {
+  "slug": "branded-domain-email-for-small-business",
+  "title": "Why a branded email address on your domain builds more trust than Gmail",
+  "cluster": "guides",
+  "angle": "Set up a simple domain email like estimates@yourbusiness.com and protect your DNS records so customer quotes never land in spam."
+ },
+ {
+  "slug": "domain-registrar-lock-and-two-factor-checklist",
+  "title": "How to protect your business domain name from hijacking or accidental expiration",
+  "cluster": "guides",
+  "angle": "Lock your domain, enable two-factor authentication, and turn on auto-renew so nobody can steal or accidentally drop your web address."
+ },
+ {
+  "slug": "avoiding-fake-domain-renewal-invoice-scams",
+  "title": "How to spot fake domain renewal and SEO listing bills in the mail",
+  "cluster": "guides",
+  "angle": "Recognize deceptive 'Domain Listing' and 'Search Engine Registration' paper invoices so you never pay $250+ for junk you do not need."
+ },
+ {
+  "slug": "what-happens-when-business-domain-expires",
+  "title": "What happens when a small business domain expires (and how to recover it)",
+  "cluster": "guides",
+  "angle": "Understand domain grace periods, redemption windows, and fast recovery steps if your business web address ever lapses."
+ },
+ {
+  "slug": "why-stock-truck-photos-hurt-local-trust",
+  "title": "Why stock truck and technician photos hurt local service websites",
+  "cluster": "guides",
+  "angle": "Replace generic smiling-actor stock photos with honest local work shots and see why authenticity beats glossy templates."
+ },
+ {
+  "slug": "photographing-work-in-dark-basements-attics",
+  "title": "How to take clear website photos of work in dark basements, attics, and crawl spaces",
+  "cluster": "guides",
+  "angle": "Practical lighting and framing tips for plumbers, electricians, and HVAC techs photographing indoor mechanical work for their website."
+ },
+ {
+  "slug": "writing-areas-we-do-not-serve-note",
+  "title": "How to tell visitors your service-area boundaries politely on your website",
+  "cluster": "guides",
+  "angle": "Reduce out-of-area phone calls by stating your exact service radius, counties, and travel policy clearly without sounding unwelcoming."
+ },
+ {
+  "slug": "out-of-state-landlord-investor-website-inquiries",
+  "title": "How to handle out-of-state landlord and rental property inquiries on your website",
+  "cluster": "guides",
+  "angle": "Set up clear remote-approval, photo-documentation, and payment rules on your website to win reliable rental-property maintenance work."
+ },
+ {
+  "slug": "realtor-pre-listing-repair-website-page",
+  "title": "How to win real estate pre-listing and inspection-repair jobs with your website",
+  "cluster": "guides",
+  "angle": "Create a fast-turnaround inspection-repair page for local realtors, home sellers, and buyers facing closing deadlines."
+ },
+ {
+  "slug": "explaining-permit-responsibility-contractor-website",
+  "title": "How to explain building permits clearly on a contractor website",
+  "cluster": "guides",
+  "angle": "Reassure homeowners that you follow local building codes and pull required permits properly without giving legal advice."
+ },
+ {
+  "slug": "how-to-list-accepted-payment-methods-clearly",
+  "title": "How to list accepted payment methods on a local business website",
+  "cluster": "guides",
+  "angle": "Tell customers upfront whether you accept checks, ACH, cash, or credit cards so billing day goes smoothly without surprises."
+ },
+ {
+  "slug": "displaying-bbb-and-trade-badges-honestly",
+  "title": "Should you put BBB and trade association badges on your website?",
+  "cluster": "guides",
+  "angle": "Know when Better Business Bureau, state association, and local award badges genuinely help local trust - and when to skip them."
+ },
+ {
+  "slug": "updating-staff-bios-when-technician-leaves",
+  "title": "How to handle staff bios and team photos on your website when someone leaves",
+  "cluster": "guides",
+  "angle": "Keep your About page accurate and respectful when employees move on, and structure team sections so turnover does not force a full redesign."
+ },
+ {
+  "slug": "preparing-business-website-before-storm-season",
+  "title": "How to prepare your service business website before storm season",
+  "cluster": "guides",
+  "angle": "Update emergency contact paths, storm-damage service pages, and honest scheduling notes before hurricanes, tornadoes, hail, or ice storms hit."
+ },
+ {
+  "slug": "measuring-whether-website-redesign-helped",
+  "title": "How to tell if a website redesign actually helped your business",
+  "cluster": "guides",
+  "angle": "Compare real calls, form leads, search impressions, and booked jobs before and after a redesign instead of judging by looks alone."
+ },
+ {
+  "slug": "archiving-seasonal-promotions-cleanly",
+  "title": "How to retire seasonal promotions on your website without broken links",
+  "cluster": "guides",
+  "angle": "End spring tune-up or holiday specials cleanly so customers never try to redeem expired coupons or hit dead pages."
+ },
+ {
+  "slug": "handling-negative-yelp-review-calmly",
+  "title": "How to respond to a negative Yelp or directory review without hurting your reputation",
+  "cluster": "guides",
+  "angle": "Write a calm, factual public response on Yelp or BBB that reassures future homeowners reading your reviews."
+ },
+ {
+  "slug": "keeping-website-analytics-privacy-clean",
+  "title": "How to keep small business website analytics simple and privacy-friendly",
+  "cluster": "guides",
+  "angle": "Track the basic visitor and inquiry numbers you actually use without bogging down your site with heavy ad trackers and intrusive pop-ups."
+ },
+ {
+  "slug": "building-property-manager-vendor-relationships-website",
+  "title": "How to make your website pass a property manager's 60-second vendor check",
+  "cluster": "guides",
+  "angle": "Put licensing, COI readiness, service scope, and fast office contact upfront so local property managers add you to their call list."
+ },
+ {
+  "slug": "explaining-trip-charges-and-minimum-service-fees",
+  "title": "How to explain trip charges and service minimums on your website without losing good leads",
+  "cluster": "guides",
+  "angle": "State your service-call minimum or trip charge clearly in plain English so small-job shoppers understand your value before calling."
  }
 ]
