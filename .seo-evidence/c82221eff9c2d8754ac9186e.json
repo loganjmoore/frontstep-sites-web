@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "verifier": "seo-worker-v1",
+  "postFile": "content/blog/webix-website-builder-common-mistakes.md",
+  "artifact": ".seo-evidence/c82221eff9c2d8754ac9186e.json",
+  "verifiedAt": "2026-12-21T10:29:28.302Z",
+  "sourceFiles": [
+    {
+      "path": "index.html",
+      "sha256": "78d5848c74813ed56fc5bd848848411bebf2378c257e6033fb5cdfe46472cfc8",
+      "excerpt": "Wix Light at $17 a month billed yearly ($204 a year)"
+    },
+    {
+      "path": "index.html",
+      "sha256": "78d5848c74813ed56fc5bd848848411bebf2378c257e6033fb5cdfe46472cfc8",
+      "excerpt": "<p class=\"plan-price\">$99<span>/year</span></p>"
+    }
+  ],
+  "example": {
+    "description": "Yearly price gap between the Wix Light plan cited in the site FAQ and the Front Step Sites Launch plan",
+    "operation": "subtract",
+    "inputs": [
+      204,
+      99
+    ],
+    "result": 105,
+    "excerpt": "$204 - $99 = $105",
+    "reproducedBy": "worker arithmetic"
+  },
+  "references": [
+    {
+      "url": "https://docs.webix.com/desktop__overview.html",
+      "status": 200,
+      "sha256": "2c0d1dc442c639019a6140a9044319a5da1b0d24f9788c17864142115f9b5118",
+      "sourceExcerpt": "The library supplies over 100 fully customizable components such as Form, Tree, Datatable, Chart etc.",
+      "supportingClaim": "\"The library supplies over 100 fully customizable components such as Form, Tree, Datatable, Chart etc.\"",
+      "primarySourceRationale": "This is Webix's own official documentation, so the publisher is the authority on what the product is and does."
+    }
+  ],
+  "claimRationale": "The Webix docs support only that Webix is a component library for developers. The $105 figure compares two published yearly prices from the site's own FAQ and plan card; it excludes tax, renewals, later Wix price changes, and owner time, and says nothing about features or results."
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Five numbered cards showing mistakes owners make when searching for a Webix website builder, from name mix-up to unchecked cost">
+  <rect width="1200" height="630" fill="#eceeec"/>
+  <rect x="46" y="46" width="1120" height="550" fill="#111312"/>
+  <rect x="40" y="40" width="1120" height="550" fill="#fff" stroke="#111312" stroke-width="3"/>
+  <g transform="translate(1030 66)"><rect width="34" height="34" fill="#ffd60a"/><path d="M6 27h22v-5H17v-5h-5v-5H6z" fill="#111312"/></g>
+  <text x="80" y="98" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="2" fill="#474d4b">FRONT STEP SITES BLOG</text>
+  <text x="80" y="178" font-family="Arial,sans-serif" font-size="54" font-weight="800" fill="#111312">Webix website builder</text>
+  <text x="80" y="232" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#474d4b">5 mistakes owners make</text>
+  <g font-family="Arial,sans-serif" font-weight="800" text-anchor="middle">
+    <g transform="translate(80 286)"><rect width="200" height="110" fill="#ffd60a" stroke="#111312" stroke-width="2"/><text x="100" y="46" font-size="20" fill="#111312">01</text><text x="100" y="80" font-size="18" fill="#111312">NAME MIX-UP</text></g>
+    <g transform="translate(300 286)"><rect width="200" height="110" fill="#fff" stroke="#111312" stroke-width="2"/><text x="100" y="46" font-size="20" fill="#111312">02</text><text x="100" y="80" font-size="18" fill="#111312">LIBRARY</text></g>
+    <g transform="translate(520 286)"><rect width="200" height="110" fill="#fff" stroke="#111312" stroke-width="2"/><text x="100" y="46" font-size="20" fill="#111312">03</text><text x="100" y="80" font-size="18" fill="#111312">4 PARTS</text></g>
+    <g transform="translate(740 286)"><rect width="200" height="110" fill="#fff" stroke="#111312" stroke-width="2"/><text x="100" y="46" font-size="20" fill="#111312">04</text><text x="100" y="80" font-size="18" fill="#111312">YEAR COST</text></g>
+    <g transform="translate(960 286)"><rect width="160" height="110" fill="#111312" stroke="#111312" stroke-width="2"/><text x="80" y="46" font-size="20" fill="#ffd60a">05</text><text x="80" y="80" font-size="18" fill="#fff">WHO EDITS</text></g>
+  </g>
+  <text x="80" y="480" font-family="Arial,sans-serif" font-size="26" font-weight="800" fill="#111312">Webix is a developer library, not a site builder</text>
+  <text x="80" y="548" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="1" fill="#474d4b">CHECK THE NAME, PRICE A YEAR, NAME WHO EDITS</text>
+</svg>

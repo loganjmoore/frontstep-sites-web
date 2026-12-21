@@ -2632,5 +2632,11 @@
   "title": "How to explain trip charges and service minimums on your website without losing good leads",
   "cluster": "guides",
   "angle": "State your service-call minimum or trip charge clearly in plain English so small-job shoppers understand your value before calling."
+ },
+ {
+  "slug": "webix-website-builder-common-mistakes",
+  "title": "Webix Website Builder: 5 Mistakes Owners Make",
+  "cluster": "compare",
+  "angle": "Webix is a developer JavaScript library, not a site builder; five mistakes from the name mix-up, with a yearly cost check."
  }
 ]
