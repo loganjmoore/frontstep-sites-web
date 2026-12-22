@@ -5,8 +5,65 @@
   const choice = () => { try { return localStorage.getItem(key); } catch { return null; } };
   const notify = () => window.dispatchEvent(new Event('website:analytics-consent'));
 
+
+  // Advertising requires its own explicit choice in addition to site analytics.
+  // Set this site's public OpenAI Ads pixel ID here. Blank disables all ad measurement.
+  const adsPixelId = '';
+  const adsKey = 'openai_ads_opt_in_v1';
+  let adsActive = false;
+  const adsLabel = document.createElement('label');
+  const adsBox = document.createElement('input');
+  adsLabel.hidden = !adsPixelId;
+  adsBox.type = 'checkbox';
+  adsLabel.append(adsBox, ' Also allow OpenAI Ads to measure visits. OpenAI may match visits using cookies and contact information.');
+  function adsAllowed() {
+    try {
+      return !!adsPixelId && ['frontstepsites.com', 'www.frontstepsites.com'].includes(location.hostname) &&
+        location.protocol === 'https:' && !location.search && !location.hash &&
+        !navigator.globalPrivacyControl && !['1','yes'].includes(navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack) &&
+        choice() === 'accepted' && ['/', '/pricing/', '/features/', '/contact/'].includes(location.pathname) &&
+        Number(localStorage.getItem(adsKey)) > Date.now();
+    } catch { return false; }
+  }
+  function saveAds(accepted) {
+    try {
+      if (accepted && adsBox.checked) localStorage.setItem(adsKey, String(Date.now() + 180 * 86400000));
+      else localStorage.removeItem(adsKey);
+    } catch { accepted = false; }
+    syncAds(accepted);
+  }
+  function syncAds(enabled = true) {
+    try {
+      adsBox.checked = enabled && adsAllowed();
+      if (!adsBox.checked) {
+        if (adsActive) {
+          window.oaiq('consent', false);
+          location.reload();
+        }
+        return;
+      }
+      if (adsActive || window.oaiq) return;
+      const q = function () { q.q.push(arguments); };
+      q.q = [];
+      window.oaiq = q;
+      adsActive = true;
+      q('consent', true);
+      q('init', { pixelId: adsPixelId });
+      q('measure', 'page_viewed', { type: 'contents', contents: [{ id: location.hostname + location.pathname, content_type: 'page' }] }, { opt_out: true });
+      const sdk = document.createElement('script');
+      sdk.async = true;
+      sdk.referrerPolicy = 'origin';
+      sdk.src = 'https://bzrcdn.openai.com/sdk/oaiq.min.js';
+      document.head.append(sdk);
+    } catch { /* Optional measurement must never interrupt the website. */ }
+  }
+  window.addEventListener('storage', () => syncAds());
+  window.addEventListener('website:analytics-consent', () => syncAds());
+  window.addEventListener('pageshow', () => syncAds());
+  syncAds();
   function save(value) {
     try { localStorage.setItem(key, value); } catch { /* Analytics remains off when storage is unavailable. */ }
+    saveAds(value === 'accepted');
     notify();
     render(false);
   }
@@ -39,6 +96,7 @@
     panel.setAttribute('role', 'dialog');
     panel.setAttribute('aria-labelledby', 'analytics-consent-title');
     panel.innerHTML = '<strong id="analytics-consent-title">Anonymous site analytics</strong><p>May we measure page visits and which signup links people use? We do not send form entries or replay your visit. <a href="/privacy/">Privacy details</a>.</p><div class="analytics-consent-actions"><button type="button" data-consent-accept>Allow analytics</button><button type="button" data-consent-decline>Keep analytics off</button></div><small data-consent-status aria-live="polite"></small>';
+    if (['/', '/pricing/', '/features/', '/contact/'].includes(location.pathname)) panel.querySelector('.analytics-consent-actions').before(adsLabel);
     settings.addEventListener('click', () => render(panel.hidden));
     panel.querySelector('[data-consent-accept]').addEventListener('click', () => save('accepted'));
     panel.querySelector('[data-consent-decline]').addEventListener('click', () => save('declined'));
