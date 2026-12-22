@@ -7,24 +7,38 @@
    "category": "Getting started",
    "title": "Get started after your Launch checkout",
    "description": "Find your next steps after payment, from signing in and answering the questionnaire to reviewing your website before launch.",
-   "summary": "After you pay for Launch, sign in and complete the business questionnaire so Front Step Sites can write and build your website. You approve the site before it goes live.",
+   "summary": "After you pay for Launch, sign in and complete the business questionnaire so Front Step Sites can write and build your website. The process covers your business information, images, domain, and review of the finished site. You approve the site before it goes live, so use that review to check the details customers will rely on.",
    "steps": [
-    "Sign in to your customer account after completing checkout for the $99 yearly Launch plan.",
-    "Complete the business questionnaire with accurate information about your business, services, and the area you serve.",
-    "Prepare the photos, logo, prices, and contact details you want customers to see, using only material you have the right to share.",
-    "Explain whether you need the included domain or already have a domain you want to connect or transfer.",
-    "Review the website when it is ready for your approval, and identify any business details or content that need correcting.",
-    "Approve the site when it accurately represents your business, then use your account to request future changes."
+    "Sign in to your customer account after completing checkout for the $99 yearly Launch plan. Use the account connected to your purchase so your next steps concern the subscription you already paid for.",
+    "Complete the business questionnaire with accurate information about your business, services, and the area you serve. Confirm which services and towns belong on the site; leave out work or locations you do not cover.",
+    "Prepare the photos, logo, prices, and contact details you want customers to see, using only material you have the right to share. Check phone numbers and prices against your current business information before passing them along for publication.",
+    "Explain whether you need the included domain or already have a domain you want to connect or transfer. Provide the exact domain spelling and make clear whether you want an existing domain connected or moved.",
+    "Review the website when it is ready for your approval, and identify any business details or content that need correcting. Check the site on your phone as well as reading its text, and send specific replacement information for mistakes.",
+    "Approve the site when it accurately represents your business, then use your account to request future changes. Confirm the live website address and keep it handy for checking future updates after the team replies."
    ],
    "tips": [
     "You do not need HTML or coding knowledge; Front Step Sites writes the words and builds the site from your answers.",
     "If you already subscribe, manage your existing account instead of starting another subscription.",
-    "Email hello@frontstepsites.com if you cannot find your next step after checkout."
+    "Email hello@frontstepsites.com if you cannot find your next step after checkout.",
+    "Keep a short list of facts to verify during review: business name, services, hours, contact information, and the area you actually serve.",
+    "The privacy policy says website files, including drafts, are publicly viewable. Supply website material you are comfortable making public, even before launch approval."
    ],
    "faq": [
     {
      "q": "Does checkout make my website public immediately?",
-     "a": "No. You complete the questionnaire and approve your website before it goes live."
+     "a": "No. You complete the questionnaire and approve your website before it goes live. Payment starts the getting-started process; it does not replace your review of the business details."
+    },
+    {
+     "q": "Do I need to write the website myself?",
+     "a": "No. Front Step Sites writes the words and builds the site from your answers. Give clear facts in your own language rather than spending time preparing polished website copy."
+    },
+    {
+     "q": "What if I already own a domain?",
+     "a": "Tell the team before a new domain is arranged. Front Step Sites can move your existing domain into your account at no extra cost or point it at the new site."
+    },
+    {
+     "q": "What should I do if I cannot find the questionnaire?",
+     "a": "Email hello@frontstepsites.com with your business name and explain that you have already completed checkout. Ask for help continuing with your existing account rather than purchasing another plan."
     }
    ],
    "related": [
@@ -38,24 +52,38 @@
    "category": "Getting started",
    "title": "Complete your business questionnaire",
    "description": "Provide the business facts Front Step Sites needs to write and build your website after checkout.",
-   "summary": "Your questionnaire gives Front Step Sites the information used to write and build your website. The service describes it as a 10-minute questionnaire, and you do not need to prepare finished website copy.",
+   "summary": "Your questionnaire gives Front Step Sites the information used to write and build your website. The service describes it as a 10-minute questionnaire, and you do not need finished website copy. Focus on accurate business facts so your later site review can check how those facts are presented.",
    "steps": [
-    "Sign in after payment and open the business questionnaire provided as your next step.",
-    "Describe what your business does in plain language, including the services you actually offer and the customers you serve.",
-    "Give accurate business contact details and explain the town or service area your website should describe.",
-    "Prepare your current hours and any prices you want published, checking that each detail matches what customers can expect.",
-    "Explain whether you have an existing website or domain and identify photos or a logo you want used.",
-    "Review your answers for accuracy and complete the questionnaire, then tell Front Step Sites if any supplied facts change."
+    "Sign in after payment and open the business questionnaire provided as your next step. Confirm you are continuing with your existing purchase rather than starting checkout again to find the questionnaire.",
+    "Describe what your business does in plain language, including the services you actually offer and the customers you serve. Name the specific work you want inquiries about, and identify any commonly confused services you do not provide.",
+    "Give accurate business contact details and explain the town or service area your website should describe. Check the spelling of towns and the phone number digit by digit so customers receive usable contact information.",
+    "Prepare your current hours and any prices you want published, checking that each detail matches what customers can expect. If information is temporary, explain the dates involved; avoid presenting a short promotion as your usual price.",
+    "Explain whether you have an existing website or domain and identify photos or a logo you want used. Confirm the exact domain and identify which images show which services, rather than expecting the team to infer this.",
+    "Review your answers for accuracy and complete the questionnaire, then tell Front Step Sites if any supplied facts change. Keep your own notes of important details so you can compare the finished website with what you intended."
    ],
    "tips": [
     "Use specific service descriptions rather than broad claims that could apply to any business.",
     "You can describe your business in your own words; Front Step Sites writes the website text from your answers.",
-    "Only supply photos, logos, and other material you have permission to use."
+    "Only supply photos, logos, and other material you have permission to use.",
+    "If a fact is uncertain, say what needs clarification instead of filling the gap with a guess. That is especially useful for prices and service coverage.",
+    "Keep private customer information out of material intended for the site. The privacy policy says website files and drafts are publicly viewable."
    ],
    "faq": [
     {
      "q": "What if I notice a mistake after completing the questionnaire?",
-     "a": "Tell Front Step Sites what needs correcting and provide the accurate information; you also review the website before launch."
+     "a": "Tell Front Step Sites what needs correcting and supply the accurate information. You also review the website before launch, so check that the corrected fact appears there."
+    },
+    {
+     "q": "Do my answers have to sound professional?",
+     "a": "No. Describe the business in plain language. Front Step Sites writes the website text, while you supply the facts about what you do and what customers can expect."
+    },
+    {
+     "q": "Should I mention my existing website?",
+     "a": "Yes. Identify the current website and domain, and explain which business details are still accurate. Do not assume everything on an older site should be carried into the new one."
+    },
+    {
+     "q": "What if my hours change while the site is being built?",
+     "a": "Tell the team the complete new hours and when they apply. Check them again during your approval review so the launch version reflects your current business information."
     }
    ],
    "related": [
@@ -69,24 +97,38 @@
    "category": "Getting started",
    "title": "Review and approve your website before launch",
    "description": "Check your business details, photos, services, and contact route before approving your website for publication.",
-   "summary": "You approve your website before it goes live. Use that review to confirm the site reflects your real business and gives customers accurate information about your services and how to contact you.",
+   "summary": "You approve your website before it goes live. Use that review to confirm the site reflects your real business and gives customers accurate information about your services and how to contact you. A useful approval check covers both the words on the page and the contact routes customers will use.",
    "steps": [
-    "Open the website provided for your review and read the main page from a customer's point of view.",
-    "Check your business name, phone number, address where shown, hours, prices, and service area against your current information.",
-    "Read each service description and remove or correct claims about work you do not offer or availability you cannot provide.",
-    "Review the photos and logo, confirming that they belong on your site and that you have the right to use them.",
-    "Check the site on your phone and review its contact form and Google Business Profile link where present.",
-    "Send any corrections with the affected page and the replacement information, then approve the site once those details are right."
+    "Open the website provided for your review and read the main page from a customer's point of view. Ask whether a first-time visitor could understand what you offer, where you work, and how to reach you.",
+    "Check your business name, phone number, address where shown, hours, prices, and service area against your current information. Pay particular attention to repeated details, since a correct phone number in one section does not verify another.",
+    "Read each service description and remove or correct claims about work you do not offer or availability you cannot provide. Flag unsupported promises as well as obvious mistakes; provide wording that reflects what your business can actually deliver.",
+    "Review the photos and logo, confirming that they belong on your site and that you have the right to use them. Identify any wrong image by its page and position, and specify the intended replacement if you have one.",
+    "Check the site on your phone and review its contact form and Google Business Profile link where present. Confirm the profile belongs to your business and use a clearly labeled, non-sensitive inquiry to check form delivery.",
+    "Send any corrections with the affected page and the replacement information, then approve the site once those details are right. Keep unresolved questions separate from your approval so the team knows exactly which details still need attention."
    ],
    "tips": [
     "Group your review notes by page so the team can identify each requested correction.",
     "Check practical customer details as carefully as the appearance of the site.",
-    "If you are unsure how to return your approval, email hello@frontstepsites.com."
+    "If you are unsure how to return your approval, email hello@frontstepsites.com.",
+    "For temporary hours or offers, verify the dates as well as the wording. A correct price with an unclear end date can still confuse visitors.",
+    "The approval step controls launch, but the privacy policy says site files and drafts are publicly viewable. Do not supply private material for a draft."
    ],
    "faq": [
     {
      "q": "Can I ask for changes after the website launches?",
-     "a": "Yes. You can request changes through your account, subject to your plan's included marketing updates and service scope."
+     "a": "Yes. Request changes through your account, within your plan’s marketing update allowance and service scope. Launch is not your only opportunity to update business information."
+    },
+    {
+     "q": "How should I describe a correction?",
+     "a": "Name the page, quote the text or identify the image, and give the replacement. This is more actionable than asking for a section to be made better without explaining what is wrong."
+    },
+    {
+     "q": "What if a contact form test does not reach me?",
+     "a": "Report the page, approximate test time, and intended destination email. Ask the team to help investigate, then repeat the check after the issue is addressed."
+    },
+    {
+     "q": "Does approving the site guarantee leads?",
+     "a": "No. Local SEO setup is included, but the terms do not guarantee search rankings, visitors, or leads. Approval is your check that the site accurately represents your business."
     }
    ],
    "related": [
@@ -100,28 +142,38 @@
    "category": "Website updates",
    "title": "Request a change to your website",
    "description": "Send a clear website change request through your customer account and review the result after publication.",
-   "summary": "Sign in to your account and describe the change you need in plain language. Front Step Sites makes the change, publishes it, and replies when it is live.",
+   "summary": "Sign in to your account and describe the website change you need in plain language. Front Step Sites makes the change, publishes it, and replies when it is live. A clear request identifies the current content, the replacement, and how you will recognize the correct result.",
    "steps": [
-    "Sign in to your customer account and open a request for the website change you need.",
-    "Identify the page or section involved so the team can locate the existing content without guessing.",
-    "Describe one coherent update and provide the exact replacement information, such as new hours, a revised phone number, or an updated service description.",
-    "Attach any relevant photos, including directly from your phone, and explain which existing image each attachment should replace.",
-    "Submit the request and use the team's reply to learn when the change has been published.",
-    "Open the live page and check the result, then report a correction or ask to undo the change if needed."
+    "Sign in to your customer account and open a request for the website change you need. Check that the request concerns your existing site; you do not need another subscription to ask for an update.",
+    "Identify the page or section involved so the team can locate the existing content without guessing. Include the page address and quote a nearby heading if several sections contain similar words or images.",
+    "Describe one coherent update and provide the exact replacement information, such as new hours, a revised phone number, or an updated service description. Confirm any dates, prices, or restrictions before submitting, so the team has the full information intended for customers.",
+    "Attach any relevant photos, including directly from your phone, and explain which existing image each attachment should replace. If you send several images, identify their intended locations individually and confirm you have permission to use them.",
+    "Submit the request and use the team's reply to learn when the change has been published. Keep the request details available so you can compare the published result with the information you supplied.",
+    "Open the live page and check the result, then report a correction or ask to undo the change if needed. Name the remaining mismatch precisely; if the business facts changed again, explain that this is new information."
    ],
    "tips": [
     "Write the request like a text message; technical instructions or website code are not required.",
     "Include complete replacement details rather than asking the team to infer what has changed.",
-    "Launch includes four coherent marketing updates per Central calendar month, with no rollover."
+    "Launch includes four coherent marketing updates per Central calendar month, with no rollover.",
+    "For a temporary offer, state when it applies and plan to request its removal. Do not assume that mentioning an end date schedules a later edit.",
+    "Ask about scope if the request involves a new logo, full redesign, or application. Routine marketing updates do not cover every kind of website work."
    ],
    "faq": [
     {
      "q": "Can I edit the website myself in a builder?",
-     "a": "Front Step Sites is a done-for-you service, not a do-it-yourself site builder; you request changes through your account."
+     "a": "Front Step Sites is a done-for-you service, not a do-it-yourself site builder. You describe the change through your account, and the team updates and publishes the site."
     },
     {
      "q": "How will I know a change is live?",
-     "a": "Front Step Sites replies after publishing the change."
+     "a": "Front Step Sites replies after publishing it. Open the live page after that reply and check the specific text, image, or contact detail you asked to change."
+    },
+    {
+     "q": "Can I send photos from my phone?",
+     "a": "Yes. Attach photos directly from your phone to the request. Explain which image goes where, particularly when you are replacing a photo rather than adding a new one."
+    },
+    {
+     "q": "What if the published change is wrong?",
+     "a": "Corrections to the team’s work are included, and every change is saved so you can ask to undo it. Identify the original request and describe the correction or reversal you want."
     }
    ],
    "related": [
@@ -135,28 +187,38 @@
    "category": "Website updates",
    "title": "Plan your monthly marketing updates",
    "description": "Understand the four monthly updates, the Central calendar reset, and which requests count toward your allowance.",
-   "summary": "New Launch and Grow contracts include four accepted, coherent marketing updates per Central calendar month. Your allowance resets at midnight on the first of the month in America/Chicago time, and unused updates do not roll over.",
+   "summary": "New Launch and Grow contracts include four accepted, coherent marketing updates per Central calendar month. Your allowance resets at midnight on the first of the month in America/Chicago time, and unused updates do not roll over. Plan around the purpose of each request and your actual business needs, rather than your subscription payment date.",
    "steps": [
-    "List the marketing changes you need, such as revised hours, new photos, a service page, or a blog post.",
-    "Define each request as one coherent update so its purpose and scope are clear.",
-    "Prioritize changes that affect current business facts or time-sensitive information before optional content additions.",
-    "Send your requests through your account with the information and attachments needed to complete each update.",
-    "Use the Central calendar month when planning requests rather than assuming the allowance follows your billing date.",
-    "Ask hello@frontstepsites.com about an unclear request or an existing agreement before assuming how its allowance applies."
+    "List the marketing changes you need, such as revised hours, new photos, a service page, or a blog post. Check the live site first so the list distinguishes outdated information from content you would simply like to add.",
+    "Define each request as one coherent update so its purpose and scope are clear. Explain the intended outcome; do not assume a collection of unrelated tasks becomes one update by sending it together.",
+    "Prioritize changes that affect current business facts or time-sensitive information before optional content additions. Include dates for temporary details and confirm the replacement facts before asking the team to publish them.",
+    "Send your requests through your account with the information and attachments needed to complete each update. Check that a reader can identify the page, the requested change, and the information needed without guessing.",
+    "Use the Central calendar month when planning requests rather than assuming the allowance follows your billing date. If you keep a planning note, label it with the calendar month to avoid mixing requests from different periods.",
+    "Ask hello@frontstepsites.com about an unclear request or an existing agreement before assuming how its allowance applies. Describe the specific work and agreement in question; do not infer a new allowance from an older article or plan name."
    ],
    "tips": [
     "Rejected requests and requests withdrawn before work starts do not use your allowance.",
     "Corrections to Front Step Sites' work are included.",
-    "Existing paid unlimited contracts retain their existing entitlement."
+    "Existing paid unlimited contracts retain their existing entitlement.",
+    "Keep a simple list of the updates you have requested and any clarification from the team. It helps you plan the next useful change.",
+    "An included content type still needs to fit the service: a marketing page is different from a booking system or custom database application."
    ],
    "faq": [
     {
      "q": "Do unused updates carry into the next month?",
-     "a": "No. Each monthly allowance resets without rollover."
+     "a": "No. The allowance resets without rollover at midnight on the first in America/Chicago time. An annual payment does not turn the monthly allowance into a yearly pool."
     },
     {
      "q": "Does Grow include more monthly updates than Launch?",
-     "a": "Both new plans include four marketing updates per Central calendar month; Grow also includes Google reviews shown on your site."
+     "a": "Both new plans include four marketing updates per Central calendar month. Grow also includes Google reviews shown on your site; it does not increase that monthly update count."
+    },
+    {
+     "q": "What happens if I withdraw a request?",
+     "a": "Requests withdrawn before work starts do not use the allowance, and rejected requests do not use it either. Ask the team about your specific request if its status is unclear."
+    },
+    {
+     "q": "What if my existing agreement says unlimited?",
+     "a": "Existing paid unlimited contracts retain their entitlement. Ask support about your agreement before applying the allowance for new contracts to an older paid subscription."
     }
    ],
    "related": [
@@ -170,24 +232,38 @@
    "category": "Website updates",
    "title": "Update your hours, prices, or contact details",
    "description": "Request accurate changes to your website's business hours, prices, phone number, address, or service information.",
-   "summary": "Changes to prices, hours, phone numbers, addresses, and services are within the marketing update scope. Send the exact new information through your account so the published website reflects what your business currently offers.",
+   "summary": "Changes to prices, hours, phone numbers, addresses, and services are within the marketing update scope. Send the exact new information through your account so the published website reflects what your business currently offers. For temporary details, include the relevant dates and plan how you will request a return to normal information.",
    "steps": [
-    "Check the live website and identify every page where the outdated business information appears.",
-    "Write the complete replacement details, including the days affected by new hours or the service associated with a price.",
-    "Explain whether the change is permanent or relates to a holiday, promotion, event, or other temporary situation.",
-    "Sign in and send a coherent request that names the affected pages and includes the replacement information.",
-    "Read the reply confirming publication, then check the live pages for accurate wording and contact details.",
-    "Request another update when temporary information needs removing or your business details change again."
+    "Check the live website and identify every page where the outdated business information appears. Note repeated details in the main content and contact sections so your request names the places you have checked.",
+    "Write the complete replacement details, including the days affected by new hours or the service associated with a price. For a price, explain what it covers and any qualifications customers need to understand before contacting your business.",
+    "Explain whether the change is permanent or relates to a holiday, promotion, event, or other temporary situation. Give actual dates where possible; a request saying next weekend can become ambiguous when read at another time.",
+    "Sign in and send a coherent request that names the affected pages and includes the replacement information. Read it once as if you were unfamiliar with the business, checking that the old and new details are distinguishable.",
+    "Read the reply confirming publication, then check the live pages for accurate wording and contact details. For a phone number or email, compare every character with the replacement you supplied rather than only scanning the page.",
+    "Request another update when temporary information needs removing or your business details change again. Keep a reminder for yourself if the information has an end date; do not assume automatic removal has been arranged."
    ],
    "tips": [
     "For holiday hours, provide the relevant dates as well as the opening and closing times.",
     "Avoid vague requests such as asking to update pricing without supplying the prices you want shown.",
-    "Website updates do not establish that information on other services has changed; check your public business details separately."
+    "Website updates do not establish that information on other services has changed; check your public business details separately.",
+    "When hours differ by day, list each affected day explicitly. Include whether a business is closed rather than leaving an unexplained gap.",
+    "If you stop offering a service, identify related descriptions as well as its name in a service list so customers do not receive conflicting information."
    ],
    "faq": [
     {
      "q": "Can I add or remove a service?",
-     "a": "Yes. Adding or removing a service is included within the marketing update scope and your plan's monthly allowance."
+     "a": "Yes. Adding or removing a service fits the marketing update scope and your plan’s allowance. Explain what should change and whether any existing descriptions also need correction."
+    },
+    {
+     "q": "Will changing my website also change my Google Business Profile?",
+     "a": "A website update does not establish that information on another service has changed. Check your public business details separately, including the listing linked from your site."
+    },
+    {
+     "q": "Can I request holiday hours?",
+     "a": "Yes. Supply the exact dates and opening and closing times, including any closed days. Explain when the normal hours apply again and request another update when needed."
+    },
+    {
+     "q": "What if the wrong number appears after the update?",
+     "a": "Quote the incorrect number, name the page, and provide the correct replacement. Corrections to Front Step Sites’ work are included; check the live result again after the team replies."
     }
    ],
    "related": [
@@ -201,24 +277,38 @@
    "category": "Website updates",
    "title": "Request a new page or local blog post",
    "description": "Give Front Step Sites the business facts and customer questions needed for a useful new page or blog post.",
-   "summary": "New marketing pages and blog posts are included within the service's marketing update scope. You can request content about your actual services and area through your customer account.",
+   "summary": "New marketing pages and blog posts are included within the service’s marketing update scope. Request content about your actual services and area through your customer account, supplying the facts the team needs to write accurately. The most useful starting point is a specific customer question or service that deserves a clearer explanation.",
    "steps": [
-    "Choose a clear purpose for the content, such as explaining a service or answering a question your customers regularly ask.",
-    "Describe the service, town, or area the content should cover, keeping the request tied to work your business actually provides.",
-    "Supply the business facts the team needs, including any relevant prices, limitations, availability, or contact information.",
-    "Identify any photos you want included and confirm you have the right to use them on your website.",
-    "Submit the request through your account as a coherent marketing update within your monthly allowance.",
-    "Read the published content after the team's reply and flag any inaccurate claims or details that need correcting."
+    "Choose a clear purpose for the content, such as explaining a service or answering a question your customers regularly ask. Write the question in the words a customer would use, then identify what a useful answer needs to explain.",
+    "Describe the service, town, or area the content should cover, keeping the request tied to work your business actually provides. Confirm any limits on your coverage; a nearby town should not be included simply because it might attract searches.",
+    "Supply the business facts the team needs, including any relevant prices, limitations, availability, or contact information. Distinguish confirmed facts from questions for the team, and avoid asking it to invent missing business details.",
+    "Identify any photos you want included and confirm you have the right to use them on your website. Explain what each photo shows so nearby text does not imply a different service, location, or result.",
+    "Submit the request through your account as a coherent marketing update within your monthly allowance. Name the intended topic and check that the request has a clear purpose within the marketing website service.",
+    "Read the published content after the team's reply and flag any inaccurate claims or details that need correcting. Confirm that a visitor can understand the service and find the intended contact route without relying on missing context."
    ],
    "tips": [
     "A useful topic starts with a real customer question rather than a broad request for more content.",
     "Local SEO setup is included, but search rankings, visitor numbers, and lead counts are not guaranteed.",
-    "Explain unfamiliar service terms so the resulting page accurately describes your work."
+    "Explain unfamiliar service terms so the resulting page accurately describes your work.",
+    "Give practical details customers ask about before contacting you, such as what a service includes. Supply only limitations or prices that are true for your business.",
+    "If a similar page already exists, include its address and explain the gap. An update to that page may communicate your message more clearly."
    ],
    "faq": [
     {
+     "q": "Do I have to supply a finished article?",
+     "a": "No. Front Step Sites writes website content from your information. Provide the topic, accurate business facts, and customer questions; you do not need to prepare polished copy."
+    },
+    {
+     "q": "Can I request a page for another town?",
+     "a": "Keep the request tied to an area your business actually serves. Explain the services available there and any relevant limits so the content does not imply coverage you cannot provide."
+    },
+    {
      "q": "Does a new page mean I can request a booking application?",
-     "a": "No. Marketing pages are included, but booking, payment, store, and custom backend or database applications are outside the service."
+     "a": "No. Marketing pages are included, but booking, payment, store, and custom backend or database applications are outside the service. The site can link to providers you already use."
+    },
+    {
+     "q": "Will a new post bring more leads?",
+     "a": "Local SEO setup is included, but rankings, visitor numbers, and lead counts are not guaranteed. Judge the draft’s usefulness by whether it accurately answers a real customer question."
     }
    ],
    "related": [
@@ -232,28 +322,38 @@
    "category": "Website updates",
    "title": "Ask for a correction or undo a website change",
    "description": "Identify an incorrect update, provide the right information, or ask Front Step Sites to undo a published change.",
-   "summary": "Every website change is saved, and you can ask Front Step Sites to undo a change you do not like. Corrections to the team's work are included.",
+   "summary": "Every website change is saved, and you can ask Front Step Sites to undo a change you do not like. Corrections to the team’s work are included. Explain whether you need an error fixed or a previous version restored so the request addresses the result you actually want.",
    "steps": [
-    "Open the affected live page and identify the text, photo, or other content that needs attention.",
-    "Explain whether the published result contains an error or whether you want the previous version restored.",
-    "Refer to the original change request and name the affected page so the team can identify the relevant work.",
-    "Provide the correct replacement information, or clearly ask to undo the specified change if that is your preferred outcome.",
-    "Send the request through your account and review the team's reply when the correction or reversal is live.",
-    "Check the published page again to confirm it now shows the information or version you intended."
+    "Open the affected live page and identify the text, photo, or other content that needs attention. Compare the live result with your original instructions and note exactly where the two differ before writing your request.",
+    "Explain whether the published result contains an error or whether you want the previous version restored. Confirm whether the previous content is still accurate for your business; restoring outdated hours may create a different problem.",
+    "Refer to the original change request and name the affected page so the team can identify the relevant work. Include the change’s subject or approximate date if that helps distinguish it from other work on the same page.",
+    "Provide the correct replacement information, or clearly ask to undo the specified change if that is your preferred outcome. If only one detail is wrong, specify that detail and which parts of the published update should remain.",
+    "Send the request through your account and review the team's reply when the correction or reversal is live. Keep the explanation focused on the affected work so a correction is not confused with a new, unrelated content request.",
+    "Check the published page again to confirm it now shows the information or version you intended. Check any affected contact information or image placement as well as the wording, especially if several elements changed together."
    ],
    "tips": [
     "Quote the incorrect text when a page contains several similar sections.",
     "Distinguish an error in the completed work from new business information that has changed since your request.",
-    "If only part of an update is wrong, identify that part clearly instead of asking to reverse unrelated changes."
+    "If only part of an update is wrong, identify that part clearly instead of asking to reverse unrelated changes.",
+    "If an incorrect claim could mislead a customer, explain the factual issue directly. A clear replacement is more useful than a general complaint about the page.",
+    "For a mistaken photo replacement, identify both the displayed image and the intended one. If you want the old photo back, say that explicitly."
    ],
    "faq": [
     {
-     "q": "Do corrections to the team's work use another update?",
-     "a": "Corrections to Front Step Sites' work are included."
+     "q": "Do corrections to the team’s work use another update?",
+     "a": "Corrections to Front Step Sites’ work are included. Identify how the published result differs from your request so the team can understand what needs fixing."
     },
     {
      "q": "Can I restore a change myself?",
-     "a": "The published process is to ask Front Step Sites to undo it; the service does not provide a do-it-yourself site builder."
+     "a": "The published process is to ask Front Step Sites to undo it. The service does not provide a do-it-yourself site builder or describe a customer-operated restore control."
+    },
+    {
+     "q": "What if my business changed after I sent the request?",
+     "a": "Explain that you have new information and provide the replacement details. Updated business facts are a marketing change, distinct from correcting an error in the team’s completed work."
+    },
+    {
+     "q": "Can I keep part of an update and correct the rest?",
+     "a": "Describe the specific part you want corrected and the parts you want retained. This gives the team a clear outcome without an ambiguous request to undo everything on the page."
     }
    ],
    "related": [
@@ -267,24 +367,38 @@
    "category": "Domains",
    "title": "Arrange the domain included with your website",
    "description": "Provide your domain needs and understand ownership, included registration, and what happens if you leave.",
-   "summary": "Launch includes one domain registered in your name. Tell Front Step Sites whether you need that domain or already own a domain you want to use for your website.",
+   "summary": "Launch includes one domain registered in your name, along with hosting and SSL for your website. Tell Front Step Sites whether you need that domain or already own a domain you want to use. Confirm the intended website address during setup and review it again before approving launch.",
    "steps": [
-    "Decide whether you need a domain for the new site or want to continue using an existing business domain.",
-    "Provide your preferred domain information during the getting-started process, checking the spelling against your business name.",
-    "Tell the team about any existing domain before a new one is arranged so your intended website address is clear.",
-    "Ask hello@frontstepsites.com to clarify your domain arrangement if you are unsure what will be registered or connected.",
-    "Review your website address along with the rest of the site before approving publication.",
-    "Keep domain ownership and renewal in mind if you later cancel, because Front Step Sites stops renewing it at the end of your paid term."
+    "Decide whether you need a domain for the new site or want to continue using an existing business domain. Check your existing business materials first so you do not overlook an address customers already associate with your business.",
+    "Provide your preferred domain information during the getting-started process, checking the spelling against your business name. Include the full preferred address, not only the business name, so the intended spelling and ending are clear.",
+    "Tell the team about any existing domain before a new one is arranged so your intended website address is clear. If you own more than one address, identify the one you want customers to use for this website.",
+    "Ask hello@frontstepsites.com to clarify your domain arrangement if you are unsure what will be registered or connected. Confirm the agreed address and whether the arrangement concerns a new registration, an existing-domain connection, or a transfer.",
+    "Review your website address along with the rest of the site before approving publication. Open the agreed address when setup is complete and confirm it reaches the business website you reviewed.",
+    "Keep domain ownership and renewal in mind if you later cancel, because Front Step Sites stops renewing it at the end of your paid term. If you plan to leave, check transfer eligibility and discuss renewal responsibility before the paid service period ends."
    ],
    "tips": [
     "The included domain belongs to you and is registered in your name.",
     "Your Launch subscription includes the domain, hosting, and SSL.",
-    "A registry lock prevents moving a domain during the first 60 days after a new registration or transfer."
+    "A registry lock prevents moving a domain during the first 60 days after a new registration or transfer.",
+    "Do not treat a preferred domain as confirmed until the arrangement is clear with the team. Resolve uncertainty before putting a new address on business materials.",
+    "A website address and the files displayed there are separate parts of your site. If you later move providers, plan for both the domain and hosting."
    ],
    "faq": [
     {
+     "q": "Who owns the included domain?",
+     "a": "You do. The domain is registered in your name and belongs to you. The included registration is part of the website service, not a change in ownership to Front Step Sites."
+    },
+    {
      "q": "Can I take the included domain elsewhere?",
-     "a": "Yes. You can move your domain after the applicable registry lock, and Front Step Sites does not charge a transfer fee."
+     "a": "Yes. You can move it after the applicable registry lock, and Front Step Sites does not charge a transfer fee. The lock applies for 60 days after a new registration or transfer."
+    },
+    {
+     "q": "What if I already have a business domain?",
+     "a": "Tell the team before a new one is arranged. Front Step Sites can move your existing domain into your account at no extra cost or point it at the new website."
+    },
+    {
+     "q": "What happens to domain renewal if I cancel?",
+     "a": "Front Step Sites stops renewing the domain at the end of your paid term unless you move it first. Plan the next provider and renewal arrangements as part of leaving."
     }
    ],
    "related": [
@@ -298,28 +412,38 @@
    "category": "Domains",
    "title": "Connect a domain you already own",
    "description": "Tell Front Step Sites about your existing domain and arrange to point it at your new business website.",
-   "summary": "If you already own a domain, Front Step Sites can point it at your new website instead of moving it into your account. Start by making your preferred arrangement clear to the team.",
+   "summary": "If you already own a domain, Front Step Sites can point it at your new website instead of transferring it into your account. Start by making your preferred arrangement clear to the team. The aim is to use the intended business address for the approved site while following instructions specific to your existing setup.",
    "steps": [
-    "Identify the exact domain you want customers to use and confirm that it is the address associated with your business.",
-    "Tell Front Step Sites you want to connect the existing domain rather than transfer it.",
-    "Explain whether the domain currently serves another website or supports other business services so the team has the relevant context.",
-    "Ask for instructions specific to your domain arrangement rather than guessing which settings need changing.",
-    "Follow the agreed connection instructions and contact hello@frontstepsites.com if any step is unclear.",
-    "Open the intended website address and check that it reaches the approved business site once the connection is complete."
+    "Identify the exact domain you want customers to use and confirm that it is the address associated with your business. Copy the complete address carefully, including its ending, and distinguish it from any other domains you own.",
+    "Tell Front Step Sites you want to connect the existing domain rather than transfer it. Confirm this choice in your explanation so a request to use your address is not mistaken for a transfer request.",
+    "Explain whether the domain currently serves another website or supports other business services so the team has the relevant context. Identify the current provider and describe the services you rely on; this gives the team useful setup context.",
+    "Ask for instructions specific to your domain arrangement rather than guessing which settings need changing. If the instructions do not match what your provider shows, describe the difference before making an uncertain change.",
+    "Follow the agreed connection instructions and contact hello@frontstepsites.com if any step is unclear. Check that each instruction refers to the intended domain, particularly if your provider account contains several business addresses.",
+    "Open the intended website address and check that it reaches the approved business site once the connection is complete. Also check the customer contact route on that site and report the exact address if it reaches unexpected content."
    ],
    "tips": [
     "Connecting and transferring are different options; state which outcome you want before work begins.",
     "Keep the domain's exact spelling in your request to avoid confusion with similar business names.",
-    "Ask support about responsibilities for your existing domain if its renewal arrangements are unclear."
+    "Ask support about responsibilities for your existing domain if its renewal arrangements are unclear.",
+    "Before changing settings, make a note of the existing setup for your own reference. Avoid altering unrelated settings just because they appear on the same screen.",
+    "If the old site still appears, tell support which address you opened and what you saw. That is more useful than guessing a cause or repeatedly changing settings."
    ],
    "faq": [
     {
      "q": "Do I have to transfer my domain to use Front Step Sites?",
-     "a": "No. The service offers the option to point your existing domain at your new site instead."
+     "a": "No. You can point your existing domain at your new site instead. Explain that you want a connection rather than a transfer so the team can discuss the right arrangement."
     },
     {
      "q": "Where do I ask for connection help?",
-     "a": "Email hello@frontstepsites.com with your domain and the arrangement you want."
+     "a": "Email hello@frontstepsites.com with the exact domain, its current provider, and what you are trying to do. Describe any instruction that is unclear without sending account passwords."
+    },
+    {
+     "q": "What if my domain is used for other business services?",
+     "a": "Tell the team before making changes and identify the services involved. Ask for instructions for your actual setup rather than assuming a generic set of settings will suit it."
+    },
+    {
+     "q": "Who will renew a domain that I only connect?",
+     "a": "Clarify responsibilities for your existing domain with the team and its current provider. Connecting the address does not by itself confirm that your existing renewal arrangement has changed."
     }
    ],
    "related": [
@@ -333,24 +457,38 @@
    "category": "Domains",
    "title": "Transfer your existing domain to Front Step Sites",
    "description": "Arrange an existing-domain transfer, keep ownership in your name, and account for the registry's transfer lock.",
-   "summary": "Front Step Sites can move your existing domain into your account at no extra cost, and it stays in your name. You can also choose to connect the domain instead of transferring it.",
+   "summary": "Front Step Sites can move your existing domain into your account at no extra cost, and it stays in your name. You can also choose to connect the domain instead of transferring it. Before requesting a move, clarify your intended arrangement, any recent registration or transfer, and the services already using the domain.",
    "steps": [
-    "Identify the domain you want to transfer and tell Front Step Sites that you already own it.",
-    "State that you want the domain moved into your account, rather than only pointed at the new website.",
-    "Check whether the domain was registered or transferred within the last 60 days, since the registry lock can prevent another move.",
-    "Explain any existing website or other services associated with the domain so the transfer can be discussed with that context.",
-    "Ask the team for the transfer instructions that apply to your domain and follow those instructions through your current provider.",
-    "Confirm the resulting domain arrangement with Front Step Sites and check the website address after the move."
+    "Identify the domain you want to transfer and tell Front Step Sites that you already own it. Provide the complete address and current provider so there is no confusion with another domain your business owns.",
+    "State that you want the domain moved into your account, rather than only pointed at the new website. Confirm that transferring is your intended outcome; simply using the address for the new website does not require that choice.",
+    "Check whether the domain was registered or transferred within the last 60 days, since the registry lock can prevent another move. Use the actual dates available from your current arrangement, and ask for clarification if you cannot establish them.",
+    "Explain any existing website or other services associated with the domain so the transfer can be discussed with that context. List the services you depend on rather than assuming the team can infer them from the address alone.",
+    "Ask the team for the transfer instructions that apply to your domain and follow those instructions through your current provider. If a step differs from the instructions, report what your provider shows before making unrelated account or domain changes.",
+    "Confirm the resulting domain arrangement with Front Step Sites and check the website address after the move. Verify that the intended address reaches the approved site and ask about any remaining renewal or setup questions."
    ],
    "tips": [
     "The domain remains yours; transferring it does not change the service's commitment to registration in your name.",
     "Do not assume a recent registration or transfer can bypass the registry's lock.",
-    "Use hello@frontstepsites.com if you are unsure whether connecting or transferring fits your situation."
+    "Use hello@frontstepsites.com if you are unsure whether connecting or transferring fits your situation.",
+    "Keep the domain address and current provider details together when asking for help. Similar business names are not enough to identify the correct domain.",
+    "Plan the website review as well as the domain move. Confirming a transfer does not replace checking the business details and contact route on your site."
    ],
    "faq": [
     {
      "q": "Does Front Step Sites charge extra to move my existing domain in?",
-     "a": "The published service says it moves your existing domain into your account at no extra cost."
+     "a": "The published service says it moves your existing domain into your account at no extra cost. Make clear which existing domain you want moved when discussing setup."
+    },
+    {
+     "q": "Will I still own the domain after it moves?",
+     "a": "Yes. The domain stays in your name. Transferring it into your account does not remove the service’s commitment that the domain belongs to you."
+    },
+    {
+     "q": "What if the domain was recently registered or moved?",
+     "a": "The published process describes a 60-day registry lock after new registration or transfer. Tell the team about the recent event and ask how it affects your intended arrangement."
+    },
+    {
+     "q": "Can I connect the domain instead?",
+     "a": "Yes. Front Step Sites offers the option to point your existing domain at your new website. Discuss that option if you want to use the address without moving it into your account."
     }
    ],
    "related": [
@@ -364,28 +502,38 @@
    "category": "Domains",
    "title": "Move your domain to another provider",
    "description": "Use Move my domain, receive your transfer code from the registrar, and arrange your next provider.",
-   "summary": "Your domain is registered in your name, and you can take it to another provider without a Front Step Sites transfer fee. The registry's 60-day lock applies after a new registration or transfer.",
+   "summary": "Your domain is registered in your name, and you can take it to another provider without a Front Step Sites transfer fee. The registry’s 60-day lock applies after a new registration or transfer. Moving the address, arranging the website files, and cancelling the subscription are separate tasks to coordinate if you are leaving.",
    "steps": [
-    "Check whether your domain is still within the registry's 60-day lock before planning the move.",
-    "Choose the provider that will receive your domain and review its instructions for accepting a transfer.",
-    "Sign in to your Front Step Sites account and select Move my domain.",
-    "Look for the transfer code emailed directly to you by the registrar after the domain is unlocked.",
-    "Give that code to your new provider so it can handle the incoming transfer.",
-    "If you are also ending your website subscription, cancel your plan from the account's Billing page and arrange the website files provided when you leave."
+    "Check whether your domain is still within the registry's 60-day lock before planning the move. Confirm the relevant registration or transfer date instead of assuming the domain is eligible because the website is already live.",
+    "Choose the provider that will receive your domain and review its instructions for accepting a transfer. Check that you know where the incoming transfer is started and what that provider needs from you.",
+    "Sign in to your Front Step Sites account and select Move my domain. Confirm you are working with the intended business domain, especially if you are also planning other website changes.",
+    "Look for the transfer code emailed directly to you by the registrar after the domain is unlocked. Check the relevant email account and ask hello@frontstepsites.com for help if you cannot locate the registrar’s message.",
+    "Give that code to your new provider so it can handle the incoming transfer. Follow the receiving provider’s instructions and confirm the resulting transfer status with it rather than treating code delivery as completion.",
+    "If you are also ending your website subscription, cancel your plan from the account's Billing page and arrange the website files provided when you leave. Confirm your next hosting and renewal arrangements before the paid term ends, then check the website at its intended address."
    ],
    "tips": [
     "Moving your domain and arranging your website with a new provider both need attention when you leave.",
     "Front Step Sites does not charge a transfer fee.",
-    "If you cancel without moving the domain first, Front Step Sites stops renewing it at the end of your paid term."
+    "If you cancel without moving the domain first, Front Step Sites stops renewing it at the end of your paid term.",
+    "Treat the transfer code as information for the receiving provider. Do not put it in public website content or share it as part of an ordinary site update.",
+    "Ask the new provider about its own charges and requirements. Front Step Sites’ no-transfer-fee policy does not describe another provider’s pricing."
    ],
    "faq": [
     {
      "q": "Who sends my transfer code?",
-     "a": "The registrar emails the transfer code directly to you."
+     "a": "The registrar emails the transfer code directly to you after the domain is unlocked through Move my domain. Give that code to the provider receiving the domain."
     },
     {
      "q": "Can support remove the 60-day registry lock?",
-     "a": "The published leaving process identifies it as a registry restriction on new registrations and transfers."
+     "a": "The published process identifies the lock as a registry restriction on new registrations and transfers. Do not plan on support bypassing it; clarify eligibility before arranging the move."
+    },
+    {
+     "q": "Does moving my domain cancel my subscription?",
+     "a": "Use Billing in your Front Step Sites account to cancel and stop the next renewal. Include that action in your departure plan rather than treating the domain move as cancellation."
+    },
+    {
+     "q": "Does the domain transfer move my website files too?",
+     "a": "Plan the files separately. Front Step Sites supplies your site’s files when you leave; discuss receiving and hosting them with your new provider and check the customer contact route afterward."
     }
    ],
    "related": [
@@ -399,28 +547,38 @@
    "category": "Website content",
    "title": "Link your Google Business Profile",
    "description": "Provide the correct Google Business Profile link and check that customers reach the right business listing.",
-   "summary": "Your website includes a link to your Google Business Profile. Give Front Step Sites the correct profile information and check the resulting link during your site review or after an update.",
+   "summary": "Your website includes a link to your Google Business Profile so visitors can reach your business listing. Give Front Step Sites the correct profile information and check the destination during your site review or after an update. Linking the profile is separate from Grow’s feature that shows Google reviews on your website.",
    "steps": [
-    "Find the Google Business Profile that represents your business and check that it is the listing you want customers to visit.",
-    "Compare its business name, phone number, hours, and service information with the facts supplied for your website.",
-    "Provide the profile link while your site is being prepared, or request a website update through your account.",
-    "Explain any ambiguity if your business name is similar to another listing or you are replacing an incorrect link.",
-    "Open the website's profile link during your review and confirm it leads to the intended business.",
-    "Request a correction if the website points to the wrong profile or if the intended profile link changes."
+    "Find the Google Business Profile that represents your business and check that it is the listing you want customers to visit. Open the listing yourself and confirm the business and location instead of relying only on a similar name in search results.",
+    "Compare its business name, phone number, hours, and service information with the facts supplied for your website. Note any disagreement that needs attention so visitors are not given conflicting hours or contact information across the two places.",
+    "Provide the profile link while your site is being prepared, or request a website update through your account. Include the actual destination link and enough business context for the team to distinguish it from another listing.",
+    "Explain any ambiguity if your business name is similar to another listing or you are replacing an incorrect link. Name the incorrect destination if one is already linked, and clearly identify the replacement you want used.",
+    "Open the website's profile link during your review and confirm it leads to the intended business. Check the destination page, not only the label on your website; the visible text alone cannot confirm the link.",
+    "Request a correction if the website points to the wrong profile or if the intended profile link changes. Provide the affected website page and correct destination, then check the result after the team replies that it is live."
    ],
    "tips": [
     "Check the destination of the link, not just the words displayed on your website.",
     "Linking your profile and displaying your Google reviews are separate service details.",
-    "Grow includes Google reviews shown on your site; both new plans include four monthly marketing updates."
+    "Grow includes Google reviews shown on your site; both new plans include four monthly marketing updates.",
+    "If you operate in several areas, explain which listing this website should link to. Avoid sending a general search result when you mean one specific business profile.",
+    "Keep a note of the profile you supplied so a later website review can compare the destination with your intended listing."
    ],
    "faq": [
     {
      "q": "Does linking my profile guarantee better search rankings?",
-     "a": "No. Front Step Sites includes local SEO setup but does not guarantee rankings, visitors, or leads."
+     "a": "No. Front Step Sites includes local SEO setup but does not guarantee rankings, visitors, or leads. Check the link for accuracy and usefulness to customers, not as a promised ranking result."
     },
     {
      "q": "What if I am unsure which profile to supply?",
-     "a": "Email hello@frontstepsites.com and explain the uncertainty before asking for the website link."
+     "a": "Email hello@frontstepsites.com and explain the uncertainty. Include the business and location involved so the question can be clarified before an incorrect link is put on the website."
+    },
+    {
+     "q": "Does a profile link mean reviews will appear on my site?",
+     "a": "These are separate service details. The website includes a Google Business Profile link; Grow includes Google reviews shown on the site. Both new plans include four monthly marketing updates."
+    },
+    {
+     "q": "Will a website hours update fix my profile’s hours too?",
+     "a": "Do not assume that a website update changes another service. Check the profile separately and identify any disagreement so customers do not encounter conflicting information when following the link."
     }
    ],
    "related": [
@@ -434,28 +592,38 @@
    "category": "Website content",
    "title": "Check where your contact form emails arrive",
    "description": "Confirm your contact email, test the website form, and report missing messages with useful details.",
-   "summary": "Your website includes a contact form that sends inquiries to your email. Confirm the intended destination and test the customer contact route so you can identify any issue with the team.",
+   "summary": "Your website includes a contact form that sends inquiries to your email. Confirm the intended destination and test the customer contact route so you can identify any issue with the team. A useful check follows the inquiry from the website through to the inbox your business actually monitors.",
    "steps": [
-    "Tell Front Step Sites which email address should receive your website's contact form messages.",
-    "Check the address carefully for spelling errors before approving the site or requesting an email destination change.",
-    "Open the contact form and send a clearly identified test inquiry using ordinary, non-sensitive test information.",
-    "Check whether the test reaches the intended email account and note which website page you used.",
-    "If the message does not arrive, report the page, approximate test time, and expected destination through your account or hello@frontstepsites.com.",
-    "Repeat the contact check after the team addresses the issue or changes the destination email."
+    "Tell Front Step Sites which email address should receive your website's contact form messages. Confirm that the address is the one intended for customer inquiries, not simply another address associated with your business.",
+    "Check the address carefully for spelling errors before approving the site or requesting an email destination change. If the destination changes, provide the complete replacement address rather than describing only the part that is different.",
+    "Open the contact form and send a clearly identified test inquiry using ordinary, non-sensitive test information. Include a recognizable phrase and note the time so you can distinguish this check from a real customer inquiry.",
+    "Check whether the test reaches the intended email account and note which website page you used. Look in the inbox and spam or junk folders, and confirm you are checking the intended account rather than a different mailbox.",
+    "If the message does not arrive, report the page, approximate test time, and expected destination through your account or hello@frontstepsites.com. Include what the form displayed after submission and whether you found the inquiry in another folder; avoid assuming a cause.",
+    "Repeat the contact check after the team addresses the issue or changes the destination email. Confirm receipt in the intended mailbox and tell the team if the same problem remains, using a new recognizable test."
    ],
    "tips": [
     "Use an email account your business monitors so customer inquiries reach someone who can answer them.",
     "Keep your test message easy to recognize among real customer inquiries.",
-    "When reporting a problem, describe what happened rather than assuming the form or email account caused it."
+    "When reporting a problem, describe what happened rather than assuming the form or email account caused it.",
+    "A page appearing to accept a form is not the same as confirming email receipt. Check both parts before considering your contact route verified.",
+    "Keep test content minimal and free of private customer details. You only need enough information to recognize the test and describe what happened."
    ],
    "faq": [
     {
      "q": "Can I request a different contact form email address?",
-     "a": "Yes. Describe the change through your account and provide the exact new destination."
+     "a": "Yes. Describe the change through your account and provide the exact new destination. After the team publishes the update, test again and check the new mailbox."
+    },
+    {
+     "q": "What should I include when reporting a missing inquiry?",
+     "a": "Give the website page, approximate test time, intended destination, and what you observed after submitting. Mention whether you checked spam or junk folders so the team has useful context."
     },
     {
      "q": "Does the contact form include a booking or payment system?",
-     "a": "No. Booking and payment applications are outside the service's scope."
+     "a": "No. Booking and payment applications are outside the service’s scope. Front Step Sites can link to providers you already use, but a contact inquiry is not a completed booking or payment."
+    },
+    {
+     "q": "Should I change settings if a message is missing?",
+     "a": "First confirm the destination and report the test details. A missing message alone does not identify the cause, so ask the team for help before making changes based on a guess."
     }
    ],
    "related": [
@@ -469,28 +637,38 @@
    "category": "Website content",
    "title": "Send photos and a logo for your website",
    "description": "Prepare business images, explain where to use them, and request photo changes through your customer account.",
-   "summary": "You can supply photos and a logo for your website and attach photos to change requests directly from your phone. Only send material you own or have the right to use.",
+   "summary": "You can supply photos and a logo for your website and attach photos to change requests directly from your phone. Only send material you own or have the right to use. Explain what each image shows and where it belongs so the finished page represents your business accurately.",
    "steps": [
-    "Choose photos that accurately represent your business, the services you provide, and the work you want customers to understand.",
-    "Check that you have permission to use each photo and logo before sending it for publication.",
-    "Provide the images while your website is being prepared, or attach them to a change request in your account.",
-    "Explain where each image should appear and identify any existing photo it should replace.",
-    "Include any factual context the team needs so captions or nearby text describe the image accurately.",
-    "Review the images on the finished or updated page and ask for a correction if the wrong image or placement was used."
+    "Choose photos that accurately represent your business, the services you provide, and the work you want customers to understand. Check that the selected image supports the nearby service description rather than implying work or results you do not offer.",
+    "Check that you have permission to use each photo and logo before sending it for publication. If permission is uncertain, resolve it before submitting the material; finding an image online does not establish your right to use it.",
+    "Provide the images while your website is being prepared, or attach them to a change request in your account. Confirm that you are sending the intended versions, especially when your phone contains several similar photos of the same work.",
+    "Explain where each image should appear and identify any existing photo it should replace. Name the page and position, such as its top photo, so a replacement is not confused with an additional image.",
+    "Include any factual context the team needs so captions or nearby text describe the image accurately. Confirm any service or location details you want mentioned, and leave out private customer information that does not belong on the site.",
+    "Review the images on the finished or updated page and ask for a correction if the wrong image or placement was used. Check the page on your phone too, and identify the image and location clearly if you need the team to correct it."
    ],
    "tips": [
     "You retain ownership of the text, photos, and logos you provide.",
     "Providing material gives Front Step Sites permission to use it to build, host, and show your website.",
-    "A new logo requires a separate written design quote; it is not an ordinary included photo update."
+    "A new logo requires a separate written design quote; it is not an ordinary included photo update.",
+    "Choose images in which the relevant work is easy to see. If an important detail is hard to identify, explain it rather than relying on a caption to guess.",
+    "The privacy policy says website files, including drafts, are publicly viewable. Review image contents for anything you would not want published before supplying them."
    ],
    "faq": [
     {
      "q": "Can I add or replace photos after launch?",
-     "a": "Yes. New and replacement photos are within the marketing update scope and your monthly allowance."
+     "a": "Yes. New and replacement photos fit the marketing update scope and your monthly allowance. Identify the relevant page and whether each image is an addition or a replacement."
     },
     {
      "q": "Do I need to upload photos from a computer?",
-     "a": "No. You can attach photos to requests directly from your phone."
+     "a": "No. You can attach photos to requests directly from your phone. Give each image enough context that the team can tell where you want it used."
+    },
+    {
+     "q": "Can Front Step Sites create a new logo as an included update?",
+     "a": "A new logo requires a separate written design quote. Supplying an existing logo for your website is different from requesting a new design, and extra work is not charged without your approval."
+    },
+    {
+     "q": "Do I still own the images I supply?",
+     "a": "Yes. You retain ownership of the text, photos, and logos you provide. You give Front Step Sites permission to use that material to build, host, and show your website."
     }
    ],
    "related": [
@@ -504,24 +682,38 @@
    "category": "Website content",
    "title": "Check whether your request is included",
    "description": "Separate included marketing website updates from quoted design work and applications the service does not offer.",
-   "summary": "Front Step Sites builds and maintains marketing websites, including pages, blog posts, contact forms, photos, and content changes. Full redesigns and new logos require a separate quote, while booking, payment, store, and custom backend applications are not offered.",
+   "summary": "Front Step Sites builds and maintains marketing websites, including pages, blog posts, contact forms, photos, and content changes. Full redesigns and new logos require a separate quote, while booking, payment, store, and custom backend applications are not offered. Start with the customer’s intended action so the team can clarify whether your request fits the service.",
    "steps": [
-    "Describe the result you need in business terms, such as changing service information or helping visitors reach an existing booking provider.",
-    "Check whether the request concerns marketing pages, blog content, photos, a contact form, or another small marketing change.",
-    "Treat a full redesign or new logo as separate design work and ask for a written quote.",
-    "Identify any request that would require a booking system, payment application, store, or custom backend or database.",
-    "If you already use a booking or payment provider, ask about linking to it from your website.",
-    "Ask hello@frontstepsites.com to clarify uncertain scope before treating the work as included in your monthly updates."
+    "Describe the result you need in business terms, such as changing service information or helping visitors reach an existing booking provider. Confirm whether you want visitors to read information, send an inquiry, or complete a transaction through another provider.",
+    "Check whether the request concerns marketing pages, blog content, photos, a contact form, or another small marketing change. Identify the page and requested result, and distinguish new business information from a broader change to the site’s design.",
+    "Treat a full redesign or new logo as separate design work and ask for a written quote. Explain the design outcome you want and review the quoted scope before approving any separately charged work.",
+    "Identify any request that would require a booking system, payment application, store, or custom backend or database. Describe the actual functionality needed rather than calling it a new page, since a page label does not change application scope.",
+    "If you already use a booking or payment provider, ask about linking to it from your website. Provide the destination and explain what customers should do there; confirm that it is the provider you intend to use.",
+    "Ask hello@frontstepsites.com to clarify uncertain scope before treating the work as included in your monthly updates. Keep the clarification with your request so you can compare the agreed outcome with the published change."
    ],
    "tips": [
     "A new marketing page can be included without making a custom application part of the service.",
     "Separately quoted design work is not charged without your approval.",
-    "Describe what customers need to do so the team can distinguish a website link from an application request."
+    "Describe what customers need to do so the team can distinguish a website link from an application request.",
+    "New Launch and Grow contracts include four accepted, coherent marketing updates per Central calendar month. An included type of work still falls within that allowance.",
+    "If a request mixes a content edit and new design work, describe each part clearly. This makes it easier to clarify what is included and what needs a quote."
    ],
    "faq": [
     {
      "q": "Can I pay extra for a custom booking or store application?",
-     "a": "The published service does not offer those applications; a separate design quote applies to work such as redesigns or new logos."
+     "a": "The published service does not offer these applications. A separate design quote applies to work such as a full redesign or new logo, not to adding an application service."
+    },
+    {
+     "q": "Can the website link to a booking or payment provider I already use?",
+     "a": "Yes. Front Step Sites can link to your existing providers. Supply the intended destination and describe the customer action so the team can distinguish that link from a request to build the system."
+    },
+    {
+     "q": "Are new pages and blog posts included?",
+     "a": "New marketing pages and blog posts fit the service’s marketing update scope and your plan’s allowance. Provide accurate business facts, the purpose of the content, and any images you want used."
+    },
+    {
+     "q": "Will I be charged before approving design work?",
+     "a": "The terms say a redesign or new logo gets a written quote first, and extra work is not charged without your approval. Clarify the proposed work before treating it as a routine update."
     }
    ],
    "related": [
@@ -535,28 +727,38 @@
    "category": "Billing",
    "title": "Review your billing and automatic renewal",
    "description": "Understand Launch billing, automatic renewal, cancellation timing, and where to manage your subscription.",
-   "summary": "Launch costs $99 per year and is billed upfront through Stripe, with no setup fee. Your subscription renews automatically until you cancel through the Billing page in your account.",
+   "summary": "Launch costs $99 per year and is billed upfront through Stripe, with no setup fee. Your subscription renews automatically until you cancel through the Billing page in your account. Review your actual plan and billing arrangement before deciding whether to continue, ask about a charge, or stop the next renewal.",
    "steps": [
-    "Sign in to the customer account associated with your existing website subscription.",
-    "Open the Billing page to manage your subscription instead of starting another plan from the public website.",
-    "Review the plan you use and remember that Launch is billed as one yearly payment, not monthly installments.",
-    "Account for the included domain, hosting, SSL, and four marketing updates per Central calendar month when reviewing your service.",
-    "If you do not want another renewal, cancel from Billing before the next renewal occurs.",
-    "Email hello@frontstepsites.com if you need clarification about a charge or cannot resolve a billing question through your account."
+    "Sign in to the customer account associated with your existing website subscription. Confirm the business and website involved so you do not confuse this subscription with another service you use.",
+    "Open the Billing page to manage your subscription instead of starting another plan from the public website. If you cannot find the information you need, describe that gap to support rather than purchasing a replacement subscription.",
+    "Review the plan you use and remember that Launch is billed as one yearly payment, not monthly installments. The $8.25 monthly equivalent is a comparison figure; confirm the yearly payment when planning your business budget.",
+    "Account for the included domain, hosting, SSL, and four marketing updates per Central calendar month when reviewing your service. Keep the monthly update reset separate from the annual bill; the allowance follows America/Chicago calendar months.",
+    "If you do not want another renewal, cancel from Billing before the next renewal occurs. Check the resulting account information and ask support if cancellation is unclear, rather than assuming an unanswered question stops renewal.",
+    "Email hello@frontstepsites.com if you need clarification about a charge or cannot resolve a billing question through your account. Include the charge date, amount, and business involved so the team can understand the question without needing full card details."
    ],
    "tips": [
     "Published subscription totals are before any applicable tax or separately quoted work.",
     "Cancelling stops the next renewal; your site stays up through the time you have paid for.",
-    "Payments are non-refundable except where the law requires otherwise."
+    "Payments are non-refundable except where the law requires otherwise.",
+    "Grow is a standalone alternative to Launch, priced at $29 monthly or $290 yearly. Do not add both plan prices together when comparing one website subscription.",
+    "If you have an existing agreement with different commitments, ask about that agreement. The terms preserve existing customer agreements rather than silently replacing them."
    ],
    "faq": [
     {
+     "q": "Is Launch charged monthly because it is about $8.25 per month?",
+     "a": "No. Launch is $99 billed yearly upfront. The monthly equivalent helps compare costs; it is not a monthly installment option for the yearly Launch price."
+    },
+    {
      "q": "Does the monthly update allowance follow my annual payment date?",
-     "a": "No. Updates reset by the Central calendar month, at midnight on the first."
+     "a": "No. Updates reset at midnight on the first of each Central calendar month, with no rollover. The subscription renewal and the marketing update reset are different schedules."
+    },
+    {
+     "q": "Will cancellation refund the unused part of my payment?",
+     "a": "Payments are non-refundable except where the law requires otherwise. Cancellation stops the next renewal, and the site stays up through the time you have already paid for."
     },
     {
      "q": "Will I be charged for unapproved extra design work?",
-     "a": "The terms state that extra work is not charged without your approval."
+     "a": "The terms state that extra work is not charged without your approval. A full redesign or new logo receives a separate written quote, distinct from your included marketing updates."
     }
    ],
    "related": [
@@ -570,28 +772,38 @@
    "category": "Billing",
    "title": "Respond to a failed subscription payment",
    "description": "Use the payment email and your account's Billing page to address an unpaid subscription.",
-   "summary": "If a subscription payment fails, Front Step Sites emails you and retries the payment. If it remains unpaid, your website may be paused until the payment is settled.",
+   "summary": "If a subscription payment fails, Front Step Sites emails you and retries the payment. If it remains unpaid, your website may be paused until the payment is settled. Use the email and your existing account to understand the issue, then confirm the outcome rather than assuming a retry has resolved it.",
    "steps": [
-    "Read the payment failure email and identify which Front Step Sites subscription needs attention.",
-    "Sign in to your existing customer account and open Billing to review the available payment management options.",
-    "Follow the payment instructions provided for your account, or contact support if you cannot determine the required action.",
-    "Use hello@frontstepsites.com to explain an unresolved payment problem and identify the business website involved.",
-    "Check your account and any follow-up communication after addressing the payment issue rather than assuming it is resolved.",
-    "If your site has been paused, contact the team about the account's status after the outstanding payment is settled."
+    "Read the payment failure email and identify which Front Step Sites subscription needs attention. Check the business and payment context, and note the date so you can refer to the same issue when asking for help.",
+    "Sign in to your existing customer account and open Billing to review the available payment management options. Confirm you are managing the affected subscription; buying another plan is not the published way to resolve an unpaid renewal.",
+    "Follow the payment instructions provided for your account, or contact support if you cannot determine the required action. Describe what you can see and which step is unclear instead of repeatedly attempting different actions without understanding the result.",
+    "Use hello@frontstepsites.com to explain an unresolved payment problem and identify the business website involved. Include the relevant dates and what you have already tried, but do not send a full card number or password.",
+    "Check your account and any follow-up communication after addressing the payment issue rather than assuming it is resolved. Look for information about the outstanding payment and ask the team to clarify anything that still appears unresolved.",
+    "If your site has been paused, contact the team about the account's status after the outstanding payment is settled. Check the website after the account issue is addressed and report what you see if it remains unavailable."
    ],
    "tips": [
     "Use your existing account rather than purchasing another subscription to address a failed renewal.",
     "Do not rely on an assumed retry schedule; the published terms do not specify one.",
-    "If you intended to stop future renewal, use the cancellation process instead of leaving the payment unresolved."
+    "If you intended to stop future renewal, use the cancellation process instead of leaving the payment unresolved.",
+    "A failed payment does not tell you why it failed. Report the information available in your account or email without guessing at a bank or service problem.",
+    "If the website is unavailable, distinguish that observation from the payment status. Give support both details so the account question and website outcome can be checked."
    ],
    "faq": [
     {
-     "q": "Will my website be paused after a failed payment?",
-     "a": "The terms say Front Step Sites emails you and retries; a site may be paused if the payment stays unpaid."
+     "q": "Will my website be paused after one failed payment?",
+     "a": "The terms say Front Step Sites emails you and retries; a site may be paused if payment stays unpaid. They do not specify an automatic pause immediately after the first failure."
     },
     {
-     "q": "Where can I get billing help?",
-     "a": "Start with Billing in your account, or email hello@frontstepsites.com for clarification."
+     "q": "When will the payment be retried?",
+     "a": "The published terms do not give a retry schedule. Read the message for your account and ask hello@frontstepsites.com if you need clarification rather than assuming a particular grace period."
+    },
+    {
+     "q": "Does a failed payment cancel my subscription?",
+     "a": "Use the cancellation process in Billing if you want to stop the next renewal. Leaving a payment unresolved is not the published cancellation process and may lead to the site being paused."
+    },
+    {
+     "q": "Will a paused site return immediately after I address payment?",
+     "a": "The terms allow a pause until payment is settled but do not promise a restoration time. Confirm the payment outcome and ask support about the site’s status, then check the website itself."
     }
    ],
    "related": [
@@ -605,28 +817,38 @@
    "category": "Billing",
    "title": "Cancel your subscription and plan your departure",
    "description": "Stop the next renewal, understand your paid service period, and arrange your domain and website files.",
-   "summary": "You can cancel any time from the Billing page in your account. Cancellation stops the next renewal, and your website stays up through the time you have already paid for.",
+   "summary": "You can cancel any time from the Billing page in your account. Cancellation stops the next renewal, and your website stays up through the time you have already paid for. If you want to keep using the site elsewhere, coordinate the domain, website files, and new provider before that paid period ends.",
    "steps": [
-    "Decide whether you want to keep using your domain and website with another provider after leaving.",
-    "Check whether your domain is subject to the registry's 60-day lock if you intend to transfer it.",
-    "Sign in to your account, open Billing, and cancel your subscription to stop the next renewal.",
-    "Arrange your domain move if you want another provider to manage it, using Move my domain when eligible.",
-    "Arrange to receive the website files Front Step Sites provides when you leave and share them with your next provider as appropriate.",
-    "Ask hello@frontstepsites.com about any unclear departure details before the end of your paid term."
+    "Decide whether you want to keep using your domain and website with another provider after leaving. Identify the receiving provider and discuss the website handoff so cancellation is part of a clear departure plan.",
+    "Check whether your domain is subject to the registry's 60-day lock if you intend to transfer it. Confirm the registration or most recent transfer date, and account for any remaining lock when discussing your next steps.",
+    "Sign in to your account, open Billing, and cancel your subscription to stop the next renewal. Check the resulting account information and ask support if you cannot tell whether the cancellation has been completed.",
+    "Arrange your domain move if you want another provider to manage it, using Move my domain when eligible. Follow the receiving provider’s instructions and confirm the transfer outcome; requesting a code alone does not confirm completion.",
+    "Arrange to receive the website files Front Step Sites provides when you leave and share them with your next provider as appropriate. Confirm what the new provider needs to host the site rather than assuming the files alone make it publicly available there.",
+    "Ask hello@frontstepsites.com about any unclear departure details before the end of your paid term. Clarify any outstanding domain renewal or file handoff questions, and check the website and contact route after the new setup."
    ],
    "tips": [
     "Front Step Sites does not charge a fee to leave or a domain transfer fee.",
     "Payments are non-refundable except where the law requires otherwise.",
-    "After cancellation, Front Step Sites stops renewing your domain at the end of the paid term unless you move it first."
+    "After cancellation, Front Step Sites stops renewing your domain at the end of the paid term unless you move it first.",
+    "If you only want a content change, use a website request instead. Cancelling is the action for stopping subscription renewal, not for revising a page.",
+    "Keep your own note of the paid period and remaining departure tasks. A domain transfer, file handoff, and cancellation each need their own outcome checked."
    ],
    "faq": [
     {
      "q": "Will cancellation immediately remove my website?",
-     "a": "No. The terms say your site stays up through the period you have paid for."
+     "a": "No. The terms say your site stays up through the period you have paid for. Use that time to coordinate the next hosting arrangement if you want the website to continue elsewhere."
     },
     {
      "q": "Do I need to call to cancel?",
-     "a": "No. You cancel through the Billing page in your account."
+     "a": "No. Cancel through Billing in your account. If you cannot find or complete the action, email hello@frontstepsites.com and explain the problem with your existing subscription."
+    },
+    {
+     "q": "Will I receive a refund when I cancel?",
+     "a": "Payments are non-refundable except where the law requires otherwise. Cancellation stops the next renewal; it does not promise a refund for the remaining time in a paid period."
+    },
+    {
+     "q": "Can I keep my domain and website?",
+     "a": "Your domain remains yours, and Front Step Sites sends your website files when you leave. Arrange the domain move after any applicable registry lock and discuss hosting the files with your next provider."
     }
    ],
    "related": [
@@ -640,28 +862,38 @@
    "category": "Domains",
    "title": "Take your website files when you leave",
    "description": "Coordinate your website files, domain transfer, and cancellation when moving to another provider.",
-   "summary": "When you leave Front Step Sites, you receive your website's files, and your domain remains yours. Plan the website handoff alongside the domain move and cancellation so each part of your departure is addressed.",
+   "summary": "When you leave Front Step Sites, you receive your website’s files, and your domain remains yours. Plan the website handoff alongside the domain move and cancellation so each part of your departure is addressed. Your next provider should confirm how it will use the files and make the website available to customers.",
    "steps": [
-    "Tell your next provider that you intend to bring the website files supplied by Front Step Sites.",
-    "Discuss what that provider needs to receive and host the site before relying on a particular handoff arrangement.",
-    "Sign in and cancel your plan from Billing when you are ready to stop the next renewal.",
-    "Arrange the website files provided when you leave, contacting hello@frontstepsites.com if you need help with the handoff.",
-    "Handle the domain separately through Move my domain if you want to transfer it and the registry lock has ended.",
-    "Check the website and customer contact route with your next provider once its setup is complete."
+    "Tell your next provider that you intend to bring the website files supplied by Front Step Sites. Identify the current website address and explain whether you also intend to move the domain to that provider.",
+    "Discuss what that provider needs to receive and host the site before relying on a particular handoff arrangement. Confirm how it will handle the site’s customer contact route as well as displaying the pages and images.",
+    "Sign in and cancel your plan from Billing when you are ready to stop the next renewal. Check that this action concerns the existing subscription and keep track of the period you have already paid for.",
+    "Arrange the website files provided when you leave, contacting hello@frontstepsites.com if you need help with the handoff. Confirm that you have received the files and that the receiving provider has what it needs before considering the handoff complete.",
+    "Handle the domain separately through Move my domain if you want to transfer it and the registry lock has ended. Follow the registrar and receiving provider’s process, then confirm the domain arrangement instead of treating the file handoff as a transfer.",
+    "Check the website and customer contact route with your next provider once its setup is complete. Open the intended domain, review important pages, and send a clearly identified test inquiry to verify the next contact setup."
    ],
    "tips": [
     "Receiving website files and transferring the domain are separate parts of moving your business website.",
     "Your Front Step Sites website stays up through the time you have paid for after cancellation.",
-    "Ask your next provider about its own hosting arrangements rather than assuming they match your previous service."
+    "Ask your next provider about its own hosting arrangements rather than assuming they match your previous service.",
+    "Ask the next provider about its own pricing, maintenance, and support. Receiving the site’s files does not establish that another provider includes the same services.",
+    "If something is missing from the handoff, describe the page, image, or contact function involved. Specific details help distinguish a file question from a hosting setup question."
    ],
    "faq": [
     {
      "q": "Do I lose ownership of content I supplied?",
-     "a": "No. You own the text, photos, and logos you provide."
+     "a": "No. You own the text, photos, and logos you provide. The terms give Front Step Sites permission to use that material to build, host, and show your website."
     },
     {
      "q": "Does Front Step Sites charge an exit fee?",
-     "a": "No. The published service states there are no fees to leave."
+     "a": "No. The published service states there are no fees to leave and no Front Step Sites domain transfer fee. Ask your next provider separately about its own charges."
+    },
+    {
+     "q": "Does receiving my files move the domain automatically?",
+     "a": "No. Treat the website files and domain as separate parts of the move. Use Move my domain when eligible, and follow the receiving provider’s transfer instructions."
+    },
+    {
+     "q": "Will every feature work automatically at the new host?",
+     "a": "Confirm the hosting and contact arrangements with your next provider before relying on them. The promise to supply your site’s files does not specify another provider’s setup or guarantee automatic compatibility."
     }
    ],
    "related": [
@@ -675,28 +907,38 @@
    "category": "Support",
    "title": "Find privacy information and check content rights",
    "description": "Locate the privacy policy, review ownership of supplied content, and ask questions about your information.",
-   "summary": "Read the Front Step Sites privacy policy at https://frontstepsites.com/privacy/ for privacy information. The service terms separately explain ownership of the text, photos, and logos you provide and permission to use them for your website.",
+   "summary": "Read the Front Step Sites privacy policy at https://frontstepsites.com/privacy/ for details about information collected and used to run the service. The terms separately explain ownership of your text, photos, and logos and permission to use them for your website. Check both before supplying material, especially anything you would not want publicly visible.",
    "steps": [
-    "Open https://frontstepsites.com/privacy/ or follow the Privacy link on the Front Step Sites website.",
-    "Read the policy for the information relevant to your question rather than assuming a particular data handling practice.",
-    "Review https://frontstepsites.com/terms/ if your question concerns ownership or use of material you supply.",
-    "Check that you have the right to use each photo, logo, and piece of text before sending it for your website.",
-    "Email hello@frontstepsites.com with a specific privacy or content question that the published information does not resolve.",
-    "If public website content needs correcting, identify the affected page and request the change through your account."
+    "Open https://frontstepsites.com/privacy/ or follow the Privacy link on the Front Step Sites website. Confirm you are reading the Front Step Sites policy rather than information about a similarly named company or another provider.",
+    "Read the policy for the information relevant to your question rather than assuming a particular data handling practice. Look at the sections about business details, website files, providers, and your choices to locate the relevant explanation.",
+    "Review https://frontstepsites.com/terms/ if your question concerns ownership or use of material you supply. Confirm that supplying material lets Front Step Sites build, host, and show your site while you retain ownership of that material.",
+    "Check that you have the right to use each photo, logo, and piece of text before sending it for your website. Remove private customer details from intended website content and resolve any uncertainty about permission before submitting it.",
+    "Email hello@frontstepsites.com with a specific privacy or content question that the published information does not resolve. State whether you want an explanation or to see, correct, or delete information so the requested action is clear.",
+    "If public website content needs correcting, identify the affected page and request the change through your account. Give the replacement wording and check the published result separately from any question about account information or retention."
    ],
    "tips": [
     "You own the text, photos, and logos you give Front Step Sites.",
     "You grant permission to use supplied material to build, host, and show your website.",
-    "Keep the facts about your business accurate and tell the team when something needs correcting."
+    "Keep the facts about your business accurate and tell the team when something needs correcting.",
+    "The policy says website files are stored in a publicly viewable GitHub repository, including drafts before approval. Do not send change-request material you would not put on your website.",
+    "For optional analytics, use the persistent Cookie settings button. The privacy policy explains the allow and decline choices and how withdrawal affects analytics."
    ],
    "faq": [
     {
      "q": "Where should I ask about how my information is handled?",
-     "a": "Start with the published privacy policy and email hello@frontstepsites.com if you need clarification."
+     "a": "Start with the published privacy policy and email hello@frontstepsites.com if you need clarification. The policy also directs requests to see, correct, or delete your information to that address."
     },
     {
      "q": "Can I submit material I do not have permission to use?",
-     "a": "No. The terms require you to send only material you have the right to use."
+     "a": "No. The terms require you to send only material you have the right to use. Ownership of your own contributions does not give you permission to publish somebody else’s work."
+    },
+    {
+     "q": "Are drafts private until I approve the website?",
+     "a": "No. The privacy policy says the repository containing website files is publicly viewable, including drafts before approval. Review supplied material with that visibility in mind even while the site is being prepared."
+    },
+    {
+     "q": "Does cancelling immediately delete all information?",
+     "a": "The policy says information is kept while the account is open and for 90 days after cancellation. Billing records are kept as tax law requires, and the registrar keeps domain records under its own rules."
     }
    ],
    "related": [
@@ -710,28 +952,38 @@
    "category": "Support",
    "title": "Contact Front Step Sites with a clear support request",
    "description": "Choose the right contact route and include the details needed for website, domain, billing, or privacy questions.",
-   "summary": "Use your customer account for website change requests and email hello@frontstepsites.com for questions or help. Front Step Sites works with businesses throughout the United States entirely online.",
+   "summary": "Use your customer account for website change requests and email hello@frontstepsites.com for questions or help. Front Step Sites works with businesses throughout the United States entirely online. A useful support request identifies your business, the task you were trying to complete, and the specific result or answer you need.",
    "steps": [
-    "Identify whether you need a website change, billing clarification, domain help, or an answer about the service.",
-    "For a website change, sign in and open a request describing the coherent update you want.",
-    "For other help, email hello@frontstepsites.com and identify your business and website so the context is clear.",
-    "Describe what you were trying to do, what happened, and which page or account action was involved.",
-    "Include the exact replacement information for content issues or the domain name for domain questions.",
-    "Review the reply and provide any missing information needed to clarify your request or check the resulting website update."
+    "Identify whether you need a website change, billing clarification, domain help, or an answer about the service. Choose the main issue first so the request has a clear purpose, especially if several website tasks are on your list.",
+    "For a website change, sign in and open a request describing the coherent update you want. Name the affected page and supply the replacement facts or photos, checking that they are ready for publication.",
+    "For other help, email hello@frontstepsites.com and identify your business and website so the context is clear. Include the full website address when available; a business name alone may not explain which page or domain needs attention.",
+    "Describe what you were trying to do, what happened, and which page or account action was involved. Quote relevant wording or describe the visible result, and distinguish what you observed from what you suspect caused it.",
+    "Include the exact replacement information for content issues or the domain name for domain questions. For billing questions, give the relevant date and amount; for form issues, give the page and approximate test time.",
+    "Review the reply and provide any missing information needed to clarify your request or check the resulting website update. If the result still differs from your request, explain the remaining mismatch and the outcome you expected to see."
    ],
    "tips": [
     "A specific description such as an incorrect phone number is more useful than saying the website is wrong.",
     "Include relevant dates when your question concerns a renewal, holiday hours, or temporary promotion.",
-    "Ask directly about unclear scope before assuming a redesign or application is part of routine updates."
+    "Ask directly about unclear scope before assuming a redesign or application is part of routine updates.",
+    "Do not include passwords, full card numbers, or private customer records to explain an issue. Use only the context needed to identify the task and problem.",
+    "If you cannot access the account route, say where you get stuck when emailing for help. Do not buy another subscription as a substitute for resolving access."
    ],
    "faq": [
     {
      "q": "Should I email every website change?",
-     "a": "The published change process is to sign in and open a request in your account; email is the contact route for questions and help."
+     "a": "The published change process is to sign in and open a request in your account. Email is the contact route for questions and help, including uncertainty about how to continue."
     },
     {
      "q": "Where do I manage cancellation?",
-     "a": "Use the Billing page in your account to cancel and stop the next renewal."
+     "a": "Use Billing in your account to cancel and stop the next renewal. Email support if the action is unclear; simply asking a billing question is not the published cancellation process."
+    },
+    {
+     "q": "What should I send if a website update looks wrong?",
+     "a": "Provide the page address, original request, and exact text or image that differs from what you asked for. Corrections to the team’s work are included, and you can ask to undo a change."
+    },
+    {
+     "q": "Can support confirm whether a larger request is included?",
+     "a": "Yes. Describe what customers need to do and ask about scope. Full redesigns and new logos require a separate quote; booking, payment, store, and custom backend applications are not offered."
     }
    ],
    "related": [
