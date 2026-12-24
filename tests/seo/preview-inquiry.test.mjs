@@ -28,9 +28,12 @@ test("custom-preview inquiries use the verified mailbox with encoded request det
 test("unpersonalized sample navigation is available outside the required-name form", () => {
   const sampleLink = home.match(/<a\b[^>]*href="\/plumber\/"[^>]*>View sample<\/a>/);
   assert.ok(sampleLink);
-  assert.ok(sampleLink.index < home.indexOf('<form class="try"'));
+  const sampleForm = home.match(/<form\b(?=[^>]*\bid="try")[^>]*>/);
+  assert.ok(sampleForm, "The personalized sample form remains identifiable independently of its CSS class");
+  assert.ok(sampleLink.index < sampleForm.index);
   assert.match(home, /Example plumbing site; no business details needed/);
-  assert.match(home, /<form class="try" id="try" action="\/plumber\/" method="get">/);
+  assert.match(sampleForm[0], /\baction="\/plumber\/"/);
+  assert.match(sampleForm[0], /\bmethod="get"/);
   assert.match(home, /name="n"[^>]*required/);
   assert.match(home, /href="https:\/\/app\.frontstepsites\.com\/get-started">Start Launch — \$99\/yr/);
 });
