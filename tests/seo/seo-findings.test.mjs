@@ -12,12 +12,22 @@ const htmlFiles = (dir) => readdirSync(new URL(`../../${dir}/`, import.meta.url)
 test("homepage preserves buyer CTA and excludes unrelated query FAQs", () => {
   const html = read("index.html");
   assert.ok((html.match(/href="https:\/\/app\.frontstepsites\.com\/get-started"/g) || []).length >= 1);
-  assert.ok((html.match(/Start Launch — \$99\/yr/g) || []).length >= 2);
-  assert.match(html, /Next: secure checkout for the \$99\/year Launch plan; after payment, sign in and complete the 10-minute business questionnaire\./);
+  for (const [id, label] of [["hero-start", "Get Your Website Today"], ["pricing-start", "Get Started"], ["final-start", "Get Your Website Today"]]) {
+    const action = html.match(new RegExp(`<a\\b(?=[^>]*\\bid="${id}")[^>]*>([\\s\\S]*?)<\\/a>`));
+    assert.ok(action, `Missing buyer action ${id}`);
+    assert.match(action[0], /href="https:\/\/app\.frontstepsites\.com\/get-started"/);
+    assert.equal(action[1].replace(/<[^>]*>/g, "").replace("→", "").trim(), label);
+  }
+  assert.match(html, /Next: enter your name, email and US mailing address, then continue to \$99\/year checkout with a card\. Your details are saved before payment\. After payment, sign in for the business questionnaire\./);
   assert.doesNotMatch(html, /free streaming site|website for anime|best movie site free|musician website free|What is the best option for/i);
   const blocks = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map(m => JSON.parse(m[1])).filter(v => v["@type"] === "FAQPage");
   assert.equal(blocks.length, 1);
-  for (const entry of blocks[0].mainEntity) assert.ok(html.includes(`<summary>${entry.name}</summary>`));
+  const visibleQuestions = [...html.matchAll(/<summary>([\s\S]*?)<\/summary>/g)].map(([, summary]) => summary
+    .replace(/<span\b[^>]*aria-hidden="true"[^>]*>[\s\S]*?<\/span>/g, "")
+    .replace(/<[^>]*>/g, "")
+    .replace(/&#(?:x([a-f\d]+)|(\d+));/gi, (_, hex, decimal) => String.fromCodePoint(Number.parseInt(hex || decimal, hex ? 16 : 10)))
+    .replaceAll("&amp;", "&").trim());
+  assert.deepEqual(visibleQuestions.filter(question => blocks[0].mainEntity.some(entry => entry.name === question)), blocks[0].mainEntity.map(entry => entry.name));
 });
 
 test("homepage routes educational intent to purpose-built guides without changing product format", () => {
@@ -190,7 +200,9 @@ test("AI visibility pages carry useful answers and plain product definitions", (
   const home = read("index.html");
   const entityDefinition = "Front Step Sites is a done-for-you website service for small businesses";
   assert.match(home, new RegExp(entityDefinition));
-  assert.ok(home.indexOf(entityDefinition) < home.indexOf('<div class="shelf"'), "entity definition should precede the homepage offer shelf");
+  const serviceScope = home.indexOf('<div class="offer-scope"');
+  assert.ok(serviceScope >= 0, "The visible service-scope explanation remains present");
+  assert.ok(home.indexOf(entityDefinition) < serviceScope, "entity definition should precede the homepage service scope");
   assert.match(home, /<h2>What we do<\/h2>/);
   assert.match(home, /<h2>What we do not do<\/h2>/);
   for (const href of ["/blog/guides/", "/blog/compare/", "/blog/ai-search/"]) {
@@ -446,7 +458,8 @@ test("October 21 acquisition changes are present in the first relevant block", (
   assert.equal((requestOrder.match(/href="\/blog\/how-to-get-customers-to-leave-reviews-on-google-without-being-pushy\/"/g) || []).length, 1);
 
   const home = read("index.html");
-  const homeOpening = home.split('<section class="hero"')[1].split('<div class="shelf"')[0];
+  const homeOpening = home.match(/<section\b[^>]*aria-labelledby="resources-title"[^>]*>([\s\S]*?)<div class="offer-scope"/)?.[1];
+  assert.ok(homeOpening, "The first service-definition block precedes the detailed scope");
   assert.match(homeOpening, /Front Step Sites is a done-for-you website service for small businesses in the United States/);
   assert.match(homeOpening, /build, host, and maintain your site on the \$99\/yr Launch plan, with a domain included/);
   for (const slug of ["what-front-step-sites-does-and-who-its-for", "website-hosting-and-maintenance-what-99-covers"]) {
@@ -826,7 +839,13 @@ test("homepage keeps third-party assets out of the initial rendering path", () =
   assert.match(home, /display=optional/);
   assert.match(home, /rel="stylesheet" media="print" onload="this\.media='all'"/);
   assert.doesNotMatch(home, /display=swap/);
-  assert.doesNotMatch(home, /<img\b/);
+  const images = [...home.matchAll(/<img\b[^>]*>/g)];
+  assert.ok(images.length > 0, "Approved first-party brand and sample imagery remains");
+  for (const [image] of images) {
+    assert.match(image, /\bsrc="\/assets\/[^"?]+"/);
+    assert.match(image, /\bwidth="[1-9]\d*"/);
+    assert.match(image, /\bheight="[1-9]\d*"/);
+  }
 });
 
 test("Google Sites next steps link from the matching publishing and domain instructions", () => {
@@ -1330,7 +1349,7 @@ test("blog and trade indexes expose every published page with plain HTML anchors
     .filter((entry) => entry.isDirectory())
     .map((entry) => entry.name);
 
-  assert.match(home, /<a class="hide-sm" href="\/blog\/">Blog<\/a>/);
+  assert.match(home, /<a\b(?=[^>]*\bid="nav-blog")[^>]*href="\/blog\/"[^>]*>Business website blog<\/a>/);
   for (const slug of publishedSlugs) {
     assert.match(blogIndex, new RegExp(`<a href="/blog/${slug}/">`), `missing article ${slug}`);
   }
