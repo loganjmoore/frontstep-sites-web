@@ -52,7 +52,7 @@ Most owners can handle steps 1 through 5 and 8 alone. A builder can't write step
 
 ## What happens after launch?
 
-Once the site is live, search engines and AI assistants read the same text you wrote. Specific pages do more for you than clever ones. The [guide to GEO for small businesses](/blog/what-is-geo-generative-engine-optimization-for-small-businesses/) explains how to write those pages so an assistant can quote them back to a customer.
+Once the site is live, search engines and modern search tools read the same text you wrote. Specific pages do more for you than clever ones. The [guide to GEO for small businesses](/blog/what-is-geo-generative-engine-optimization-for-small-businesses/) explains how to write those pages so an assistant can quote them back to a customer.
 
 ## Frequently asked questions
 

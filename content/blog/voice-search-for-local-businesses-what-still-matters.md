@@ -2,7 +2,7 @@
 title: "Voice search for local businesses"
 description: Help nearby customers find accurate hours, services, and phone numbers through voice search, with practical checks for your website and business listings.
 slug: voice-search-for-local-businesses-what-still-matters
-cluster: ai-search
+cluster: search-visibility
 answer: For local voice search, focus on accurate business listings, clear service descriptions, current hours, and a working phone number. Answer the questions someone would ask aloud, such as whether you handle their problem or serve their town. No special wording guarantees a recommendation, so check the facts customers receive and keep the underlying sources current.
 published: 2026-09-26
 updated: 2026-10-12
@@ -48,7 +48,7 @@ You cannot make a business nearby simply by repeating "near me" throughout the w
 
 Name the towns you actually serve and explain meaningful limits. A septic company might pump tanks across several rural communities but restrict emergency visits to a smaller area. A mobile mechanic might work at customer homes but require a safe, accessible place for the repair.
 
-Describe those boundaries in ordinary language. Customers need to know if you will come to their address, not how many town names you can squeeze into a paragraph. Keep that information aligned across public sources, as explained in [why consistent business information matters](/blog/why-consistent-business-information-matters-for-ai-answers/).
+Describe those boundaries in ordinary language. Customers need to know if you will come to their address, not how many town names you can squeeze into a paragraph. Keep that information aligned across public sources, as explained in [why consistent business information matters](/blog/why-consistent-business-information-matters-for-search/).
 
 ## Answer the follow-up and make the phone number work
 

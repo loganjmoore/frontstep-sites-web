@@ -44,7 +44,7 @@ The tool can show both real-user data and a simulated test. Real-user data refle
 
 Treat the report as a set of clues. If it highlights a large image, ask which image and whether it delays useful content. If it flags script work, ask what feature that script supports. You should be able to connect the proposed fix to something on the page.
 
-Do not assume a single good score proves that your booking form works. Automated loading tests and a real customer journey answer different questions.
+Do not assume a single good score proves that your booking form works. Speed tests and a real customer journey answer different questions.
 
 ## Fix oversized media and unnecessary extras first
 

@@ -91,7 +91,7 @@ Keep forms short enough to complete on a phone. Test that the message arrives in
 
 ## Why does mobile order matter for a trade website?
 
-Mobile order matters because the main service, contact route, and job choice must remain understandable on a narrow screen. Google Search Central says Google uses the mobile version of a site's content, crawled with its smartphone agent, for indexing and ranking in its [mobile-first indexing guidance](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing). Google publishes the rules for its own crawler, so it is the primary source for that indexing behavior.
+Mobile order matters because the main service, contact route, and job choice must remain understandable on a narrow screen. Google Search Central says Google uses the mobile version of a site's content, crawled with its smartphone crawler, for indexing and ranking in its [mobile-first indexing guidance](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing). Google publishes the rules for its own crawler, so it is the primary source for that indexing behavior.
 
 That statement supports testing the page on a phone, with no guarantee that one section order earns a ranking. Open the page at a narrow width, follow the urgent route, use the estimate route, and return to the services without losing the contact option. These checks reveal more than a desktop mockup.
 

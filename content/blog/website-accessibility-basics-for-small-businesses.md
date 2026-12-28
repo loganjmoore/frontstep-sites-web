@@ -83,7 +83,7 @@ No. A page can fit a phone screen while still having unlabeled fields, poor cont
 
 ### Will an accessibility scan find every problem?
 
-No single automated check can tell you whether every customer can complete a task. Combine tools with manual checks and, where possible, feedback from people who use assistive technology.
+No single software check can tell you whether every customer can complete a task. Combine tools with manual checks and, where possible, feedback from people who use assistive technology.
 
 ### Do these checks prove my site meets legal requirements?
 

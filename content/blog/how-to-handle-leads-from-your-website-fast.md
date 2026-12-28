@@ -8,7 +8,7 @@ published: 2026-09-26
 updated: 2026-10-12
 ---
 
-Website lead handling is the process of receiving an inquiry, assigning responsibility, replying with a useful next step, and tracking the follow-up. You need a clear route from the form or missed call to a person who can take the next step. Start with a simple routine that works during your actual working day, then add automation only where it helps.
+Website lead handling is the process of receiving an inquiry, assigning responsibility, replying with a useful next step, and tracking the follow-up. You need a clear route from the form or missed call to a person who can take the next step. Start with a simple routine that works during your actual working day, then add time-saving tools only where they help.
 
 ## Make sure each inquiry reaches someone
 
@@ -62,9 +62,9 @@ Use a clear voicemail greeting with your business name, realistic callback expec
 
 Check missed calls alongside form inquiries so one customer does not become several separate tasks. Note when you call back and whether you left a message. If the customer has already booked by email, update the record before another person returns the call.
 
-Missed-call texting can be useful if your phone provider supports it, but set it up carefully. Before enabling automated texts, ask your provider how permission, opt-outs, repeat messages, and replies are handled. Ask a lawyer about the rules that apply to your business.
+Missed-call texting can be useful if your phone provider supports it, but set it up carefully. Before enabling scheduled or automatic texts, ask your provider how permission, opt-outs, repeat messages, and replies are handled. Ask a lawyer about the rules that apply to your business.
 
-Test any message flow with your own number before using it with customers. If replies go to an inbox nobody reads, the automation creates another missed conversation. Also check your site's [phone links](/blog/click-to-call-making-your-phone-number-work-on-every-page/) after changing providers.
+Test any message flow with your own number before using it with customers. If replies go to an inbox nobody reads, the message setup creates another missed conversation. Also check your site's [phone links](/blog/click-to-call-making-your-phone-number-work-on-every-page/) after changing providers.
 
 ## Follow up with a reason and close the record
 

@@ -132,9 +132,9 @@ A full redesign or a new logo is a separate design quote. This page does not inv
 
 Put a price on the site when the price is stable and you will keep it current. A wrong price is worse than no price. The longer note is [should you put prices on your website](/blog/should-you-put-prices-on-your-website/). Front Step Sites can publish the prices you approve. We do not invent them.
 
-### What about AI website builders?
+### What about do-it-yourself website builders?
 
-An AI builder can draft a layout or a paragraph. You still correct every service, town, phone number, and hour before the page goes live. This page does not quote a price. See vendor pricing, and compare the three-year cash and who edits later with the table above. A draft is not a finished site.
+A do-it-yourself builder can draft a layout or a paragraph. You still correct every service, town, phone number, and hour before the page goes live. This page does not quote a price. See vendor pricing, and compare the three-year cash and who edits later with the table above. A draft is not a finished site.
 
 ### Is a one-page site enough?
 

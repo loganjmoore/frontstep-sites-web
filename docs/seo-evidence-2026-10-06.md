@@ -1,6 +1,6 @@
 # Front Step delivery review — October 6 UTC
 
-PR34 / fix3883 is narrowed to useful tree-service and domain-control explanations plus discovery links in the blog/guides hubs. Homepage index.html is restored byte-for-byte to base7d768018: no unrelated movie, AI-tool or malformed query FAQs and no removal of the existing header signup link. The worker report's old commit/DNS blocker is superseded by pushed14fe7257.
+PR34 / fix3883 is narrowed to useful tree-service and domain-control explanations plus discovery links in the blog/guides hubs. Homepage index.html is restored byte-for-byte to base7d768018: no unrelated movie, search-tool or malformed query FAQs and no removal of the existing header signup link. The worker report's old commit/DNS blocker is superseded by pushed14fe7257.
 
 New explicit published metadata preserves September26 for both updated articles; dateModified is October6. RSS preserves original publication dates too. Sitemap regeneration retains unchanged page/hub dates rather than falsely refreshing privacy/terms and every hub on every build. Changed articles and hubs have actual October6 dates. Current ICANN registration/transfer guidance and Google's business representation guidelines support the narrow practical guidance; existing legal dispute/registrar limitations remain. Sources: https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en and https://support.google.com/business/answer/3038177 .
 

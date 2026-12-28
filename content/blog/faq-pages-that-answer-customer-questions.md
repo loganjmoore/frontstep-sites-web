@@ -1,9 +1,9 @@
 ---
-title: "FAQ pages for customers and AI search"
+title: "FAQ pages that answer customer questions"
 description: "Build useful FAQ pages from real customer questions, write direct answers, and understand what FAQ schema can and cannot do for your local business."
-slug: "faq-pages-that-answer-customers-and-ai-search"
-cluster: "ai-search"
-answer: "A useful FAQ answers the questions customers ask before booking, with the direct answer first and any limits explained immediately after it. Put service questions on the relevant service page and shared policies on a central FAQ. Clear answers may inform AI search, but formatting and schema do not guarantee inclusion."
+slug: "faq-pages-that-answer-customer-questions"
+cluster: "search-visibility"
+answer: "A useful FAQ answers the questions customers ask before booking, with the direct answer first and any limits explained immediately after it. Put service questions on the relevant service page and shared policies on a central FAQ. Clear answers may inform search results, but formatting and schema do not guarantee inclusion."
 published: "2026-09-26"
 updated: "2026-10-12"
 ---
@@ -47,17 +47,17 @@ Choose one main place to maintain each policy. If your cancellation process appe
 
 Our guide to [writing a service page that helps customers decide](/blog/how-to-write-a-service-page-that-ranks-and-converts/) explains how to fit questions around the service description. A good FAQ supports that page instead of repeating the whole thing.
 
-## What does AI search need from the answers?
+## What do search engines need from the answers?
 
 Write for a person trying to solve a problem. Clear wording gives a reader a usable answer and provides information a search system can potentially summarize. It does not create a right to be quoted or recommended.
 
-Google's [current AI search guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says there is no special writing format or ideal page length required for AI search. So do not force every answer into an arbitrary word count or repeat the same phrase across several headings.
+Google's [current search guidance](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) says there is no special writing format or ideal page length required for search. So do not force every answer into an arbitrary word count or repeat the same phrase across several headings.
 
 Do make qualifications explicit. "We offer evening appointments by arrangement" says something different from "open evenings." If an assistant summarizes your answer, you want the condition close to the promise. The same clarity helps a customer reading quickly on a phone.
 
 Use information your business can verify. Avoid calling your service the safest, cheapest, or best unless you can substantiate the claim. Specific details about what happens during a visit are more useful than a broad claim of superiority.
 
-The guide to [writing content AI assistants can quote](/blog/writing-website-content-ai-assistants-can-quote/) covers clear, self-contained explanations in more detail.
+The guide to [writing clear content for customers](/blog/writing-clear-website-content-for-customers/) covers clear, self-contained explanations in more detail.
 
 ## Does adding FAQ schema help?
 
@@ -65,9 +65,9 @@ FAQ schema is a way to label questions and answers in a page's code. The [Schema
 
 As of September 2026, Google's FAQ rich results are discontinued. Google's [documentation update log](https://developers.google.com/search/updates) records that they stopped appearing on May 7, 2026. Older advice saying a small FAQ addition will earn expanded questions in Google results should not guide your decision.
 
-That change does not make clear answers useless. It means a specific search display feature is no longer a reason to buy FAQ markup. Nor should anyone promise that adding this markup will make an AI assistant quote your page.
+That change does not make clear answers useless. It means a specific search display feature is no longer a reason to buy FAQ markup. Nor should anyone promise that adding this markup will make a search tool quote your page.
 
-If your website already includes FAQ schema, ask whoever maintains it to keep it accurate. Do not add extra claims in code that customers cannot read on the page. Our guide to [structured data for AI search](/blog/structured-data-for-ai-search-what-small-businesses-need/) separates useful labeling from unsupported promises.
+If your website already includes FAQ schema, ask whoever maintains it to keep it accurate. Do not add extra claims in code that customers cannot read on the page. Our guide to [structured data for local search](/blog/structured-data-for-local-search-what-small-businesses-need/) separates useful labeling from unsupported promises.
 
 ## How do you keep the FAQ useful after publishing?
 
@@ -93,12 +93,12 @@ Use competitor pages only to notice topics you may have overlooked. Write your a
 
 Include pricing information when you can state it accurately and explain what is covered. For work requiring inspection, describe what affects the quote and what information you need. A clear explanation is better than publishing a starting price that almost no customer qualifies for.
 
-### Can the answers guarantee a place in AI search?
+### Can the answers guarantee a place in search results?
 
 No format or FAQ label guarantees a citation or recommendation. Write answers that help customers, then check whether public descriptions of your business are accurate. Treat any search appearance as an outcome to observe, not a promise the page can make.
 
 ## The short version
 
-Build your FAQ from real questions and put the direct answer first. Keep conditions beside the answer, place service questions on the relevant pages, and review policies when they change. FAQ markup does not guarantee AI exposure or restore Google's discontinued FAQ rich results.
+Build your FAQ from real questions and put the direct answer first. Keep conditions beside the answer, place service questions on the relevant pages, and review policies when they change. FAQ markup does not guarantee search exposure or restore Google's discontinued FAQ rich results.
 
 If you want help adding and updating useful pages, [Front Step Sites](/) includes new pages and blog posts.

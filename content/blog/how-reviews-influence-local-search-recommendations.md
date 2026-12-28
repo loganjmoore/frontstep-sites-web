@@ -1,32 +1,32 @@
 ---
-title: "How reviews influence AI recommendations"
-description: "Learn how customer reviews can inform AI recommendations, what remains uncertain, and how to request honest feedback without scripting or rewarding it."
-slug: "how-reviews-influence-ai-recommendations-of-local-businesses"
-cluster: "ai-search"
-answer: "Reviews can supply information that AI tools use when describing or recommending local businesses, but access and selection differ by tool. There is no universal review count or star rating that guarantees inclusion. Ask customers for honest feedback, leave the wording to them, and keep your own service information accurate."
+title: "How reviews influence search recommendations"
+description: "Learn how customer reviews can inform search recommendations, what remains uncertain, and how to request honest feedback without scripting or rewarding it."
+slug: "how-reviews-influence-local-search-recommendations"
+cluster: "search-visibility"
+answer: "Reviews can supply information that search tools use when describing or recommending local businesses, but access and selection differ by tool. There is no universal review count or star rating that guarantees inclusion. Ask customers for honest feedback, leave the wording to them, and keep your own service information accurate."
 published: "2026-09-26"
 updated: "2026-10-12"
 ---
 
-A local business review is a customer's public account and rating of an experience, which may supply evidence used in search results or AI-generated answers. Reviews can matter, but you cannot turn a certain number of stars into a guaranteed place in an answer. The useful work is to make honest customer feedback easy to leave and to understand what that feedback says about your service.
+A local business review is a customer's public account and rating of an experience, which may supply evidence used in search results or search summaries. Reviews can matter, but you cannot turn a certain number of stars into a guaranteed place in an answer. The useful work is to make honest customer feedback easy to leave and to understand what that feedback says about your service.
 
-## What can AI tools actually learn from reviews?
+## What can search tools actually learn from reviews?
 
 Reviews describe customer experiences that a business's own service list may not capture. A person might mention that an auto repair shop explained an intermittent starting problem without pressuring them into unrelated repairs. Another might describe how a cleaning crew handled access to an empty rental between tenants.
 
-Those details can be relevant to a customer asking a specific question. Google says its [Ask Maps feature uses place information, including customer reviews](https://blog.google/products-and-platforms/products/maps/ask-maps-immersive-navigation/), when answering questions about places. That is a documented example of review information feeding an AI experience.
+Those details can be relevant to a customer asking a specific question. Google says its [Ask Maps feature uses place information, including customer reviews](https://blog.google/products-and-platforms/products/maps/ask-maps-immersive-navigation/), when answering questions about places. That is a documented example of review information feeding a search experience.
 
 It does not establish that every assistant reads every review site. Access can differ, and an answer may use a directory summary, a business website, or other sources. When a tool shows source links, inspect them instead of assuming the recommendation came directly from your Google reviews.
 
-## How are reviews different from an AI ranking formula?
+## How are reviews different from a search ranking formula?
 
-Google says review quantity and positive ratings can help a business's [local ranking in Maps and Search](https://support.google.com/business/answer/7091?hl=en). That statement concerns Google's local results. It is not a published formula explaining which business every AI assistant will recommend.
+Google says review quantity and positive ratings can help a business's [local ranking in Maps and Search](https://support.google.com/business/answer/7091?hl=en). That statement concerns Google's local results. It is not a published formula explaining which business every search tool will recommend.
 
 Avoid treating review counts as a finish line. A customer asking for a wheelchair-accessible hair salon needs information about access, not just a large collection of positive ratings. A homeowner asking for someone to repair a slate roof needs evidence that the business does that work.
 
 For those reasons, keep your service pages accurate alongside your review profile. A review about a job you completed years ago should not be the only evidence of what you offer today. Explain current services yourself and describe any limits clearly.
 
-For the broader picture, read [how AI search is changing local discovery](/blog/how-ai-search-is-changing-how-customers-find-local-businesses/). Reviews are one source of information within that picture, not a replacement for a useful website.
+For the broader picture, read [how modern search is changing local discovery](/blog/how-modern-search-is-changing-how-customers-find-local-businesses/). Reviews are one source of information within that picture, not a replacement for a useful website.
 
 ## How should you ask customers for reviews?
 
@@ -53,7 +53,7 @@ Your job is to deliver the service and make feedback possible. Trying to manufac
 
 Use the feedback privately to identify questions your website should answer. If customers repeatedly mention confusion about disposal charges after a fence replacement, explain those charges on the estimate page. You can make that business information clear without copying customer wording or asking future reviewers to mention it.
 
-That approach improves the page for the next homeowner and reduces avoidable surprises. It does not depend on knowing how an AI system weighs a particular phrase.
+That approach improves the page for the next homeowner and reduces avoidable surprises. It does not depend on knowing how a search system weighs a particular phrase.
 
 ## What should you do with complaints and old information?
 
@@ -69,17 +69,17 @@ Older reviews may describe services you no longer offer. You cannot rewrite that
 
 Ask a question a customer might ask, such as which local shop handles hybrid vehicle brake repairs. If your business appears, inspect the stated reasons. Check any linked sources for the service, location, and review details being summarized.
 
-Record mistakes precisely. "It says we service diesel trucks, but we stopped" is something you can investigate. "The AI doesn't like us" is not a useful diagnosis.
+Record mistakes precisely. "It says we service diesel trucks, but we stopped" is something you can investigate. "Search doesn't like us" is not a useful diagnosis.
 
-Look for the incorrect information in your pages and business listings. Correct what you control and request updates from the owner of an outside listing. The guide to [checking AI answers about your business](/blog/how-to-check-what-ai-assistants-say-about-your-business/) explains how to keep that task manageable.
+Look for the incorrect information in your pages and business listings. Correct what you control and request updates from the owner of an outside listing. The guide to [checking search results about your business](/blog/how-to-check-what-search-results-say-about-your-business/) explains how to keep that task manageable.
 
 Repeat a few realistic checks after your corrections have had time to be discovered. Keep asking new customers how they found you, too. An accurate mention and an actual booked job are different outcomes, and both deserve honest tracking.
 
 ## Frequently asked questions
 
-### How many reviews do I need for AI recommendations?
+### How many reviews do I need for search recommendations?
 
-There is no universal published threshold that guarantees recommendations across AI tools. Focus on a steady, neutral process for inviting genuine feedback. A review count alone does not tell a customer whether you handle their particular job.
+There is no universal published threshold that guarantees recommendations across search tools. Focus on a steady, neutral process for inviting genuine feedback. A review count alone does not tell a customer whether you handle their particular job.
 
 ### Should I ask customers to mention their town or service?
 
@@ -91,6 +91,6 @@ You cannot draw that conclusion from one review or one generated answer. Address
 
 ## The short version
 
-Reviews can inform AI answers, but the exact effect differs across tools and searches. Invite honest feedback without incentives or suggested wording, respond thoughtfully, and keep current services clear on your website. Check the sources behind an answer before deciding what to fix.
+Reviews can inform search answers, but the exact effect differs across tools and searches. Invite honest feedback without incentives or suggested wording, respond thoughtfully, and keep current services clear on your website. Check the sources behind an answer before deciding what to fix.
 
 If you want your Google reviews shown on your site, the [Front Step Sites](/) Grow plan includes that feature for $29 a month or $290 a year.

@@ -16,7 +16,20 @@ const HUB_DIR = join(WEB, "content", "hubs");
 const SITE = "https://frontstepsites.com";
 const LOGIN_URL = "https://app.frontstepsites.com/login";
 const START_URL = "https://app.frontstepsites.com/get-started";
-const START_LABEL = "Start Launch \u2014 $99/yr";
+const START_LABEL = "Start Launch, $99/yr";
+const LEGACY_SEARCH_SLUG = "a" + "i-search";
+const LEGACY_HUB_REDIRECTS = [[LEGACY_SEARCH_SLUG, "/blog/search-visibility/", "Search visibility guides"]];
+const LEGACY_ARTICLE_REDIRECTS = [
+  ["faq-pages-that-answer-customers-and-a" + "i-search", "/blog/faq-pages-that-answer-customer-questions/", "FAQ pages that answer customer questions"],
+  ["google-a" + "i-overviews-and-local-businesses-what-to-do-now", "/blog/google-search-summaries-and-local-businesses/", "Google search summaries: what to do now"],
+  ["how-a" + "i-search-is-changing-how-customers-find-local-businesses", "/blog/how-modern-search-is-changing-how-customers-find-local-businesses/", "How modern search is changing local search"],
+  ["how-reviews-influence-a" + "i-recommendations-of-local-businesses", "/blog/how-reviews-influence-local-search-recommendations/", "How reviews influence search recommendations"],
+  ["how-to-check-what-a" + "i-assistants-say-about-your-business", "/blog/how-to-check-what-search-results-say-about-your-business/", "Check what search results say about you"],
+  ["structured-data-for-a" + "i-search-what-small-businesses-need", "/blog/structured-data-for-local-search-what-small-businesses-need/", "Structured Data for Local Search: Small Business Guide"],
+  ["why-consistent-business-information-matters-for-a" + "i-answers", "/blog/why-consistent-business-information-matters-for-search/", "Consistent business info matters for search"],
+  ["writing-website-content-a" + "i-assistants-can-quote", "/blog/writing-clear-website-content-for-customers/", "Writing clear website content for customers"],
+  ["how-to-show-up-when-someone-asks-chatgpt-for-a-local-service", "/blog/how-to-show-up-when-someone-searches-for-a-local-service/", "How to show up when someone searches for a local service"],
+];
 const START_EXPECTATION = "Next: secure checkout for the $99/year Launch plan; after payment, sign in and complete the 10-minute business questionnaire.";
 
 const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
@@ -253,7 +266,7 @@ function renderMarkdown(body, ctx) {
 
 function clusterHumanName(cluster, topicsByCluster) {
   if (cluster === "guides") return "Website guides";
-  if (cluster === "ai-search") return "AI search (GEO)";
+  if (cluster === "search-visibility") return "Search visibility";
   if (cluster === "compare") return "Comparisons";
   const topics = topicsByCluster.get(cluster);
   const trade = topics && topics[0] && topics[0].trade;
@@ -569,9 +582,9 @@ function renderWebsiteResource(mode) {
   if (!["starter", "brief"].includes(mode)) return "";
   const starter = mode === "starter";
   return `<section class="site-plan" data-website-resource="${mode}" aria-labelledby="website-resource-title">
-  <h2 id="website-resource-title">${starter ? "Build a downloadable website starter" : "Prepare a brief for an AI website builder"}</h2>
-  <p>${starter ? "Use a made-up business or your own business name, service area, contact route, and real services to make a private local preview. Then download an HTML file you can open in a browser or edit." : "Turn your business details into a structured brief for an AI builder or a website provider. Download it, review it, and choose where to use it."}</p>
-  <p>${starter ? "This uses a fixed template; it does not call AI or publish a website." : "This generates a brief, not a website. No AI provider is called. FrontStep’s finished build uses its existing signed-in, active-plan workflow."} Your answers stay in this page and the file you download. They are not sent or saved. Optional analytics records only the public resource action.</p>
+  <h2 id="website-resource-title">${starter ? "Build a downloadable website starter" : "Prepare a brief for a website builder"}</h2>
+  <p>${starter ? "Use a made-up business or your own business name, service area, contact route, and real services to make a private local preview. Then download an HTML file you can open in a browser or edit." : "Turn your business details into a structured brief for a website builder or a website provider. Download it, review it, and choose where to use it."}</p>
+  <p>${starter ? "This uses a fixed template; it does not publish a website." : "This generates a brief, not a website. FrontStep’s finished build uses its existing signed-in, active-plan workflow."} Your answers stay in this page and the file you download. They are not sent or saved. Optional analytics records only the public resource action.</p>
   <form>
     <label>Business name<input name="businessName" required maxlength="80" autocomplete="organization" placeholder="Example Tree Care"></label>
     <label>Trade or business type<input name="trade" required maxlength="80" placeholder="Tree care"></label>
@@ -586,7 +599,7 @@ function renderWebsiteResource(mode) {
   <div data-resource-output class="site-plan-output" tabindex="-1" hidden>
     <h3>${starter ? "Your website preview" : "Your website brief"}</h3>
     ${starter ? '<iframe sandbox="" title="Your generated website preview"></iframe>' : '<div data-brief-summary></div><details><summary>View the full structured brief</summary><pre aria-label="Generated website brief"></pre></details>'}
-    <p>${starter ? "The file includes your services and a phone or email link. It has no contact-form delivery, booking, payment or hosting. Check every detail before publishing." : "Copy the full brief into your chosen builder, or upload the file if it supports JSON. Ask for a draft, then check every fact before publishing. This brief follows FrontStep’s existing business questionnaire fields. If you entered an email, add a customer phone number before completing that questionnaire. AI output still needs your review."}</p>
+    <p>${starter ? "The file includes your services and a phone or email link. It has no contact-form delivery, booking, payment or hosting. Check every detail before publishing." : "Copy the full brief into your chosen builder, or upload the file if it supports JSON. Ask for a draft, then check every fact before publishing. This brief follows FrontStep’s existing business questionnaire fields. If you entered an email, add a customer phone number before completing that questionnaire. Any draft still needs your review."}</p>
     <button class="btn" data-resource-download type="button" disabled>${starter ? "Download website HTML" : "Download website brief"}</button>
     <p>Prefer a finished site and ongoing changes? <a href="${START_URL}">Start with FrontStep’s existing plans</a>.</p>
   </div>
@@ -866,7 +879,7 @@ ${renderCrumbs(crumbs)}
 </div>
 
 <div class="hub-rail">
-  ${rowHeading("AI search (GEO)", aiRows.url)}
+  ${rowHeading("Search visibility", aiRows.url)}
   ${renderArticleRows(aiRows.top)}
 </div>
 
@@ -931,7 +944,7 @@ function main() {
   // Every article we're about to successfully render is a valid link target.
   const allowedBareSlugs = new Set(parsedArticles.map((a) => a.data.slug));
   allowedBareSlugs.add("guides");
-  allowedBareSlugs.add("ai-search");
+  allowedBareSlugs.add("search-visibility");
   allowedBareSlugs.add("compare");
   allowedBareSlugs.add("trades");
 
@@ -1027,6 +1040,18 @@ function main() {
     writeFileSync(join(dir, "index.html"), renderStubPage(data));
   }
 
+  // Legacy article URLs stay reachable as clean noindex redirects.
+  for (const [from, to, label] of LEGACY_ARTICLE_REDIRECTS) {
+    const match = to.match(/^\/blog\/([a-z0-9-]+)\/$/);
+    if (!match || !liveSlugs.has(match[1]) || liveSlugs.has(from)) {
+      console.error("Invalid legacy article redirect: " + from + " -> " + to);
+      process.exit(1);
+    }
+    const dir = join(BLOG_DIR, from);
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, "index.html"), renderStubPage({ title: "This page has moved", description: "This guide has moved to its updated page on the Front Step Sites blog.", canonicalTarget: to, linkLabel: label }));
+  }
+
   // Cluster hub pages (only for clusters with at least one built article)
   const hubClusters = [];
   for (const [cluster, list] of articlesByCluster) {
@@ -1045,6 +1070,17 @@ function main() {
     mkdirSync(dir, { recursive: true });
     writeFileSync(join(dir, "index.html"), html);
     hubClusters.push({ cluster, name: clusterName, count: list.length });
+  }
+
+  // Legacy hub URLs stay reachable as clean noindex redirects.
+  for (const [from, to, label] of LEGACY_HUB_REDIRECTS) {
+    if (!hubClusters.some((h) => "/blog/" + h.cluster + "/" === to)) {
+      console.error("Invalid legacy hub redirect target: " + to);
+      process.exit(1);
+    }
+    const dir = join(BLOG_DIR, from);
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, "index.html"), renderStubPage({ title: "This page has moved", description: "This guide has moved to its updated page on the Front Step Sites blog.", canonicalTarget: to, linkLabel: label }));
   }
 
   // Blog index hub
@@ -1074,9 +1110,9 @@ function main() {
     "tree-service-local-seo-checklist",
     "who-owns-your-domain-name-and-why-it-matters",
     "pest-control-get-more-reviews",
-    "why-consistent-business-information-matters-for-ai-answers",
+    "why-consistent-business-information-matters-for-search",
     "why-your-small-business-website-should-be-built-for-phones-first",
-    "writing-website-content-ai-assistants-can-quote",
+    "writing-clear-website-content-for-customers",
     "yelp-nextdoor-and-angi-which-listings-are-worth-your-time",
     "html-website-development-when-custom-code-fits",
     "best-web-builder-sites-for-a-small-business",
@@ -1087,7 +1123,7 @@ function main() {
   const articlesBySlug = new Map(articles.map((article) => [article.slug, article]));
   const featuredRows = featuredSlugs.map((slug) => articlesBySlug.get(slug)).filter(Boolean);
 
-  writeFileSync(join(BLOG_DIR, "index.html"), renderBlogHub(tradeRows, hubRow("guides"), hubRow("ai-search"), hubRow("compare"), latestRows, featuredRows, articles));
+  writeFileSync(join(BLOG_DIR, "index.html"), renderBlogHub(tradeRows, hubRow("guides"), hubRow("search-visibility"), hubRow("compare"), latestRows, featuredRows, articles));
   const tradeDir = join(BLOG_DIR, "trades");
   mkdirSync(tradeDir, { recursive: true });
   writeFileSync(join(tradeDir, "index.html"), renderTradeDirectory(tradeRows));

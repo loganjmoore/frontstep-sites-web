@@ -1,6 +1,6 @@
-# AI website builder brief
+# Website builder brief
 
-Work order 5458, target query `ai website builder`. The existing comparison article now creates a useful reviewable business brief, a four-page plan, and JSON export with the existing intake field names. It explicitly produces a brief, not an AI-generated or published website. The actual FrontStep AI build remains behind existing sign-in and active-plan requirements. No anonymous AI endpoint, provider call or new key was introduced.
+Work order 5458, target query `website builder`. The existing comparison article now creates a useful reviewable business brief, a four-page plan, and JSON export with the existing intake field names. It explicitly produces a brief, not an machine-drafted or published website. The actual FrontStep build remains behind existing sign-in and active-plan requirements. No anonymous endpoint, provider call or new key was introduced.
 
 The readable result includes entered contact and services, explains how to use the downloaded JSON and asks for a phone number when needed for FrontStep intake. Actual browser-downloaded website-brief.json exactly matched fictional inputs and schema. Mobile has no horizontal document overflow.
 

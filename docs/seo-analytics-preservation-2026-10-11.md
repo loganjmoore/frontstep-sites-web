@@ -8,6 +8,6 @@ The preservation regression fails against PR54 because the approved project is a
 
 ## October22 preservation follow-up
 
-Natural PR99 replaced the collection destination with xgb5xunw8f and treated an automated crawl instruction as project ownership authority. Fresh read-only settings use that same project ID across several portfolio sites; a configured value and token-present boolean do not establish Front Step ownership. No new direct human authorization or project-owner evidence was established.
+Natural PR99 replaced the collection destination with xgb5xunw8f and treated a crawl instruction as project ownership authority. Fresh read-only settings use that same project ID across several portfolio sites; a configured value and token-present boolean do not establish Front Step ownership. No new direct human authorization or project-owner evidence was established.
 
 This repair restores the previously published loader, generator and preservation guards exactly, including its existing consent/privacy gate and delayed loading. PR99's separate website-builder article/table, dates and links remain intact. No accepted production consent, collection capture, account, outreach, credential or provider configuration change is part of verification. Ownership of the replacement project remains unverified rather than declared foreign.

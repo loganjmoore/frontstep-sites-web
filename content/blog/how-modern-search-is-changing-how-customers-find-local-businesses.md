@@ -1,20 +1,20 @@
 ---
-title: "How AI search is changing local search"
-description: "Learn what AI search changes for local businesses, which website details still matter, and how to check whether new inquiries become real customers."
-slug: how-ai-search-is-changing-how-customers-find-local-businesses
-cluster: ai-search
-answer: "AI search gives customers another way to compare local businesses and ask follow-up questions before calling. Your practical priorities are clear service pages, accurate business details, and a working contact process. No special file or wording guarantees a recommendation, so judge your efforts by accurate information and suitable customer inquiries."
+title: "How modern search is changing local search"
+description: "Learn what modern search changes for local businesses, which website details still matter, and how to check whether new inquiries become real customers."
+slug: how-modern-search-is-changing-how-customers-find-local-businesses
+cluster: search-visibility
+answer: "Modern search gives customers another way to compare local businesses and ask follow-up questions before calling. Your practical priorities are clear service pages, accurate business details, and a working contact process. No special file or wording guarantees a recommendation, so judge your efforts by accurate information and suitable customer inquiries."
 lead: Front Step Sites is a done-for-you website service for small businesses in the US, at $99 a year with the domain included and no setup fee.
 updated: 2026-09-26
 ---
 
-AI search is the use of AI assistants and AI-generated summaries, such as Google AI Overviews or a ChatGPT answer, to help people compare local businesses instead of only scanning a list of website links. Are customers going to ask an AI assistant for a contractor instead of looking through websites? They can already use search tools that summarize answers and help compare options. Your job is to make your business easy to understand and contact, while treating claims about guaranteed AI recommendations with caution.
+Modern search includes search tools that summarize answers, such as Google search summaries or a conversational search answer, to help people compare local businesses instead of only scanning a list of website links. Are customers going to ask a search tool for a contractor instead of looking through websites? They can already use search tools that summarize answers and help compare options. Your job is to make your business easy to understand and contact, while treating claims about guaranteed search recommendations with caution.
 
 ## Understand the different ways customers can search
 
-Google AI Overviews summarize some searches, while AI Mode supports more involved questions and comparisons. Both can show links to supporting websites, but they do not necessarily return the same answers or sources. Google's [explanation of its AI search features](https://developers.google.com/search/docs/appearance/ai-features) describes those differences.
+Google search summaries appear above some search results, while conversational search modes support more involved questions and comparisons. Both can show links to supporting websites, but they do not necessarily return the same answers or sources. Google's [explanation of its search features](https://developers.google.com/search/docs/appearance/featured-snippets) describes those differences.
 
-ChatGPT also has web search. When it uses that tool, it can show sources in the conversation, according to the [official OpenAI documentation](https://learn.chatgpt.com/docs/web-search). A spoken request is another way to ask a question, rather than evidence that every voice assistant uses the same information.
+Some conversational search tools can also search the web and show sources alongside the conversation. A spoken request is another way to ask a question, rather than evidence that every voice assistant uses the same information.
 
 For your business, this means a customer might arrive with a shortlist and a specific concern. Ask what they have already read. You may need to confirm the service they want or correct an assumption before discussing the appointment.
 
@@ -38,7 +38,7 @@ Check your website alongside your main business listings. Compare the public bus
 
 Separate facts that sound similar but mean different things. Answering messages on weekends does not mean you dispatch technicians on Sundays. Serving a town does not mean you have an office there. A repair company taking future bookings is not necessarily available for an emergency visit tonight.
 
-Keep one approved list of these details for whoever updates your website and listings. Our guide to [consistent business information for AI answers](/blog/why-consistent-business-information-matters-for-ai-answers/) explains how to handle that work. Accuracy also makes it easier to investigate an incorrect answer because you can compare it with a clear source.
+Keep one approved list of these details for whoever updates your website and listings. Our guide to [consistent business information for search](/blog/why-consistent-business-information-matters-for-search/) explains how to handle that work. Accuracy also makes it easier to investigate an incorrect answer because you can compare it with a clear source.
 
 ## Give each important service a useful explanation
 
@@ -46,15 +46,15 @@ A page headed "Our Services" with a long list of nouns leaves the customer to gu
 
 Add a real example when you have permission to share it. Describe the problem, the work performed, and a relevant limitation. Leave out customer addresses and other private details.
 
-Write a direct answer near the beginning, then explain what changes the answer. Our guide to [writing website content AI assistants can quote](/blog/writing-website-content-ai-assistants-can-quote/) covers that approach. Treat it as clear communication, not a secret writing formula. A useful page should still earn its place if an assistant never cites it.
+Write a direct answer near the beginning, then explain what changes the answer. Our guide to [writing clear website content for customers](/blog/writing-clear-website-content-for-customers/) covers that approach. Treat it as clear communication, not a secret writing formula. A useful page should still earn its place if an assistant never cites it.
 
-## Check access before buying an AI add-on
+## Check access before buying a search add-on
 
 Ask your website provider whether search systems can reach your public pages and read their main content. Also ask whether any previous privacy or crawler settings prevent the kind of search visibility you want. Request an explanation in ordinary language before changing those settings.
 
-Search access and model training are separate questions. OpenAI documents independent controls for OAI-SearchBot, used for search, and GPTBot, associated with training. Allowing one does not require allowing the other. See its [crawler documentation](https://developers.openai.com/api/docs/bots).
+Search access and model training are separate questions. Some search providers use separate crawlers for search and for other purposes, and allowing one does not require allowing the other. Ask your provider which crawler settings apply to your site.
 
-For Google, special AI files and special schema markup are not required. Its [current optimization guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says llms.txt does not affect Google Search visibility or rankings. Read [whether a small business needs llms.txt](/blog/what-llms-txt-is-and-whether-a-small-business-needs-one/) before paying for a package built around that file.
+For Google, special extra files and special schema markup are not required. Its [current optimization guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) says llms.txt does not affect Google Search visibility or rankings. Read [whether a small business needs llms.txt](/blog/what-llms-txt-is-and-whether-a-small-business-needs-one/) before paying for a package built around that file.
 
 ## Measure useful inquiries and check wrong answers
 
@@ -68,9 +68,9 @@ Track inquiries alongside booked work. Ask callers how they found you, and disti
 
 ### Should I stop working on ordinary Google search?
 
-No. Google says the basic practices used for search remain relevant to its AI features. Keep useful pages, accurate listings, and a clear way to contact you in place while you evaluate new sources of inquiries.
+No. Google says the basic practices used for search remain relevant to its newer search features. Keep useful pages, accurate listings, and a clear way to contact you in place while you evaluate new sources of inquiries.
 
-### Can someone guarantee an AI assistant will recommend me?
+### Can someone guarantee a search tool will recommend me?
 
 Treat that promise as a reason to ask for specifics. Require a written description of the work, how results will be measured, and what the provider actually controls. A screenshot of one answer does not establish ongoing customer demand.
 
@@ -84,6 +84,6 @@ Check any cited pages, including old versions of your service descriptions and l
 
 ## The short version
 
-AI search adds ways for people to investigate your business before making contact. Clear services, current facts, and useful answers are practical work you can do today. Watch for inaccurate claims and measure the inquiries that turn into suitable jobs.
+Modern search adds ways for people to investigate your business before making contact. Clear services, current facts, and useful answers are practical work you can do today. Watch for inaccurate claims and measure the inquiries that turn into suitable jobs.
 
 If you want help keeping your website current, [Front Step Sites](/) includes four coherent marketing updates per Central calendar month on its $99 a year plan, with the domain included.

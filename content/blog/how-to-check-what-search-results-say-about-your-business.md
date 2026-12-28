@@ -1,24 +1,24 @@
 ---
-title: "Check what AI assistants say about you"
-description: "Run a practical check of AI answers about your business, save the questions and sources, and fix wrong details without mistaking one answer for a ranking."
-slug: how-to-check-what-ai-assistants-say-about-your-business
-cluster: ai-search
+title: "Check what search results say about you"
+description: "Run a practical check of search answers about your business, save the questions and sources, and fix wrong details without mistaking one answer for a ranking."
+slug: how-to-check-what-search-results-say-about-your-business
+cluster: search-visibility
 answer: "Ask a short, repeatable set of customer questions, save the answers and source links, and compare each business fact with your current records. Fix incorrect source pages first, then check again. Treat a missing recommendation differently from a wrong phone number, and do not assume one conversation represents what every customer sees."
 published: 2026-09-26
 updated: 2026-10-12
 ---
 
-An AI-assistant business check is a repeatable review of what an assistant says about a company, which sources it shows, and whether those claims match the company's current public facts. A few searches can reveal useful problems, but random prompts quickly become a time sink. Use a small, repeatable check that ends with a correction list.
+A search-results business check is a repeatable review of what an assistant says about a company, which sources it shows, and whether those claims match the company's current public facts. A few searches can reveal useful problems, but random prompts quickly become a time sink. Use a small, repeatable check that ends with a correction list.
 
 ## Prepare the facts you will check against
 
 Before opening an assistant, write down your current business name, town, phone number, public location or service area, hours, and main services. Include important limits, such as no commercial work or appointments required. Check those details with the person actually handling bookings.
 
-This gives you something reliable to compare with the answer. If your website and office team already disagree about Saturday appointments, resolve that first. An AI audit cannot settle an internal business decision.
+This gives you something reliable to compare with the answer. If your website and office team already disagree about Saturday appointments, resolve that first. A search audit cannot settle an internal business decision.
 
 Keep customer records out of your prompts. You can ask about an electrical panel replacement without including a homeowner's name, address, invoice, or private messages. You only need enough information to resemble a realistic inquiry.
 
-If your public details are scattered, start with [keeping business information consistent](/blog/why-consistent-business-information-matters-for-ai-answers/) before running the full check.
+If your public details are scattered, start with [keeping business information consistent](/blog/why-consistent-business-information-matters-for-search/) before running the full check.
 
 ## Test facts separately from recommendations
 
@@ -52,7 +52,7 @@ For each check, record:
 
 Start a fresh conversation for independent questions. If you first tell an assistant that you own a business, a later recommendation in that conversation is a poor comparison with a stranger's first question.
 
-Separate an ordinary chat response from one that shows current web evidence. Do not label an answer "verified" merely because it sounds confident. Google itself warns that AI Overviews can make mistakes and recommends checking their information against other sources in its [AI Overview help guidance](https://support.google.com/websearch/answer/14901683?hl=en).
+Separate an ordinary chat response from one that shows current web evidence. Do not label an answer "verified" merely because it sounds confident. Google itself warns that search summaries can make mistakes and recommends checking their information against other sources in its [search help guidance](https://support.google.com/websearch/answer/14901683?hl=en).
 
 ## Open the sources and match them to each claim
 

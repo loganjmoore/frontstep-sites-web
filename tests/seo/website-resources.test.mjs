@@ -17,9 +17,9 @@ test('invalid/oversize/control-character inputs and too many services produce no
  for (const raw of [{...sample,businessName:'   '},{...sample,state:'O'},{...sample,contact:'javascript:alert(1)'},{...sample,contact:'12'},{...sample,services:'x\n'.repeat(9)},{...sample,services:'x'.repeat(1001)},{...sample,city:'x\u0000'}]) assert.throws(() => starterWebsite(raw));
  assert.doesNotThrow(() => starterWebsite({...sample,businessName:'x'.repeat(80),services:'x'.repeat(150)}));
 });
-test('brief follows the real intake names, distinguishes missing phone, and makes AI/publication limits explicit', () => {
+test('brief follows the real intake names, distinguishes missing phone, and makes publication limits explicit', () => {
  const brief = JSON.parse(aiWebsiteBrief({...sample,contact:'hello@example.com'}));
  assert.deepEqual(brief.answers,{ businessName:sample.businessName,trade:sample.trade,city:sample.city,state:'OK',phone:'',email:'hello@example.com',services:sample.services });
- assert.equal(brief.missingForFrontStepIntake.length,1); assert.match(brief.limitations,/No AI provider is called/); assert.match(brief.instructions.join(' '),/Do not invent reviews/);
+ assert.equal(brief.missingForFrontStepIntake.length,1); assert.match(brief.limitations,/not a published website/); assert.match(brief.instructions.join(' '),/Do not invent reviews/);
  assert.equal(JSON.parse(aiWebsiteBrief(sample)).missingForFrontStepIntake.length,0);
 });

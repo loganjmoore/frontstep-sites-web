@@ -92,8 +92,8 @@
         "references": [
           {
             "url": "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing",
-            "supportingClaim": "Google Search Central says Google uses the mobile version of a site's content, crawled with its smartphone agent, for indexing and ranking in its [mobile-first indexing guidance](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing).",
-            "sourceExcerpt": "Google uses the mobile version of a site's content, crawled with the smartphone agent, for indexing and ranking. This is called mobile-first indexing.",
+            "supportingClaim": "Google Search Central says Google uses the mobile version of a site's content, crawled with its smartphone crawler, for indexing and ranking in its [mobile-first indexing guidance](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing).",
+            "sourceExcerpt": "Google uses the mobile version of a site's content, crawled with the smartphone crawler, for indexing and ranking. This is called mobile-first indexing.",
             "primarySourceRationale": "This is Google Search Central's final public HTTPS documentation page. The exact excerpt appears in the page's opening paragraph and supports only Google's description of its own mobile-first indexing behavior."
           }
         ],

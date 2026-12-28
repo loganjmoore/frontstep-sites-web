@@ -25,12 +25,12 @@ export function starterWebsite(raw) {
 export function aiWebsiteBrief(raw) {
   const a = websiteAnswers(raw);
   const answers = { businessName:a.businessName, trade:a.trade, city:a.city, state:a.state, phone:a.phone, email:a.email, services:a.services.join('\n') };
-  return JSON.stringify({ purpose:'Website brief to review before giving it to an AI builder or a website provider', answers,
+  return JSON.stringify({ purpose:'Website brief to review before giving it to a website builder or a website provider', answers,
     pagePlan:[ 'Homepage: explain the supplied trade and service area, with the supplied contact link.', 'Services: describe each supplied service without inventing prices or qualifications.', 'About: ask for owner-approved experience and photographs.', 'Contact: repeat the verified phone or email; ask for opening hours before showing them.' ],
     instructions:[ 'Use only the supplied business facts. Ask before filling any missing facts.', 'Build accessible, responsive HTML with descriptive headings and a working contact link.', 'Do not invent reviews, qualifications, prices, opening hours, guarantees or service areas.', 'Do not embed external trackers or publish the result without owner review.', 'Flag contact forms, booking and payment integrations as separate work; a visual form does not send inquiries.' ],
     reviewBeforePublishing:[ 'Check phone/email, services and service area.', 'Test keyboard, narrow-screen and contact-link behavior.', 'Add approved photos, policies and hosting; review every generated claim.' ],
     missingForFrontStepIntake:a.phone ? [] : ['Add a customer phone number to the existing FrontStep questionnaire.'],
-    limitations:'This is a locally generated brief, not AI-generated content or a published website. No AI provider is called. FrontStep builds require the existing sign-in and active-plan flow.' }, null, 2);
+    limitations:'This is a locally generated brief, not a published website. FrontStep builds require the existing sign-in and active-plan flow.' }, null, 2);
 }
 function mount(root) {
   const form = root.querySelector('form'), output = root.querySelector('[data-resource-output]'), code = root.querySelector('pre'), error = root.querySelector('[data-resource-error]'), download = root.querySelector('[data-resource-download]');

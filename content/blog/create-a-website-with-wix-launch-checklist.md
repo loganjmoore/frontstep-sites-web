@@ -70,7 +70,7 @@ Do not publish sample reviews or project claims. If proof is not available, expl
 
 Check a Wix website on a phone by reviewing the narrow layout in the editor and then opening the published URL on a physical device. The second check matters because an editor preview cannot prove that the public phone link, form, or menu completes its job.
 
-[Google Search Central](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing) says, “Google uses the mobile version of a site's content, crawled with the smartphone agent, for indexing and ranking.” Google is the primary authority for how Google Search crawls and indexes pages. Keep the primary content and meaningful headings available in the phone layout, then follow the practical checks in the guide to [building a small-business website for phones first](/blog/why-your-small-business-website-should-be-built-for-phones-first/).
+[Google Search Central](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing) says, “Google uses the mobile version of a site's content, crawled with the smartphone crawler, for indexing and ranking.” Google is the primary authority for how Google Search crawls and indexes pages. Keep the primary content and meaningful headings available in the phone layout, then follow the practical checks in the guide to [building a small-business website for phones first](/blog/why-your-small-business-website-should-be-built-for-phones-first/).
 
 Use the phone as a customer would. Tap the main button, open the menu, read the smallest text, and submit a labeled test form. Check that sticky bars do not cover content.
 

@@ -176,8 +176,8 @@ test("October 13 trade journeys use the shared paid-path copy and factual checkl
   assert.match(tree, /fictional\/private preview/);
   assert.match(tree, /What a tree service website needs before launch/);
   assert.match(tree, /<th>Page or proof<\/th><th>Business facts the owner supplies<\/th><th>Customer action to test<\/th>/);
-  assert.match(tree, /Start Launch — \$99\/yr/);
-  assert.equal((tree.match(/Start Launch — \$99\/yr/g) || []).length, 2, "tree page should have one header CTA and one in-content CTA");
+  assert.match(tree, /Start Launch, \$99\/yr/);
+  assert.equal((tree.match(/Start Launch, \$99\/yr/g) || []).length, 2, "tree page should have one header CTA and one in-content CTA");
 
   const plumbing = read("blog/plumbing-google-business-profile/index.html");
   assert.match(plumbing, /<title>Google Business Profile for Plumbers: Setup Checklist<\/title>/);
@@ -196,7 +196,7 @@ test("October 13 trade journeys use the shared paid-path copy and factual checkl
   }
 });
 
-test("AI visibility pages carry useful answers and plain product definitions", () => {
+test("Search visibility pages carry useful answers and plain product definitions", () => {
   const home = read("index.html");
   const entityDefinition = "Front Step Sites is a done-for-you website service for small businesses";
   assert.match(home, new RegExp(entityDefinition));
@@ -205,7 +205,7 @@ test("AI visibility pages carry useful answers and plain product definitions", (
   assert.ok(home.indexOf(entityDefinition) < serviceScope, "entity definition should precede the homepage service scope");
   assert.match(home, /<h2>What we do<\/h2>/);
   assert.match(home, /<h2>What we do not do<\/h2>/);
-  for (const href of ["/blog/guides/", "/blog/compare/", "/blog/ai-search/"]) {
+  for (const href of ["/blog/guides/", "/blog/compare/", "/blog/search-visibility/"]) {
     assert.match(home, new RegExp(`href="${href}"`));
   }
   assert.match(home, /Do I need to know HTML or code\?/);
@@ -225,16 +225,16 @@ test("AI visibility pages carry useful answers and plain product definitions", (
   assert.match(read("blog/html-website-development-when-custom-code-fits/index.html"), /Front Step Sites is a done-for-you website service for standard small-business sites, not a custom HTML development shop/);
 });
 
-test("AI strategy pages have direct answers and hub discovery links", () => {
+test("Search strategy pages have direct answers and hub discovery links", () => {
   const home = read("index.html");
   const blogIndex = read("blog/index.html");
-  const aiHub = read("blog/ai-search/index.html");
+  const aiHub = read("blog/search-visibility/index.html");
   const compareHub = read("blog/compare/index.html");
   const canva = read("blog/can-you-run-a-business-website-on-canva/index.html");
 
-  assert.match(aiHub, /GEO, or generative engine optimization, is the work of making your website's information clear, accurate, and easy for AI search tools to understand and potentially use in an answer\./);
+  assert.match(aiHub, /GEO, or generative engine optimization, is the work of making your website's information clear, accurate, and easy for customers and search engines to understand and potentially use in a search result\./);
   assert.match(canva, /<p class="direct-answer">Yes, a business can run a straightforward website on Canva\./);
-  for (const source of [home, blogIndex]) assert.match(source, /href="\/blog\/ai-search\/"/);
+  for (const source of [home, blogIndex]) assert.match(source, /href="\/blog\/search-visibility\/"/);
   for (const source of [blogIndex, compareHub]) assert.match(source, /href="\/blog\/can-you-run-a-business-website-on-canva\/"/);
 });
 
@@ -317,7 +317,7 @@ test("priority article and hub changes are present in generated HTML", () => {
   ]) assert.match(blog, new RegExp(`/blog/${slug}/`));
 });
 
-test("October 13 AI strategy changes are present in their citation surfaces", () => {
+test("October 13 Search strategy changes are present in their citation surfaces", () => {
   const pestReviews = read("blog/pest-control-get-more-reviews/index.html");
   assert.doesNotMatch(pestReviews, /within an hour of the job/);
   assert.match(pestReviews, /Keep the invitation optional and provide a direct review link/);
@@ -340,12 +340,12 @@ test("October 13 AI strategy changes are present in their citation surfaces", ()
     assert.match(domain, new RegExp(`href="/blog/${slug}/"`));
   }
 
-  const schema = read("blog/structured-data-for-ai-search-what-small-businesses-need/index.html");
+  const schema = read("blog/structured-data-for-local-search-what-small-businesses-need/index.html");
   assert.match(schema, /Which schema types to use and when/);
   for (const type of ["LocalBusiness", "Service", "FAQPage", "BreadcrumbList"]) {
     assert.match(schema, new RegExp(`<td>${type}<\\/td>`));
   }
-  assert.match(schema, /Schema does not guarantee rich results or AI citations/);
+  assert.match(schema, /Schema does not guarantee rich results or search citations/);
   assert.match(schema, /href="\/blog\/local-business-schema-markup-explained-simply\/"/);
 
   const clickToCallHref = /href="\/blog\/click-to-call-making-your-phone-number-work-on-every-page\/"/;
@@ -355,7 +355,7 @@ test("October 13 AI strategy changes are present in their citation surfaces", ()
   }
 });
 
-test("October 16 AI strategy changes are present in all six requested pages", () => {
+test("October 16 Search strategy changes are present in all six requested pages", () => {
   const tree = read("blog/tree-service-local-seo-checklist/index.html");
   assert.match(tree, /<title>Tree Service Local SEO Checklist: What to Fix First<\/title>/);
   assert.match(tree, /<h1>Tree Service Local SEO Checklist: What to Fix First<\/h1>/);
@@ -390,7 +390,7 @@ test("October 16 AI strategy changes are present in all six requested pages", ()
     assert.match(optionFit, new RegExp(`href="/blog/${slug}/"`));
   }
 
-  const schema = read("blog/structured-data-for-ai-search-what-small-businesses-need/index.html");
+  const schema = read("blog/structured-data-for-local-search-what-small-businesses-need/index.html");
   assert.match(schema, /<th>Schema type<\/th><th>When to use it<\/th><th>Example<\/th>/);
   for (const type of ["LocalBusiness", "Service", "FAQPage", "BreadcrumbList"]) {
     assert.match(schema, new RegExp(`<td>${type}<\\/td>`));
@@ -494,7 +494,7 @@ test("October 20 trade website example links into the tree-service cluster", () 
   }
 });
 
-test("October 21 moving and locksmith AI strategy changes are present", () => {
+test("October 21 moving and locksmith Search strategy changes are present", () => {
   const moving = read("blog/moving-company-local-seo-checklist/index.html");
   assert.match(moving, /<title>Moving Company Local SEO Checklist: What to Fix First<\/title>/);
   assert.match(moving, /<meta name="description" content="Use this moving company local SEO checklist to verify your Google profile, mover credentials, service areas, quote path, and review process in priority order\.">/);
@@ -577,7 +577,7 @@ test("October 21 restaurant review routine and locksmith description findings ar
     "pickup-information problems are assigned for correction",
   ]) assert.match(routine, new RegExp(detail));
   assert.match(restaurant.slice(routineEnd), /^\n<p><a href="\/assets\/restaurant-review-routine\.csv">Download the restaurant review routine CSV<\/a><\/p>/);
-  assert.match(restaurant, /Start Launch \u2014 \$99\/yr/);
+  assert.match(restaurant, /Start Launch, \$99\/yr/);
 
   const csv = read("assets/restaurant-review-routine.csv").trim().split(/\r?\n/);
   assert.equal(csv[0], "When,Owner,Action,Pass check");
@@ -723,14 +723,14 @@ test("citability pages put plain subject definitions in extractable article text
     "google-sites-alternatives-for-a-business": "Google Sites is a free website builder",
     "can-you-run-a-business-website-on-canva": "Yes, a business can run a straightforward website on Canva",
     "one-page-site-vs-multi-page-website-for-a-business": "A one-page site is a website",
-    "faq-pages-that-answer-customers-and-ai-search": "An FAQ page is a collection of direct answers",
-    "why-consistent-business-information-matters-for-ai-answers": "Consistent business information is the same accurate",
-    "writing-website-content-ai-assistants-can-quote": "Website content for AI assistants is public page copy",
-    "structured-data-for-ai-search-what-small-businesses-need": "Structured data is machine-readable markup",
-    "how-reviews-influence-ai-recommendations-of-local-businesses": "A local business review is a customer's public account",
+    "faq-pages-that-answer-customer-questions": "An FAQ page is a collection of direct answers",
+    "why-consistent-business-information-matters-for-search": "Consistent business information is the same accurate",
+    "writing-clear-website-content-for-customers": "Clear website content is public page copy",
+    "structured-data-for-local-search-what-small-businesses-need": "Structured data is machine-readable markup",
+    "how-reviews-influence-local-search-recommendations": "A local business review is a customer's public account",
     "voice-search-for-local-businesses-what-still-matters": "Voice search is the use of a spoken request",
     "what-llms-txt-is-and-whether-a-small-business-needs-one": "An llms.txt file is an optional reading guide",
-    "how-to-check-what-ai-assistants-say-about-your-business": "An AI-assistant business check is a repeatable review",
+    "how-to-check-what-search-results-say-about-your-business": "A search-results business check is a repeatable review",
   };
 
   const bodyDefinitions = new Set([
@@ -743,14 +743,14 @@ test("citability pages put plain subject definitions in extractable article text
     "how-to-switch-website-providers-without-losing-google-rankings",
     "is-a-99-website-worth-it",
     "what-to-ask-before-you-hire-someone-to-build-your-website",
-    "faq-pages-that-answer-customers-and-ai-search",
-    "why-consistent-business-information-matters-for-ai-answers",
-    "writing-website-content-ai-assistants-can-quote",
-    "structured-data-for-ai-search-what-small-businesses-need",
-    "how-reviews-influence-ai-recommendations-of-local-businesses",
+    "faq-pages-that-answer-customer-questions",
+    "why-consistent-business-information-matters-for-search",
+    "writing-clear-website-content-for-customers",
+    "structured-data-for-local-search-what-small-businesses-need",
+    "how-reviews-influence-local-search-recommendations",
     "voice-search-for-local-businesses-what-still-matters",
     "what-llms-txt-is-and-whether-a-small-business-needs-one",
-    "how-to-check-what-ai-assistants-say-about-your-business",
+    "how-to-check-what-search-results-say-about-your-business",
   ]);
 
   assert.equal(Object.keys(definitions).length, 26);
@@ -859,7 +859,7 @@ test("Google Sites next steps link from the matching publishing and domain instr
   assert.match(html, /"dateModified":"2026-11-01"/);
 });
 
-test("AI strategy articles lead with the requested direct answers and related links", () => {
+test("Search strategy articles lead with the requested direct answers and related links", () => {
   const plumbing = read("blog/plumbing-google-business-profile/index.html");
   assert.match(plumbing, /<h2 id="plumber-google-business-profile-setup-checklist">Plumber Google Business Profile setup checklist<\/h2>/);
   assert.match(plumbing, /To set up a Google Business Profile for a plumber, claim or create the correct listing, use Plumber as the primary category/);
@@ -907,7 +907,7 @@ test("October 10 acquisition findings are present in every generated page", () =
 
 });
 
-test("October 8 AI strategy changes are present in generated pages", () => {
+test("October 8 Search strategy changes are present in generated pages", () => {
   const phone = read("blog/click-to-call-making-your-phone-number-work-on-every-page/index.html");
   assert.match(phone, /<title>How to Make a Phone Number Clickable \(Click-to-Call\)<\/title>/);
   assert.match(phone, /<code class="language-html">&lt;a href="tel:\+12025550147"&gt;Call \(202\) 555-0147&lt;\/a&gt;<\/code>/);
@@ -915,11 +915,11 @@ test("October 8 AI strategy changes are present in generated pages", () => {
   assert.match(phone, /What is the correct HTML for a clickable phone number\?/);
   assert.match(phone, /"datePublished":"2026-09-26","dateModified":"2026-10-17"/);
 
-  const schema = read("blog/structured-data-for-ai-search-what-small-businesses-need/index.html");
-  assert.match(schema, /<h1>Structured Data for AI Search: Small Business Guide<\/h1>/);
+  const schema = read("blog/structured-data-for-local-search-what-small-businesses-need/index.html");
+  assert.match(schema, /<h1>Structured Data for Local Search: Small Business Guide<\/h1>/);
   assert.match(schema, /<h2 id="a-small-business-json-ld-example">A small-business JSON-LD example<\/h2>/);
   assert.match(schema, /"@type": "LocalBusiness"/);
-  assert.match(schema, /Does schema make ChatGPT cite my business\?/);
+  assert.match(schema, /Does schema make a search tool cite my business\?/);
   assert.match(schema, /Should a service-area business publish its home address\?/);
 
   const restaurant = read("blog/restaurant-get-more-reviews/index.html");
@@ -929,12 +929,12 @@ test("October 8 AI strategy changes are present in generated pages", () => {
   assert.match(restaurant, /Can a restaurant put a Google review QR code on receipts\?/);
 });
 
-test("October 31 AI strategy pages expose the requested examples, comparisons, and internal paths", () => {
-  const structured = read("blog/structured-data-for-ai-search-what-small-businesses-need/index.html");
+test("October 31 Search strategy pages expose the requested examples, comparisons, and internal paths", () => {
+  const structured = read("blog/structured-data-for-local-search-what-small-businesses-need/index.html");
   assert.match(structured, /<h2 id="a-small-business-json-ld-example">A small-business JSON-LD example<\/h2>/);
   assert.match(structured, /<code class="language-json">[\s\S]*"@type": "LocalBusiness"/);
   assert.match(structured, /href="\/blog\/local-business-schema-markup-explained-simply\/"/);
-  assert.match(structured, /href="\/blog\/writing-website-content-ai-assistants-can-quote\/"/);
+  assert.match(structured, /href="\/blog\/writing-clear-website-content-for-customers\/"/);
 
   const builders = read("blog/best-web-builder-sites-for-a-small-business/index.html");
   assert.match(builders, /<h2 id="builder-or-done-for-you-4-questions">Builder or done-for-you: 4 questions<\/h2>/);
@@ -982,7 +982,7 @@ test("every public HTML page preserves the previously published Clarity project 
   }
 });
 
-test("AI visibility articles answer a natural product-fit question with matching FAQ schema", () => {
+test("Search visibility articles answer a natural product-fit question with matching FAQ schema", () => {
   const questions = {
     "what-a-website-maker-does-12-task-example": "Can Front Step Sites make my website for me?",
     "best-web-builder-sites-for-a-small-business": "Who writes the text?",
@@ -1006,7 +1006,7 @@ test("AI visibility articles answer a natural product-fit question with matching
   }
 });
 
-test("AI visibility answers retain product fit while target llms descriptions explain their pages", () => {
+test("Search visibility answers retain product fit while target llms descriptions explain their pages", () => {
   const slugs = [
     "what-a-website-maker-does-12-task-example",
     "best-web-builder-sites-for-a-small-business",
@@ -1042,12 +1042,12 @@ test("October 11 definition findings remain in their intended content regions", 
   const domain = read("blog/who-owns-your-domain-name-and-why-it-matters/index.html");
   assert.match(domain, /<h1>Website Domain Ownership: Who Controls Your Domain\?<\/h1>\n<p class="direct-answer">Domain ownership is /);
 
-  const aiCheck = read("blog/how-to-check-what-ai-assistants-say-about-your-business/index.html");
-  assert.match(aiCheck, /<\/aside>\n<p>An AI-assistant business check is /);
+  const aiCheck = read("blog/how-to-check-what-search-results-say-about-your-business/index.html");
+  assert.match(aiCheck, /<\/aside>\n<p>A search-results business check is /);
 });
 
-test("October 11 AI strategy pages include the requested schema guidance and reciprocal links", () => {
-  const structured = read("blog/structured-data-for-ai-search-what-small-businesses-need/index.html");
+test("October 11 Search strategy pages include the requested schema guidance and reciprocal links", () => {
+  const structured = read("blog/structured-data-for-local-search-what-small-businesses-need/index.html");
   assert.match(structured, /<\/aside>\n<p>Structured data is [^<]*LocalBusiness, FAQPage, and Service schema/);
   assert.match(structured, /<h2 id="which-schema-types-to-use-and-when">Which schema types to use and when<\/h2>/);
   for (const schemaType of ["LocalBusiness", "Service", "FAQPage"]) {
@@ -1079,9 +1079,9 @@ test("October 23 indexation targets have canonical, sitemap, robots, and request
   const slugs = [
     "what-website-hosting-is-in-plain-english",
     "who-owns-your-domain-name-and-why-it-matters",
-    "why-consistent-business-information-matters-for-ai-answers",
+    "why-consistent-business-information-matters-for-search",
     "why-your-small-business-website-should-be-built-for-phones-first",
-    "writing-website-content-ai-assistants-can-quote",
+    "writing-clear-website-content-for-customers",
     "yelp-nextdoor-and-angi-which-listings-are-worth-your-time",
     "html-website-development-when-custom-code-fits",
     "small-business-website-cost",
@@ -1098,9 +1098,9 @@ test("October 23 indexation targets have canonical, sitemap, robots, and request
 
   for (const slug of [
     "what-website-hosting-is-in-plain-english",
-    "why-consistent-business-information-matters-for-ai-answers",
+    "why-consistent-business-information-matters-for-search",
     "why-your-small-business-website-should-be-built-for-phones-first",
-    "writing-website-content-ai-assistants-can-quote",
+    "writing-clear-website-content-for-customers",
     "yelp-nextdoor-and-angi-which-listings-are-worth-your-time",
     "html-website-development-when-custom-code-fits",
     "small-business-website-cost",
@@ -1108,9 +1108,9 @@ test("October 23 indexation targets have canonical, sitemap, robots, and request
 
   const requiredLinks = [
     ["blog/website-hosting-costs-297-three-year-budget/index.html", "what-website-hosting-is-in-plain-english"],
-    ["blog/ai-search/index.html", "why-consistent-business-information-matters-for-ai-answers"],
-    ["blog/ai-search/index.html", "writing-website-content-ai-assistants-can-quote"],
-    ["blog/structured-data-for-ai-search-what-small-businesses-need/index.html", "writing-website-content-ai-assistants-can-quote"],
+    ["blog/search-visibility/index.html", "why-consistent-business-information-matters-for-search"],
+    ["blog/search-visibility/index.html", "writing-clear-website-content-for-customers"],
+    ["blog/structured-data-for-local-search-what-small-businesses-need/index.html", "writing-clear-website-content-for-customers"],
     ["blog/nap-consistency-why-your-name-address-and-phone-must-match-everywhere/index.html", "yelp-nextdoor-and-angi-which-listings-are-worth-your-time"],
     ["blog/compare/index.html", "best-web-builder-sites-for-a-small-business"],
     ["blog/guides/index.html", "html-website-development-when-custom-code-fits"],
@@ -1144,7 +1144,7 @@ test("flagged read pages defer analytics and avoid late font swaps", () => {
     "blog/index.html",
     "blog/guides/index.html",
     "blog/bing-places-and-apple-business-connect-the-listings-most-businesses-sk/index.html",
-    "blog/how-ai-search-is-changing-how-customers-find-local-businesses/index.html",
+    "blog/how-modern-search-is-changing-how-customers-find-local-businesses/index.html",
     "blog/hvac-website-mistakes/index.html",
     "blog/cleaning-homepage-copy/index.html",
     "blog/how-to-leave-a-web-designer-and-keep-your-domain-and-site/index.html",

@@ -13,7 +13,7 @@ console.log('Plan comparisons: decimals, zero cost, equality and invalid inputs 
 
 const { readFileSync } = await import('node:fs');
 const html = readFileSync(new URL('../../index.html', import.meta.url), 'utf8');
-assert.ok(html.includes('href="https://app.frontstepsites.com/get-started">Start Launch — $99/yr</a>'));
+assert.ok(html.includes('href="https://app.frontstepsites.com/get-started">Start Launch, $99/yr</a>'));
 const section = html.slice(html.indexOf('<section id="plans"'), html.indexOf('</section>', html.indexOf('<section id="plans"')));
 assert.ok(section.includes('Both Launch and Grow include four marketing updates per Central calendar month'));
 assert.ok(!section.includes('?plan='));

@@ -1,9 +1,9 @@
 ---
-title: "Structured Data for AI Search: Small Business Guide"
+title: "Structured Data for Local Search: Small Business Guide"
 description: "Understand local business structured data, current FAQ and review rules, and the checks that keep your website facts accurate for customers and search."
-slug: structured-data-for-ai-search-what-small-businesses-need
-cluster: ai-search
-answer: "Structured data labels facts on your website so software can interpret them more easily. A small business should start with accurate business details that match its visible pages, then check the result. There is no special AI schema that guarantees recommendations, and review or FAQ markup does not automatically produce extra search features."
+slug: structured-data-for-local-search-what-small-businesses-need
+cluster: search-visibility
+answer: "Structured data labels facts on your website so software can interpret them more easily. A small business should start with accurate business details that match its visible pages, then check the result. There is no special schema that guarantees recommendations, and review or FAQ markup does not automatically produce extra search features."
 published: 2026-09-26
 updated: 2026-11-01
 ---
@@ -19,9 +19,9 @@ Structured data is machine-readable markup that labels facts on a web page so se
 | FAQPage | On a page where the same questions and complete answers are visible to visitors. | A visible FAQ asks how estimates work and gives the complete answer directly below it. |
 | BreadcrumbList | On a page with a visible breadcrumb trail that reflects the page's place in the site. | A tree-removal page shows and labels the trail Home, Services, Tree removal. |
 
-A LocalBusiness schema block gives software a machine-readable version of verified public facts such as a business name, phone number, hours, and service area. It can help AI systems interpret those facts, but it does not guarantee an AI answer, citation, ranking, or recommendation. Schema does not guarantee rich results or AI citations. The [local-business schema guide](/blog/local-business-schema-markup-explained-simply/) explains the fields in plain English.
+A LocalBusiness schema block gives software a machine-readable version of verified public facts such as a business name, phone number, hours, and service area. It can help search systems interpret those facts, but it does not guarantee a search answer, citation, ranking, or recommendation. Schema does not guarantee rich results or search citations. The [local-business schema guide](/blog/local-business-schema-markup-explained-simply/) explains the fields in plain English.
 
-Once the labels match the page, make the visible explanation clear enough to reuse without extra context. The guide to [writing website content AI assistants can quote](/blog/writing-website-content-ai-assistants-can-quote/) covers that writing job.
+Once the labels match the page, make the visible explanation clear enough to reuse without extra context. The guide to [writing clear website content for customers](/blog/writing-clear-website-content-for-customers/) covers that writing job.
 
 ## Know what structured data actually adds
 
@@ -59,7 +59,7 @@ Before publishing, replace `LocalBusiness` with the [most specific accurate busi
 
 For a local business, LocalBusiness is a relevant category, with more specific types available for some trades. Google's [local business documentation](https://developers.google.com/search/docs/appearance/structured-data/local-business) explains supported details and recommends the most specific suitable type.
 
-These labels do not verify that you hold a license, make your business more experienced, or book appointments. Nor do you need a special AI version: Google says [special structured data is not required for its AI search features](https://developers.google.com/search/docs/appearance/ai-features). Ask what customer information the proposed work will describe before agreeing to an upgrade.
+These labels do not verify that you hold a license, make your business more experienced, or book appointments. Nor do you need a special version: Google says [special structured data is not required for its newer search features](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data). Ask what customer information the proposed work will describe before agreeing to an upgrade.
 
 ## Approve the business facts before adding labels
 
@@ -74,7 +74,7 @@ Give your website provider a short, checked list:
 
 For example, an electrician may take office calls during the week and arrange work by appointment. Labeling that business as open around the clock because the contact form always works would misrepresent the service.
 
-Read the visible page and the proposed data together. You should be able to point to the supporting information without opening an old brochure or asking someone to remember a previous policy. Our guide to [consistent business details](/blog/why-consistent-business-information-matters-for-ai-answers/) helps keep those facts aligned when staff, hours, or services change.
+Read the visible page and the proposed data together. You should be able to point to the supporting information without opening an old brochure or asking someone to remember a previous policy. Our guide to [consistent business details](/blog/why-consistent-business-information-matters-for-search/) helps keep those facts aligned when staff, hours, or services change.
 
 ## Handle locations and service areas honestly
 
@@ -90,7 +90,7 @@ A customer asking whether you remove old appliances needs an answer, whether or 
 
 Older advice about FAQ markup can be misleading. Google's update log says FAQ rich results stopped appearing in Search on May 7, 2026. The previous advice about limited eligibility for certain health and government websites is outdated. See the [Google Search documentation updates](https://developers.google.com/search/updates).
 
-That change does not make customer questions useless. It means you should not buy FAQ markup expecting that discontinued display. Our guide to [FAQ pages for customers and AI search](/blog/faq-pages-that-answer-customers-and-ai-search/) focuses on selecting questions worth answering. Start with what callers actually need to know.
+That change does not make customer questions useless. It means you should not buy FAQ markup expecting that discontinued display. Our guide to [FAQ pages for customers](/blog/faq-pages-that-answer-customer-questions/) focuses on selecting questions worth answering. Start with what callers actually need to know.
 
 ## Separate honest testimonials from review markup
 
@@ -108,7 +108,7 @@ If a provider proposes review markup, ask whose reviews are being described, whe
 4. Test the published URL, not only pasted sample code, and confirm that the live rendered page contains the intended JSON-LD.
 5. Recheck the visible page and markup after hours, phone, address, or service-area details change.
 
-The [consistent business information guide](/blog/why-consistent-business-information-matters-for-ai-answers/) explains how to keep those facts aligned across the website and other public profiles.
+The [consistent business information guide](/blog/why-consistent-business-information-matters-for-search/) explains how to keep those facts aligned across the website and other public profiles.
 
 ## Ask for a live check and a maintenance plan
 
@@ -120,9 +120,9 @@ Then agree on who updates those details. A seasonal schedule change should trigg
 
 ## Frequently asked questions
 
-### Does schema make ChatGPT cite my business?
+### Does schema make a search tool cite my business?
 
-No. Schema can help software interpret accurate facts, but it cannot make ChatGPT or another AI assistant cite, recommend, or rank a business.
+No. Schema can help software interpret accurate facts, but it cannot make a search tool cite, recommend, or rank a business.
 
 ### Should a service-area business publish its home address?
 
@@ -132,7 +132,7 @@ Not when the home address is private and customers are not served there. Omit th
 
 No, but you should approve the business information it contains. Ask your provider to show the facts in plain language and explain the purpose of each addition. You can check whether the hours and phone number are right without reading the underlying format.
 
-### Will structured data make an AI assistant recommend me?
+### Will structured data make a search tool recommend me?
 
 It cannot guarantee a recommendation. Treat it as a way to describe accurate information rather than a promise of placement. Be cautious if the proposal sells an outcome without naming the work involved.
 

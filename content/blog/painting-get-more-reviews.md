@@ -15,7 +15,7 @@ A review request sent while the kitchen is masked off can feel premature. So can
 
 Use that stage for all eligible customers, including those who raised concerns. Do not ask a private satisfaction question and send the public review link only to people who sound pleased. Your process should invite honest experiences rather than screen for praise.
 
-Painting projects sometimes close in stages. A cabinet job may involve returning doors, adjusting hardware, and addressing a punch list. Explain the outstanding work separately. Do not describe the project as finished merely because you want to send an automated review request.
+Painting projects sometimes close in stages. A cabinet job may involve returning doors, adjusting hardware, and addressing a punch list. Explain the outstanding work separately. Do not describe the project as finished merely because you want to send a scheduled review request.
 
 Decide who owns the ask. It might be the owner who completes the walkthrough or the office person who sends care information. Giving one person responsibility prevents the crew lead, estimator, and office from sending three competing messages.
 

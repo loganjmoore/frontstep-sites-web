@@ -67,9 +67,9 @@ For plumbing businesses, the [plumber review guide](/blog/plumbing-get-more-revi
 
 A sensible starting point is one invitation through the channel already used for that job. If the customer ignores it, that is not a problem you need to solve with repeated messages.
 
-Do not move from email to repeated texts and phone calls just to get a rating. If you are considering automated texts or email campaigns, check the applicable rules and the service provider's requirements before turning them on. A phone number collected for an appointment is not a reason to assume every use is appropriate.
+Do not move from email to repeated texts and phone calls just to get a rating. If you are considering scheduled texts or email campaigns, check the applicable rules and the service provider's requirements before turning them on. A phone number collected for an appointment is not a reason to assume every use is appropriate.
 
-Avoid sending review requests from several people. The technician, office manager, and automated invoice service may each believe they are making the only request. Assign ownership and check the messages a customer actually receives.
+Avoid sending review requests from several people. The technician, office manager, and invoicing service may each believe they are making the only request. Assign ownership and check the messages a customer actually receives.
 
 A small internal note that an invitation was sent can prevent duplicates. Keep that record limited to what your process needs, and respect anyone who asks you to stop contacting them.
 

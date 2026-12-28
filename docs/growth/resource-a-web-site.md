@@ -1,6 +1,6 @@
 # Downloadable website starter
 
-Work order 5458, target query `a web site`. The existing builder comparison article now provides a usable standalone HTML export instead of a planning-only widget. Customer contact becomes a phone/email link. No AI, publishing, hosting, forms, booking or payments are claimed. Answers remain on the page and in the downloaded file.
+Work order 5458, target query `a web site`. The existing builder comparison article now provides a usable standalone HTML export instead of a planning-only widget. Customer contact becomes a phone/email link. No software, publishing, hosting, forms, booking or payments are claimed. Answers remain on the page and in the downloaded file.
 
 Verified first build, unchanged repeat build, changed business-name rebuild, invalid contact recovery and stale-export disabling. Replacing the sandboxed iframe on changed output fixes the blank repeat-render defect observed in the actual browser. Phone export read back from Downloads exactly matches fictional input; email link and hostile markup escaping tested.
 

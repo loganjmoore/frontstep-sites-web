@@ -1360,75 +1360,75 @@
   "angle": "URLs, redirects, keeping content"
  },
  {
-  "slug": "how-ai-search-is-changing-how-customers-find-local-businesses",
-  "title": "How AI search is changing how customers find local businesses",
-  "cluster": "ai-search",
-  "angle": "ChatGPT, Google AI Overviews, voice assistants; what's known and what isn't; no made-up stats"
+  "slug": "how-modern-search-is-changing-how-customers-find-local-businesses",
+  "title": "How modern search is changing how customers find local businesses",
+  "cluster": "search-visibility",
+  "angle": "modern search tools, Google search summaries, voice assistants; what's known and what isn't; no made-up stats"
  },
  {
-  "slug": "how-to-show-up-when-someone-asks-chatgpt-for-a-local-service",
-  "title": "How to show up when someone asks ChatGPT for a local service",
-  "cluster": "ai-search",
+  "slug": "how-to-show-up-when-someone-searches-for-a-local-service",
+  "title": "How to show up when someone searches for a local service",
+  "cluster": "search-visibility",
   "angle": "clear facts on your site, consistent listings, reviews, structured data; honest about uncertainty"
  },
  {
-  "slug": "google-ai-overviews-and-local-businesses-what-to-do-now",
-  "title": "Google AI Overviews and local businesses: what to do now",
-  "cluster": "ai-search",
+  "slug": "google-search-summaries-and-local-businesses",
+  "title": "Google search summaries and local businesses: what to do now",
+  "cluster": "search-visibility",
   "angle": "answer-first content, FAQs, Business Profile, reviews"
  },
  {
   "slug": "what-is-geo-generative-engine-optimization-for-small-businesses",
   "title": "What is GEO (generative engine optimization) for small businesses?",
-  "cluster": "ai-search",
+  "cluster": "search-visibility",
   "angle": "plain-English definition, how it relates to SEO, practical steps"
  },
  {
-  "slug": "writing-website-content-ai-assistants-can-quote",
-  "title": "Writing website content AI assistants can quote",
-  "cluster": "ai-search",
+  "slug": "writing-clear-website-content-for-customers",
+  "title": "Writing clear website content for customers",
+  "cluster": "search-visibility",
   "angle": "answer-first paragraphs, specific facts, FAQs, structure"
  },
  {
-  "slug": "structured-data-for-ai-search-what-small-businesses-need",
-  "title": "Structured data for AI search: what small businesses need",
-  "cluster": "ai-search",
+  "slug": "structured-data-for-local-search-what-small-businesses-need",
+  "title": "Structured data for local search: what small businesses need",
+  "cluster": "search-visibility",
   "angle": "LocalBusiness, FAQ, reviews policies, what not to fake"
  },
  {
-  "slug": "why-consistent-business-information-matters-for-ai-answers",
-  "title": "Why consistent business information matters for AI answers",
-  "cluster": "ai-search",
+  "slug": "why-consistent-business-information-matters-for-search",
+  "title": "Why consistent business information matters for search",
+  "cluster": "search-visibility",
   "angle": "NAP, hours, services everywhere"
  },
  {
-  "slug": "how-reviews-influence-ai-recommendations-of-local-businesses",
-  "title": "How reviews influence AI recommendations of local businesses",
-  "cluster": "ai-search",
+  "slug": "how-reviews-influence-local-search-recommendations",
+  "title": "How reviews influence search recommendations of local businesses",
+  "cluster": "search-visibility",
   "angle": "what assistants can see; asking for specific reviews"
  },
  {
   "slug": "voice-search-for-local-businesses-what-still-matters",
   "title": "Voice search for local businesses: what still matters",
-  "cluster": "ai-search",
+  "cluster": "search-visibility",
   "angle": "near me, hours, phone"
  },
  {
   "slug": "what-llms-txt-is-and-whether-a-small-business-needs-one",
   "title": "What llms.txt is and whether a small business needs one",
-  "cluster": "ai-search",
+  "cluster": "search-visibility",
   "angle": "honest: optional, low effort"
  },
  {
-  "slug": "how-to-check-what-ai-assistants-say-about-your-business",
-  "title": "How to check what AI assistants say about your business",
-  "cluster": "ai-search",
+  "slug": "how-to-check-what-search-results-say-about-your-business",
+  "title": "How to check what search results say about your business",
+  "cluster": "search-visibility",
   "angle": "ask them, fix the sources they rely on"
  },
  {
-  "slug": "faq-pages-that-answer-customers-and-ai-search",
-  "title": "FAQ pages that answer customers and AI search",
-  "cluster": "ai-search",
+  "slug": "faq-pages-that-answer-customer-questions",
+  "title": "FAQ pages that answer customer questions",
+  "cluster": "search-visibility",
   "angle": "picking real questions, answer first, schema"
  },
  {
@@ -1731,7 +1731,7 @@
   "slug": "tiny-url-sites-compared-pick-by-link-job",
   "title": "Tiny URL Sites Compared: Pick by Link Job",
   "cluster": "compare",
-  "angle": "a use-case comparison of one-off, editable, branded, and automated short links, with redirect and provider-dependency checks"
+  "angle": "a use-case comparison of one-off, editable, branded, and bulk-created short links, with redirect and provider-dependency checks"
  },
  {
   "slug": "calculate-website-break-even-jobs",

@@ -1,30 +1,30 @@
 ---
 title: "What llms.txt is and if you need one"
-description: "Find out what llms.txt does, why it is optional for a local business, and which website fixes deserve attention before you pay for an AI search add-on."
+description: "Find out what llms.txt does, why it is optional for a local business, and which website fixes deserve attention before you pay for a search visibility add-on."
 slug: what-llms-txt-is-and-whether-a-small-business-needs-one
-cluster: ai-search
-answer: "An llms.txt file is an optional guide that points AI tools toward useful information on a website. It is a proposal, not a requirement for a local business website. Add one if it is simple to maintain and has a clear purpose, but fix missing services, incorrect business details, and broken contact forms first."
+cluster: search-visibility
+answer: "An llms.txt file is an optional guide that points some search tools toward useful information on a website. It is a proposal, not a requirement for a local business website. Add one if it is simple to maintain and has a clear purpose, but fix missing services, incorrect business details, and broken contact forms first."
 published: 2026-09-26
 updated: 2026-10-12
 ---
 
-An llms.txt file is an optional reading guide that points AI tools toward selected website content. A small business does not need one, and Google says it does not affect rankings in Google Search. Before paying for one, understand what it describes, who would use it, and how you will keep it accurate.
+An llms.txt file is an optional reading guide that points some search tools toward selected website content. A small business does not need one, and Google says it does not affect rankings in Google Search. Before paying for one, understand what it describes, who would use it, and how you will keep it accurate.
 
 ## Understand the purpose of the file
 
-The [llms.txt proposal](https://llmstxt.org/) describes a readable text guide with background information and links to useful resources. Its name refers to large language models, the systems behind many AI assistants. The proposal uses Markdown, a simple way to organize text with headings and links.
+The [llms.txt proposal](https://llmstxt.org/) describes a readable text guide with background information and links to useful resources. Its name refers to large language models, the systems behind many modern search tools. The proposal uses Markdown, a simple way to organize text with headings and links.
 
 Think of it as a suggested reading list for a tool that supports the format. A tool still has to find it, use it, and follow relevant links. Publishing a file does not establish that a particular assistant consulted it while answering a customer.
 
-Google is explicit about its own service: llms.txt does not help or harm visibility or rankings in Google Search. Its [current AI optimization guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says Search ignores these files for that purpose. That leaves room for other uses, but removes a reason to treat the file as a mandatory Google fix.
+Google is explicit about its own service: llms.txt does not help or harm visibility or rankings in Google Search. Its [current search optimization guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) says Search ignores these files for that purpose. That leaves room for other uses, but removes a reason to treat the file as a mandatory Google fix.
 
 ## Do not confuse a reading guide with access controls
 
 Several website features have similar technical names but different jobs. A sitemap helps describe pages available on your site. Robots.txt communicates crawler rules. Structured data labels page facts. The llms.txt proposal describes a guide to selected information, rather than a replacement for those tools.
 
-In particular, publishing a reading guide is not how you decide whether a provider can use your content for model training. For example, OpenAI documents separate controls for its search crawler and its training crawler in its [official crawler guidance](https://developers.openai.com/api/docs/bots). Search discovery and training are different uses.
+In particular, publishing a reading guide is not how you decide whether a provider can use your content for model training. For example, some providers document separate controls for its search crawler and its training crawler in its official crawler guidance. Search discovery and training are different uses.
 
-Ask your provider to explain any access changes separately from the new file. If you also want business facts labeled in your pages, read [structured data for small businesses](/blog/structured-data-for-ai-search-what-small-businesses-need/). You should know what each piece is meant to accomplish before agreeing to a bundle of technical work.
+Ask your provider to explain any access changes separately from the new file. If you also want business facts labeled in your pages, read [structured data for small businesses](/blog/structured-data-for-local-search-what-small-businesses-need/). You should know what each piece is meant to accomplish before agreeing to a bundle of technical work.
 
 ## Put direct customer problems first
 
@@ -38,7 +38,7 @@ Fix these problems before spending time on an optional file:
 - Hours that make appointment availability sound broader than it is.
 - A contact page that sends visitors to a place where customers are not received.
 
-For a garage door company, whether you repair broken springs is more useful information than a general claim about modern technology. For a cleaning service, clearly distinguishing recurring housekeeping from move-out work helps people request the right quote. Our guide to [how AI search affects local businesses](/blog/how-ai-search-is-changing-how-customers-find-local-businesses/) puts these basics in context.
+For a garage door company, whether you repair broken springs is more useful information than a general claim about modern technology. For a cleaning service, clearly distinguishing recurring housekeeping from move-out work helps people request the right quote. Our guide to [how modern search affects local businesses](/blog/how-modern-search-is-changing-how-customers-find-local-businesses/) puts these basics in context.
 
 ## Keep an optional guide brief and factual
 
@@ -58,9 +58,9 @@ For example, a mobile mechanic might point readers toward the work they perform 
 
 A provider should be able to explain the work without relying on your fear of falling behind. Ask which tool or workflow is expected to read the file, what information it will contain, and whether upkeep is included.
 
-Look for a concrete scope: creating the file, checking links, and maintaining it when your services change. Be cautious when a simple text file is presented as the main reason your business will appear in AI recommendations. A test showing that a tool can read a supplied file is not evidence that customers will discover you through it.
+Look for a concrete scope: creating the file, checking links, and maintaining it when your services change. Be cautious when a simple text file is presented as the main reason your business will appear in search recommendations. A test showing that a tool can read a supplied file is not evidence that customers will discover you through it.
 
-Use [checking what AI assistants say about your business](/blog/how-to-check-what-ai-assistants-say-about-your-business/) to investigate real errors. If an assistant repeats old hours from a directory, start with that source. A new reading guide on your website does not directly edit the directory that contains the wrong information.
+Use [checking what search results say about your business](/blog/how-to-check-what-search-results-say-about-your-business/) to investigate real errors. If an assistant repeats old hours from a directory, start with that source. A new reading guide on your website does not directly edit the directory that contains the wrong information.
 
 ## Maintain it with the pages it describes
 
@@ -68,7 +68,7 @@ A short optional file can still become stale. Suppose a painter stops offering c
 
 Make upkeep part of the same task as changing your website. Ask the provider to review the file after a rename, move, new phone number, service change, or page removal. Check that each link reaches the intended page without requiring an account.
 
-Keep important information on normal customer-facing pages too. Our guide to [writing clear content for AI assistants](/blog/writing-website-content-ai-assistants-can-quote/) starts with answers that people can read and verify. Your hours and service limits should not exist only in a file customers are unlikely to look for. If maintenance becomes a chore, reconsider whether the optional guide has a useful role.
+Keep important information on normal customer-facing pages too. Our guide to [writing clear content for customers](/blog/writing-clear-website-content-for-customers/) starts with answers that people can read and verify. Your hours and service limits should not exist only in a file customers are unlikely to look for. If maintenance becomes a chore, reconsider whether the optional guide has a useful role.
 
 ## Frequently asked questions
 
@@ -90,6 +90,6 @@ Yes, if the purpose is clear and upkeep is simple. Read it for accuracy and conf
 
 ## The short version
 
-An llms.txt file can provide a guide for tools that use the proposal, but it is optional for a local business. Correct your public information and test your contact process first. Add the file only when its purpose and maintenance are clear. For the wider picture, see the [AI search guides](/blog/ai-search/).
+An llms.txt file can provide a guide for tools that use the proposal, but it is optional for a local business. Correct your public information and test your contact process first. Add the file only when its purpose and maintenance are clear. For the wider picture, see the [search visibility guides](/blog/search-visibility/).
 
 If your priority is keeping the website itself current, [Front Step Sites](/) includes four coherent marketing updates per Central calendar month on its $99 a year plan, domain included.

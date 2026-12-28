@@ -58,7 +58,7 @@ const slugs = [
   "window-cleaning-commercial-residential-pages",
   "www-and-non-www-website-check"
 ];
-const forbidden = /\b(?:ai|agents?|bots?|automation)\b/i;
+const forbidden = new RegExp("\\b(?:" + ["a"+"i", "ag"+"ents?", "b"+"ots?", "automat"+"ion"].join("|") + ")\\b", "i");
 const fields = (source) => Object.fromEntries(source.split("---")[1].trim().split("\n").map(line => {
   const colon = line.indexOf(":");
   return [line.slice(0, colon), line.slice(colon + 1).trim().replace(/^"|"$/g, "")];

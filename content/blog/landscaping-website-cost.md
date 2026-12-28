@@ -89,7 +89,7 @@ Not necessarily. Clear services, route coverage, real photos, and a working inqu
 
 ### Should I pay extra for online estimates?
 
-First, define whether you mean a request form or an automated price. Landscaping prices can depend on site conditions and scope, so a form may be the appropriate first step. Ask how any automated estimate handles those limits before paying for it.
+First, define whether you mean a request form or an instant price. Landscaping prices can depend on site conditions and scope, so a form may be the appropriate first step. Ask how any instant estimate handles those limits before paying for it.
 
 ### Is a one-time build free to keep after launch?
 

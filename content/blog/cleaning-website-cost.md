@@ -49,7 +49,7 @@ Ask whether the proposal includes writing, photography, revisions, mobile checks
 
 Do not buy custom development just to show a service checklist or collect a few quote details. Ask the provider to explain what cannot be handled with a simpler page and why that limitation matters to your customers.
 
-## Separate a quote form from automated scheduling
+## Separate a quote form from online scheduling
 
 A quote form can ask for a town, property type, approximate size, cleaning frequency, and the work requested. You review the request and confirm scope, price, and availability. That is a manageable starting point for businesses whose jobs vary.
 

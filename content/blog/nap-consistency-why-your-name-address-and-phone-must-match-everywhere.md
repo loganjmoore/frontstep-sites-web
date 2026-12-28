@@ -77,7 +77,7 @@ A business move, new phone system, or ownership change is the right time to reop
 
 Keep access to important accounts under business control. Record which employee or provider manages each listing, without storing passwords in an ordinary shared document. When a provider leaves, confirm you can still sign in and make corrections.
 
-Accurate records can also reduce the contradictions people encounter in automated answers. That connection is covered in [why consistent business information matters for AI answers](/blog/why-consistent-business-information-matters-for-ai-answers/). Neither clean listings nor matching contact details guarantee a particular search position.
+Accurate records can also reduce the contradictions people encounter in search answers. That connection is covered in [why consistent business information matters for search](/blog/why-consistent-business-information-matters-for-search/). Neither clean listings nor matching contact details guarantee a particular search position.
 
 ## Frequently asked questions
 

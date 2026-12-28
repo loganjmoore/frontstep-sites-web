@@ -1,14 +1,14 @@
 ---
-title: Writing website content AI can quote
-description: Write clear website answers that customers and AI assistants can understand, with practical examples, checkable facts, useful FAQs, and honest limits.
-slug: writing-website-content-ai-assistants-can-quote
-cluster: ai-search
-answer: Write website content AI assistants can quote by answering a real customer question first, then adding specific facts and clear conditions. Use descriptive headings, readable text, and accurate business details. This makes your pages easier to understand and check, but no writing format can guarantee that an assistant will quote or recommend your business.
+title: Writing clear website content for customers
+description: Write clear website answers that customers and search engines can understand, with practical examples, checkable facts, useful FAQs, and honest limits.
+slug: writing-clear-website-content-for-customers
+cluster: search-visibility
+answer: Write clear website content by answering a real customer question first, then adding specific facts and clear conditions. Use descriptive headings, readable text, and accurate business details. This makes your pages easier to understand and check, but no writing format can guarantee that an assistant will quote or recommend your business.
 published: 2026-09-26
 updated: 2026-10-12
 ---
 
-Website content for AI assistants is public page copy written with direct answers, specific facts, clear conditions, and descriptive headings that people and software can understand. Start with the same information you would give a customer on the phone: what you do, where you work, and what happens next. Put that answer where people can find it, then explain the details without turning the page into a sales pitch.
+Clear website content is public page copy written with direct answers, specific facts, clear conditions, and descriptive headings that people and software can understand. Start with the same information you would give a customer on the phone: what you do, where you work, and what happens next. Put that answer where people can find it, then explain the details without turning the page into a sales pitch.
 
 ## Start with a question customers actually ask
 
@@ -46,9 +46,9 @@ Explain prices with their conditions. If a quote requires an inspection, say wha
 
 Publish your service descriptions and answers as readable text on the page. A picture of your service menu should not be the only place that names the work you do. A visitor should not need to download a brochure or submit a form to learn which towns you serve.
 
-Google says its AI search features use the usual search foundations, with no special AI markup required. Pages need to be indexed and eligible for a search snippet to qualify as supporting links, and inclusion is not guaranteed. See [Google's guidance on AI features](https://developers.google.com/search/docs/appearance/ai-features).
+Google says its newer search features use the usual search foundations, with no special markup required. Pages need to be indexed and eligible for a search snippet to qualify as supporting links, and inclusion is not guaranteed. See [Google's guidance on search features](https://developers.google.com/search/docs/appearance/featured-snippets).
 
-Ask your website provider whether your important pages are accessible to search engines and linked from your site navigation. Those checks are more concrete than buying a promise of automatic AI placement. If unfamiliar terms come up, our guide to [structured data for AI search](/blog/structured-data-for-ai-search-what-small-businesses-need/) explains what the extra page labels can and cannot do.
+Ask your website provider whether your important pages are accessible to search engines and linked from your site navigation. Those checks are more concrete than buying a promise of automatic search placement. If unfamiliar terms come up, our guide to [structured data for local search](/blog/structured-data-for-local-search-what-small-businesses-need/) explains what the extra page labels can and cannot do.
 
 ## Add FAQs that finish the customer's decision
 
@@ -56,7 +56,7 @@ Use FAQs for the questions left after the main explanation. A tree service page 
 
 Answer each question directly, then explain the condition or next step. "Stump grinding is quoted separately from tree removal" is useful if it matches your process. "Contact our friendly team for all your questions" makes the visitor do the work again.
 
-Keep FAQs close to the relevant service. You do not need the same list pasted onto every page. Collect new questions when customers repeatedly misunderstand a detail, and use [our FAQ writing guide](/blog/faq-pages-that-answer-customers-and-ai-search/) to turn them into short, practical answers.
+Keep FAQs close to the relevant service. You do not need the same list pasted onto every page. Collect new questions when customers repeatedly misunderstand a detail, and use [our FAQ writing guide](/blog/faq-pages-that-answer-customer-questions/) to turn them into short, practical answers.
 
 Read each answer aloud. If it sounds unlike something you would tell a customer, simplify it.
 
@@ -66,11 +66,11 @@ Assign someone to review the page when your hours, services, or policies change.
 
 When you test an assistant, ask a normal customer question about your business. Check any source links it provides and record the incorrect claim, the question, and the date. Correct the source you control, then check again later; repeating one prompt is not proof that every customer gets the same answer.
 
-Also ask whether the content helps real inquiries. Are customers calling about work you actually offer? Do they understand your service area? Those outcomes matter alongside mentions in an answer. Our guide to [checking what AI assistants say about your business](/blog/how-to-check-what-ai-assistants-say-about-your-business/) gives you a practical review routine.
+Also ask whether the content helps real inquiries. Are customers calling about work you actually offer? Do they understand your service area? Those outcomes matter alongside mentions in an answer. Our guide to [checking what search results say about your business](/blog/how-to-check-what-search-results-say-about-your-business/) gives you a practical review routine.
 
 ## Frequently asked questions
 
-### Can I guarantee that an AI assistant quotes my website?
+### Can I guarantee that a search tool quotes my website?
 
 No, you cannot choose which sources an assistant will use for a customer's question. Clear, accurate pages give readers useful information, but an assistant may use other sources or leave your business out. Treat a citation as an outcome to observe, not a promise to sell.
 

@@ -71,7 +71,7 @@ You can also use [Google Search Console to inspect your website](/blog/how-to-se
 
 ## Keep expectations realistic and maintain the details
 
-Google does not guarantee a special search appearance even when markup passes its tests. Treat the work as accurate labeling, not a promise of first place or a particular number of calls. That distinction also matters when considering [structured data for AI search](/blog/structured-data-for-ai-search-what-small-businesses-need/).
+Google does not guarantee a special search appearance even when markup passes its tests. Treat the work as accurate labeling, not a promise of first place or a particular number of calls. That distinction also matters when considering [structured data for local search](/blog/structured-data-for-local-search-what-small-businesses-need/).
 
 Be careful with promises of review stars. Google excludes self-serving LocalBusiness review snippets, including reviews about your own business shown through an embedded third-party widget. Its [review snippet rules](https://developers.google.com/search/docs/appearance/structured-data/review-snippet) explain this limitation.
 

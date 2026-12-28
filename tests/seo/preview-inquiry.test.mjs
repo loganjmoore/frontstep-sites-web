@@ -35,7 +35,7 @@ test("unpersonalized sample navigation is available outside the required-name fo
   assert.match(sampleForm[0], /\baction="\/plumber\/"/);
   assert.match(sampleForm[0], /\bmethod="get"/);
   assert.match(home, /name="n"[^>]*required/);
-  assert.match(home, /href="https:\/\/app\.frontstepsites\.com\/get-started">Start Launch — \$99\/yr/);
+  assert.match(home, /href="https:\/\/app\.frontstepsites\.com\/get-started">Start Launch, \$99\/yr/);
 });
 
 test("fictional plumber sample exposes the supplied phone and completes only after required fields", () => {
