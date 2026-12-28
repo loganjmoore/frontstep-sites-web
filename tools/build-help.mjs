@@ -67,7 +67,12 @@ function hubLd() {
 const helpPaths = () => [HELP + "/", ...help.articles.map((a) => HELP + "/" + a.slug + "/")];
 
 const HELP_CSS = ".help-summary{font-size:1.1em}.doc ol li,.doc ul li{margin:.35em 0}.doc h3{margin-top:1.2em}";
-const fullTitle = (t) => (/Help Center/.test(t) ? t : t + ' | Front Step Sites Help');
+const fullTitle = (t) => {
+  if (/Help Center/.test(t)) return t;
+  const full = t + ' | Front Step Sites Help';
+  // Drop the help suffix when it would push the title past 60 characters.
+  return full.length <= 60 || t.length > 60 ? full : t;
+};
 function page({ title, description, path, body, lds, crumb }) {
   return '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n'
   + "<title>" + esc(fullTitle(title)) + "</title>\n"
