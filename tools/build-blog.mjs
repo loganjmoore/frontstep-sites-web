@@ -1098,6 +1098,8 @@ function main() {
     { loc: "/", lastmod: unchangedDate("/") },
     { loc: "/privacy/", lastmod: "2026-10-08" },
     { loc: "/terms/", lastmod: unchangedDate("/terms/") },
+    { loc: "/websites/", lastmod: unchangedDate("/websites/") },
+    ...["tree-service", "lawn-care-landscaping", "pressure-washing", "roofing", "plumbing", "handyman", "fencing", "auto-detailing", "alabama-small-business"].map((slug) => ({ loc: `/websites/${slug}/`, lastmod: unchangedDate(`/websites/${slug}/`) })),
     { loc: "/blog/", lastmod: unchangedDate("/blog/") },
     { loc: "/blog/trades/", lastmod: unchangedDate("/blog/trades/") },
     ...hubClusters.map((h) => ({ loc: `/blog/${h.cluster}/`, lastmod: unchangedDate(`/blog/${h.cluster}/`) })),
@@ -1146,6 +1148,10 @@ function main() {
   llmsLines.push(`- [Front Step Sites](${SITE}/): Done-for-you websites for small businesses, $99 a year with the domain included and no setup fee.`);
   llmsLines.push(`- [Privacy policy](${SITE}/privacy/)`);
   llmsLines.push(`- [Terms of service](${SITE}/terms/)`);
+  llmsLines.push(`- [Websites by trade](${SITE}/websites/): Done-for-you websites for local service businesses, $99 a year with the domain included and no setup fee.`);
+  for (const [slug, name] of [["tree-service", "Tree service websites"], ["lawn-care-landscaping", "Lawn care and landscaping websites"], ["pressure-washing", "Pressure washing websites"], ["roofing", "Roofing company websites"], ["plumbing", "Plumber websites"], ["handyman", "Handyman websites"], ["fencing", "Fence company websites"], ["auto-detailing", "Auto detailing websites"], ["alabama-small-business", "Alabama small business websites"]]) {
+    llmsLines.push(`- [${name}](${SITE}/websites/${slug}/)`);
+  }
   llmsLines.push(`- [Blog](${SITE}/blog/): Practical, specific answers for small business owners about websites and local search.`);
   llmsLines.push(`- [Website Guides by Trade](${SITE}/blog/trades/): Choose your trade for practical website and local search guides.`);
   for (const h of hubClusters.sort((a, b) => a.name.localeCompare(b.name))) {
