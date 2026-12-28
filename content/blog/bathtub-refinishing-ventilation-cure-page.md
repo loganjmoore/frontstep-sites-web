@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "A bathtub refinishing (reglazing) page should explain your surface preparation, how you vent fumes out a window during spraying, how long the tub must cure before taking a shower (typically 24 to 48 hours), and which gentle cleaners keep the finish glossy for years."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "What a Bathtub Refinishing Website Should Explain"
 ---
 
 A bathtub refinishing (reglazing) page should explain your surface preparation, how you vent fumes out a window during spraying, how long the tub must cure before taking a shower (typically 24 to 48 hours), and which gentle cleaners keep the finish glossy for years.

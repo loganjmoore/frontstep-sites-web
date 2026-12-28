@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Many local service customers look up your website while standing in a sunny driveway or holding a flashlight in a basement. Use dark text on a clean light background, make buttons at least 44 pixels tall with clear spacing, and avoid tiny gray links or cramped pop-ups."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Making Your Website Easy to Use on a Phone Outdoors"
 ---
 
 Many local service customers look up your website while standing in a sunny driveway or holding a flashlight in a basement. Use dark text on a clean light background, make buttons at least 44 pixels tall with clear spacing, and avoid tiny gray links or cramped pop-ups.

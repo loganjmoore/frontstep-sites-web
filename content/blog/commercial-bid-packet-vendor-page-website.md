@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Create a clean `/commercial/` or `/property-managers/` page on your website summarizing your commercial scope, COI and workers' comp readiness, W-9 availability, after-hours scheduling capability, and a direct estimator email or phone line. Property managers vet vendors fast - give them every checkbox on one page."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Building a Commercial Vendor Page for Property Managers"
 ---
 
 Create a clean `/commercial/` or `/property-managers/` page on your website summarizing your commercial scope, COI and workers' comp readiness, W-9 availability, after-hours scheduling capability, and a direct estimator email or phone line. Property managers vet vendors fast - give them every checkbox on one page.

@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Turn on every room light, bring a bright LED work light angled from the side (not straight at shiny metal), wipe dust off the camera lens, and step back far enough to show the whole tidy installation rather than a tight blurry close-up. Clear mechanical photos prove craftsmanship immediately."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Taking Clear Website Photos in Dark Basements and Attics"
 ---
 
 Turn on every room light, bring a bright LED work light angled from the side (not straight at shiny metal), wipe dust off the camera lens, and step back far enough to show the whole tidy installation rather than a tight blurry close-up. Clear mechanical photos prove craftsmanship immediately.

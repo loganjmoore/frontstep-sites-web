@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Update your homepage headline, service-area list, footer address, contact page, and Google Business Profile as soon as your move date is confirmed. Keep your existing domain name if it is not tied to the old city, and clearly explain the transition so past customers are not confused."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Updating Your Website When Moving to a New City"
 ---
 
 Update your homepage headline, service-area list, footer address, contact page, and Google Business Profile as soon as your move date is confirmed. Keep your existing domain name if it is not tied to the old city, and clearly explain the transition so past customers are not confused.

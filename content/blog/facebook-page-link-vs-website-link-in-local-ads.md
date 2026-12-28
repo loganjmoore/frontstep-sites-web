@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Always link flyers, yard signs, Google profiles, and local ads to your own website rather than your Facebook page. Facebook frequently blocks non-logged-in visitors with login pop-ups and shows competitor ads right beside your page, whereas your website keeps the visitor focused solely on calling you."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Should Local Posts and Flyers Link to Facebook or Your Site?"
 ---
 
 Always link flyers, yard signs, Google profiles, and local ads to your own website rather than your Facebook page. Facebook frequently blocks non-logged-in visitors with login pop-ups and shows competitor ads right beside your page, whereas your website keeps the visitor focused solely on calling you.

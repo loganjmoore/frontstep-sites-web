@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Start by updating your own website first, then fix your primary profiles in order of importance: Google Business Profile, Apple Business Connect, Bing Places, Facebook, Yelp, Nextdoor, and Better Business Bureau. Consistent Name, Address, and Phone (NAP) details prevent lost calls and search confusion."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Cleaning Up Local Listings After a Phone or Address Change"
 ---
 
 Start by updating your own website first, then fix your primary profiles in order of importance: Google Business Profile, Apple Business Connect, Bing Places, Facebook, Yelp, Nextdoor, and Better Business Bureau. Consistent Name, Address, and Phone (NAP) details prevent lost calls and search confusion.

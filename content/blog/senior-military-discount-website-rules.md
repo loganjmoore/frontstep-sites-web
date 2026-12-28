@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Keep discount wording brief, respectful, and specific: state the discount amount or percentage, who qualifies, whether it applies to labor or full invoices, and that it should be mentioned when booking or before invoicing. Simple rules prevent awkward conversations at payment time."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Listing Senior, Military, or First-Responder Discounts"
 ---
 
 Keep discount wording brief, respectful, and specific: state the discount amount or percentage, who qualifies, whether it applies to labor or full invoices, and that it should be mentioned when booking or before invoicing. Simple rules prevent awkward conversations at payment time.

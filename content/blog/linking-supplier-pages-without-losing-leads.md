@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Link out to manufacturer color charts or product pages sparingly, always check where that link leads, and never send visitors to a manufacturer page featuring a prominent 'Find a Local Contractor' button that hands your hard-earned lead to competitors. Summarizing popular options directly on your own page keeps visitors with you."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Should a Contractor Website Link to Supplier Pages?"
 ---
 
 Link out to manufacturer color charts or product pages sparingly, always check where that link leads, and never send visitors to a manufacturer page featuring a prominent 'Find a Local Contractor' button that hands your hard-earned lead to competitors. Summarizing popular options directly on your own page keeps visitors with you.

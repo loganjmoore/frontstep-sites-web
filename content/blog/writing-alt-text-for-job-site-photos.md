@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Describe what is literally visible in the photo in one plain, natural sentence of 8 to 15 words - such as 'Freshly installed black aluminum fence around a sloped backyard in Gadsden'. Skip keyword stuffing and skip starting with 'Image of'."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Writing Useful Alt Text for Local Business Website Photos"
 ---
 
 Describe what is literally visible in the photo in one plain, natural sentence of 8 to 15 words - such as 'Freshly installed black aluminum fence around a sloped backyard in Gadsden'. Skip keyword stuffing and skip starting with 'Image of'.

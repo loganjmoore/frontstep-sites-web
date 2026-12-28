@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Show a street address on your Google Business Profile only if you have permanent signage and staff ready to greet walk-in customers during posted hours. If you travel to customers' homes or work from a home office, clear the address and list your cities or counties as a Service-Area Business instead."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Google Business Profile Service Area vs Storefront Setting"
 ---
 
 Show a street address on your Google Business Profile only if you have permanent signage and staff ready to greet walk-in customers during posted hours. If you travel to customers' homes or work from a home office, clear the address and list your cities or counties as a Service-Area Business instead.

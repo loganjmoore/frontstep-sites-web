@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Point yard sign and door hanger QR codes to your main homepage or a simple, fast-loading quote page on your own domain - never to a third-party link shortener that can expire or break. Make sure the page opens cleanly on mobile with your phone number and quote form right at the top."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Where a Yard Sign or Door Hanger QR Code Should Point"
 ---
 
 Point yard sign and door hanger QR codes to your main homepage or a simple, fast-loading quote page on your own domain - never to a third-party link shortener that can expire or break. Make sure the page opens cleanly on mobile with your phone number and quote form right at the top.

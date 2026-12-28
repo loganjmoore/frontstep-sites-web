@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "A paver patio page should explain what goes underneath the stones: proper excavation depth, compacted crushed stone base, bedding layer, polymeric joint sand, and slope away from the home's foundation. Showing your unseen base work justifies professional pricing against shortcuts that settle and heave."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "What a Paver Patio Website Should Explain About Base Prep"
 ---
 
 A paver patio page should explain what goes underneath the stones: proper excavation depth, compacted crushed stone base, bedding layer, polymeric joint sand, and slope away from the home's foundation. Showing your unseen base work justifies professional pricing against shortcuts that settle and heave.

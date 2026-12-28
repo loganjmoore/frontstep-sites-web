@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "A granite, quartz, or stone countertop page should walk homeowners through the exact four-stage timeline: slab selection, digital/laser templating (after cabinets are level and installed), shop fabrication, and installation day - including how you plan seam placement and plumbing reconnects."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "What a Countertop Website Should Explain About Templating"
 ---
 
 A granite, quartz, or stone countertop page should walk homeowners through the exact four-stage timeline: slab selection, digital/laser templating (after cabinets are level and installed), shop fabrication, and installation day - including how you plan seam placement and plumbing reconnects.

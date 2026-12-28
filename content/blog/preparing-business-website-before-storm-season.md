@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Before local storm season begins, publish or refresh a clear storm-response section covering the exact emergencies you handle (tarping, tree removal, backup power, water extraction, fence repair), confirm your phone number and form work on slow cell networks, and prepare a simple capacity notice in case call volume spikes."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Preparing Your Service Business Website Before Storm Season"
 ---
 
 Before local storm season begins, publish or refresh a clear storm-response section covering the exact emergencies you handle (tarping, tree removal, backup power, water extraction, fence repair), confirm your phone number and form work on slow cell networks, and prepare a simple capacity notice in case call volume spikes.

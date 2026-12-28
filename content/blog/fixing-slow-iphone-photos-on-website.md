@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Modern smartphone photos are often 4 to 8 megabytes each - way larger than a webpage needs. Resizing job photos to 1,200-1,600 pixels wide and saving them as compressed WebP or JPEG files under 200 KB keeps your site looking sharp while loading fast on spotty cell connections."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Why iPhone Photos Slow Down Small Business Websites"
 ---
 
 Modern smartphone photos are often 4 to 8 megabytes each - way larger than a webpage needs. Resizing job photos to 1,200-1,600 pixels wide and saving them as compressed WebP or JPEG files under 200 KB keeps your site looking sharp while loading fast on spotty cell connections.

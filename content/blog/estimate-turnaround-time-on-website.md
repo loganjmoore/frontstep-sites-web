@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Yes. Telling visitors when they will hear back - such as 'We reply within one business day' or 'Same-day callbacks during office hours' - reduces anxiety and keeps prospects from immediately calling the next listing on Google. Only promise a response window your team can consistently hit."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Should You Put Estimate Turnaround Time on Your Website?"
 ---
 
 Yes. Telling visitors when they will hear back - such as 'We reply within one business day' or 'Same-day callbacks during office hours' - reduces anxiety and keeps prospects from immediately calling the next listing on Google. Only promise a response window your team can consistently hit.

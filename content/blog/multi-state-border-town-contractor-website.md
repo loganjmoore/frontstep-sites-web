@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "List every county and major town you serve on both sides of the state line clearly on your homepage and service-area section, and display each state's contractor license number separately with its state label. If you only hold a license in one state, state clearly that you serve only that side of the border."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Setting Up a Service Website for a State-Border Area"
 ---
 
 List every county and major town you serve on both sides of the state line clearly on your homepage and service-area section, and display each state's contractor license number separately with its state label. If you only hold a license in one state, state clearly that you serve only that side of the border.

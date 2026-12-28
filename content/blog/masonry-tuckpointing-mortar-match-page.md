@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "A masonry and tuckpointing page should explain why matching mortar strength and color matters - especially on older brick homes where overly hard modern mortar causes bricks to crack and spall. Showing close-up before-and-after joints proves craftsmanship better than any slogan."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "What a Tuckpointing Website Should Explain About Mortar"
 ---
 
 A masonry and tuckpointing page should explain why matching mortar strength and color matters - especially on older brick homes where overly hard modern mortar causes bricks to crack and spall. Showing close-up before-and-after joints proves craftsmanship better than any slogan.

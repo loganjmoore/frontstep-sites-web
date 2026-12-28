@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Make your 404 page genuinely helpful instead of showing a blank server error: keep your normal site header and phone number visible, explain plainly that the page moved or could not be found, and list clear links to your homepage, core services, and estimate request form."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "What a Small Business Website 404 Page Should Say"
 ---
 
 Make your 404 page genuinely helpful instead of showing a blank server error: keep your normal site header and phone number visible, explain plainly that the page moved or could not be found, and list clear links to your homepage, core services, and estimate request form.

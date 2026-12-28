@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Set a yearly calendar reminder to spend 30 minutes testing your website like a first-time homeowner on a cell phone: verify every phone link and contact form submission, check hours and service areas, remove outdated specials, confirm domain auto-renewal is on, and replace blurry old photos."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "The 30-Minute Annual Website Audit for Local Businesses"
 ---
 
 Set a yearly calendar reminder to spend 30 minutes testing your website like a first-time homeowner on a cell phone: verify every phone link and contact form submission, check hours and service areas, remove outdated specials, confirm domain auto-renewal is on, and replace blurry old photos.

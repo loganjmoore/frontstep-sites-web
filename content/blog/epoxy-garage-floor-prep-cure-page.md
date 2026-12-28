@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "An epoxy or polyaspartic garage floor page should focus heavily on mechanical concrete prep (diamond grinding, crack repair, and moisture checks), explain the exact coating layers, and state clearly when homeowners can walk on the floor and park hot tires back inside."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Explaining Floor Prep and Cure Times on an Epoxy Floor Site"
 ---
 
 An epoxy or polyaspartic garage floor page should focus heavily on mechanical concrete prep (diamond grinding, crack repair, and moisture checks), explain the exact coating layers, and state clearly when homeowners can walk on the floor and park hot tires back inside.

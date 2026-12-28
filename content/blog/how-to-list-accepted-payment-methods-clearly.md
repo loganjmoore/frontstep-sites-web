@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "List the exact payment methods you accept - such as major credit/debit cards, ACH bank transfer, check, or cash - in your FAQ or footer, and state any card-processing fee or deposit structure plainly before work begins. Clear payment expectations speed up on-time payment."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Listing Accepted Payment Methods on a Local Business Site"
 ---
 
 List the exact payment methods you accept - such as major credit/debit cards, ACH bank transfer, check, or cash - in your FAQ or footer, and state any card-processing fee or deposit structure plainly before work begins. Clear payment expectations speed up on-time payment.

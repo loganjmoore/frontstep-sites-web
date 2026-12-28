@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "A standby generator page should explain the difference between whole-home backup and managed essential-circuit panels, outline fuel requirements (natural gas vs. propane tank sizing), and walk through permits, pad placement, and startup testing. Clear scope attracts serious homeowners ready for a turnkey install."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "What a Generator Website Should Explain About Sizing"
 ---
 
 A standby generator page should explain the difference between whole-home backup and managed essential-circuit panels, outline fuel requirements (natural gas vs. propane tank sizing), and walk through permits, pad placement, and startup testing. Clear scope attracts serious homeowners ready for a turnkey install.

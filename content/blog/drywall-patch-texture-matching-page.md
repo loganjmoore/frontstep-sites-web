@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "A drywall repair page should focus on the three things homeowners care about most: invisible seam blending, accurate texture matching (smooth Level 5, orange peel, knockdown, or popcorn), and clean dust containment inside a lived-in home. Clarify whether priming and painting are included."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Drywall Repair Page: Texture Matching and Dust Control"
 ---
 
 A drywall repair page should focus on the three things homeowners care about most: invisible seam blending, accurate texture matching (smooth Level 5, orange peel, knockdown, or popcorn), and clean dust containment inside a lived-in home. Clarify whether priming and painting are included.

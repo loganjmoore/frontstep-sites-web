@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Write your cancellation policy in calm, plain English: state how much notice you ask for (such as 24 or 48 hours), how customers can reschedule easily by phone or text, and whether any fee or deposit rule applies to last-minute cancellations or lockouts. Friendly clarity works better than ALL-CAPS warnings."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Writing a Fair Cancellation and Rescheduling Policy"
 ---
 
 Write your cancellation policy in calm, plain English: state how much notice you ask for (such as 24 or 48 hours), how customers can reschedule easily by phone or text, and whether any fee or deposit rule applies to last-minute cancellations or lockouts. Friendly clarity works better than ALL-CAPS warnings.

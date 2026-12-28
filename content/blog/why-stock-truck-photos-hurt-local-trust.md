@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Homeowners hiring someone to enter their house or work on their property want to see who is actually pulling into their driveway. Generic stock photos of unbranded white vans and model-perfect technicians trigger instant skepticism, while even simple smartphone photos of your real crew and finished work build immediate local trust."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Why Stock Truck and Technician Photos Hurt Local Trust"
 ---
 
 Homeowners hiring someone to enter their house or work on their property want to see who is actually pulling into their driveway. Generic stock photos of unbranded white vans and model-perfect technicians trigger instant skepticism, while even simple smartphone photos of your real crew and finished work build immediate local trust.

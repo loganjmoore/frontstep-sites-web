@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Create a dedicated location page for your second office or branch only when you have a real staffed location or distinct service operation there. Give the page its own address, local phone number, hours, embedded map, and real neighborhood details rather than copying and pasting your first location's text."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Adding a Second Location Page to a Service Business Website"
 ---
 
 Create a dedicated location page for your second office or branch only when you have a real staffed location or distinct service operation there. Give the page its own address, local phone number, hours, embedded map, and real neighborhood details rather than copying and pasting your first location's text.

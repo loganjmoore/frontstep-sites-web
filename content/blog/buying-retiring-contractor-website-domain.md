@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Before closing the purchase of a retiring contractor's business, confirm that the seller actually owns the domain registrar account, website files, email accounts, and Google Business Profile - not an old web designer or agency. Transfer those digital assets into accounts in your name at closing."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Website and Domain Checks When Buying a Contractor Business"
 ---
 
 Before closing the purchase of a retiring contractor's business, confirm that the seller actually owns the domain registrar account, website files, email accounts, and Google Business Profile - not an old web designer or agency. Transfer those digital assets into accounts in your name at closing.

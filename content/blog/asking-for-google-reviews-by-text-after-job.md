@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Send a brief, personal text message within two hours of completing a job - right after the customer has walked the work and told you they are happy - including your direct Google review link. Keep the message to two short sentences and never offer discounts or gift cards in exchange for reviews."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "How to Ask for a Google Review by Text After a Job"
 ---
 
 Send a brief, personal text message within two hours of completing a job - right after the customer has walked the work and told you they are happy - including your direct Google review link. Keep the message to two short sentences and never offer discounts or gift cards in exchange for reviews.

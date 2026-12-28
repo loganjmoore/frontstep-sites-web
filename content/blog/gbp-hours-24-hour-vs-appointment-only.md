@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "List the exact hours when a customer can reliably reach your team or book a service - not 'Open 24 hours' unless someone genuinely answers the phone at 2 AM. Keep your website footer, contact page, and Google Business Profile hours identical, and update holiday hours a few days ahead."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Setting Accurate Business Hours on Your Site and Google"
 ---
 
 List the exact hours when a customer can reliably reach your team or book a service - not 'Open 24 hours' unless someone genuinely answers the phone at 2 AM. Keep your website footer, contact page, and Google Business Profile hours identical, and update holiday hours a few days ahead.

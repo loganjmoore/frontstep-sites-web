@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Keep your website tracking lightweight: measure only what helps you improve calls and quote requests - like page views, search queries in Google Search Console, and contact form submissions - and match your privacy policy honestly to whatever tools are actually installed on your site."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Keeping Small Business Website Analytics Privacy-Friendly"
 ---
 
 Keep your website tracking lightweight: measure only what helps you improve calls and quote requests - like page views, search queries in Google Search Console, and contact form submissions - and match your privacy policy honestly to whatever tools are actually installed on your site.

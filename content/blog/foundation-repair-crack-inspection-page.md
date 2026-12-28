@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "A trustworthy foundation repair page separates normal hairline shrinkage cracks from active structural signs (stair-step brick cracks, sticking doors, sloping floors, bowing basement walls), explains your repair methods in plain terms, and promises an honest inspection with real elevation measurements."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Writing a Reassuring, Non-Alarmist Foundation Repair Page"
 ---
 
 A trustworthy foundation repair page separates normal hairline shrinkage cracks from active structural signs (stair-step brick cracks, sticking doors, sloping floors, bowing basement walls), explains your repair methods in plain terms, and promises an honest inspection with real elevation measurements.

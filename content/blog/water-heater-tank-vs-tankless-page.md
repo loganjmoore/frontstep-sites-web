@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Build a plain-English comparison page covering standard tank vs. tankless water heaters across four practical factors: upfront installation cost, utility requirements (gas line size, venting, or electrical panel capacity), hot water demand, and routine maintenance. Honest pros and cons win replacement leads."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Writing a Tank vs Tankless Water Heater Comparison Page"
 ---
 
 Build a plain-English comparison page covering standard tank vs. tankless water heaters across four practical factors: upfront installation cost, utility requirements (gas line size, venting, or electrical panel capacity), hot water demand, and routine maintenance. Honest pros and cons win replacement leads.

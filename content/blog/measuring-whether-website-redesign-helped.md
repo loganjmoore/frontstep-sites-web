@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Compare 60 to 90 days of real business metrics before and after your redesign - specifically qualified phone calls, contact form inquiries, Google Search Console clicks, and booked jobs - while checking for accidental broken links or dropped pages. A prettier site that brings fewer calls is not an upgrade."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "How to Tell if a Website Redesign Actually Helped"
 ---
 
 Compare 60 to 90 days of real business metrics before and after your redesign - specifically qualified phone calls, contact form inquiries, Google Search Console clicks, and booked jobs - while checking for accidental broken links or dropped pages. A prettier site that brings fewer calls is not an upgrade.

@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Keep your top navigation bar clean with your logo, menu links, phone number, and quote button. Put your primary service area ('Serving Gadsden & Etowah County') in your homepage opening section, and place your full weekly hours in the site footer and contact page where visitors naturally look."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Should Business Hours Go in Your Header or Footer?"
 ---
 
 Keep your top navigation bar clean with your logo, menu links, phone number, and quote button. Put your primary service area ('Serving Gadsden & Etowah County') in your homepage opening section, and place your full weekly hours in the site footer and contact page where visitors naturally look.

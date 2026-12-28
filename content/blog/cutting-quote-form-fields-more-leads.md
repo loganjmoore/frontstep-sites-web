@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Keep your website quote form to 4 or 5 simple fields: Name, Phone Number (or Email), City/ZIP Code, Service Needed, and a short message box. Cut full street address, budget dropdowns, 'How did you hear about us?' required menus, and account logins that cause busy phone visitors to abandon the form."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Which Fields to Cut From a Small Business Quote Form"
 ---
 
 Keep your website quote form to 4 or 5 simple fields: Name, Phone Number (or Email), City/ZIP Code, Service Needed, and a short message box. Cut full street address, budget dropdowns, 'How did you hear about us?' required menus, and account logins that cause busy phone visitors to abandon the form.

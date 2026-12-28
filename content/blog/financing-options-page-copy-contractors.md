@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Keep your financing page simple: state which project types qualify, explain that financing is offered through a third-party lender subject to credit approval, and avoid quoting exact monthly payments unless you include the full required disclosures. Link directly to your estimate request so homeowners know the exact project cost first."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Writing a Financing Options Page for a Contractor Website"
 ---
 
 Keep your financing page simple: state which project types qualify, explain that financing is offered through a third-party lender subject to credit approval, and avoid quoting exact monthly payments unless you include the full required disclosures. Link directly to your estimate request so homeowners know the exact project cost first.

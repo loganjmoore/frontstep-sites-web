@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Set your Google Business Profile primary category to the single most specific label that describes your main revenue service (such as 'Plumber' or 'Roofing contractor'), then add 2 to 5 secondary categories only for real core services you actively advertise on your website. Avoid stuffing unrelated categories."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Choosing Google Business Profile Primary Categories"
 ---
 
 Set your Google Business Profile primary category to the single most specific label that describes your main revenue service (such as 'Plumber' or 'Roofing contractor'), then add 2 to 5 secondary categories only for real core services you actively advertise on your website. Avoid stuffing unrelated categories.

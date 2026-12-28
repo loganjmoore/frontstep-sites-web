@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Keep one permanent `/specials/` or `/seasonal-offers/` URL and swap the active offer in place as seasons change - rather than creating and deleting one-off URLs every quarter. When no special is running, display a clean note about your everyday fair pricing and estimate request."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Retiring Seasonal Promotions Without Broken Links"
 ---
 
 Keep one permanent `/specials/` or `/seasonal-offers/` URL and swap the active offer in place as seasons change - rather than creating and deleting one-off URLs every quarter. When no special is running, display a clean note about your everyday fair pricing and estimate request.

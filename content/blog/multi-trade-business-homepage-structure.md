@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Group your services into 2 to 4 clear top-level categories above the fold, give each trade its own dedicated service page, and use one concise headline that covers your core promise. Avoid cramming 25 tiny service bullets into a single wall of text."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Organizing a Homepage When Your Business Offers Many Trades"
 ---
 
 Group your services into 2 to 4 clear top-level categories above the fold, give each trade its own dedicated service page, and use one concise headline that covers your core promise. Avoid cramming 25 tiny service bullets into a single wall of text.

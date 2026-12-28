@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Use your pressure washing website to explain which surfaces get gentle low-pressure soft washing (vinyl siding, stucco, painted wood, roof shingles) and which get high-pressure surface cleaning (concrete driveways, brick walkways, stone patios). Explaining surface safety directly addresses homeowners' biggest fear."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Explaining Soft Washing vs Pressure Washing on Your Website"
 ---
 
 Use your pressure washing website to explain which surfaces get gentle low-pressure soft washing (vinyl siding, stucco, painted wood, roof shingles) and which get high-pressure surface cleaning (concrete driveways, brick walkways, stone patios). Explaining surface safety directly addresses homeowners' biggest fear.

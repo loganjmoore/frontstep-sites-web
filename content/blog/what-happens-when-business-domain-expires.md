@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "When a domain expires, your website and domain email usually stop working within hours, and the domain enters a registrar grace period (often around 30 days) where you can still renew at the normal rate. Act immediately - once it enters the Redemption Period, recovery fees jump sharply, and after auction it may be gone permanently."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "What Happens When a Small Business Domain Expires"
 ---
 
 When a domain expires, your website and domain email usually stop working within hours, and the domain enters a registrar grace period (often around 30 days) where you can still renew at the normal rate. Act immediately - once it enters the Redemption Period, recovery fees jump sharply, and after auction it may be gone permanently.

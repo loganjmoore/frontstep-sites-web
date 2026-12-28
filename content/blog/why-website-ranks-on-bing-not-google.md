@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Bing often indexes small new websites faster than Google, while Google takes longer to evaluate new domains, check for thin or duplicate content, and verify local trust signals. Check Google Search Console first to confirm your pages are indexed and free of accidental `noindex` tags or sitemap errors."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Why Your Website Shows on Bing but Not Google"
 ---
 
 Bing often indexes small new websites faster than Google, while Google takes longer to evaluate new domains, check for thin or duplicate content, and verify local trust signals. Check Google Search Console first to confirm your pages are indexed and free of accidental `noindex` tags or sitemap errors.

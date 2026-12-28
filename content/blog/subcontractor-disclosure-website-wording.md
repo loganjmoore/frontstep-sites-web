@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "State plainly which work your own crew performs and when you bring in vetted, licensed trade partners for specialty scopes like electrical or plumbing. Homeowners appreciate honesty far more than discovering an unexpected crew in their driveway on day one."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Explaining Subcontractors Honestly on a Contractor Website"
 ---
 
 State plainly which work your own crew performs and when you bring in vetted, licensed trade partners for specialty scopes like electrical or plumbing. Homeowners appreciate honesty far more than discovering an unexpected crew in their driveway on day one.

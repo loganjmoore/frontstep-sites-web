@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Wait until your frustration cools, verify the facts from your job notes, and write a brief, polite public reply acknowledging the customer's concern and inviting them to call your office directly to resolve it. Future homeowners judge you far more on your professionalism under pressure than on a single unhappy comment."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Responding to a Negative Yelp Review Without Hurting Trust"
 ---
 
 Wait until your frustration cools, verify the facts from your job notes, and write a brief, polite public reply acknowledging the customer's concern and inviting them to call your office directly to resolve it. Future homeowners judge you far more on your professionalism under pressure than on a single unhappy comment.

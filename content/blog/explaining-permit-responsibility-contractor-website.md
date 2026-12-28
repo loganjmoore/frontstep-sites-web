@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "State clearly on relevant service pages that required city or county building permits are pulled in accordance with local code, explain whether permit fees are itemized separately or included in the written estimate, and remind homeowners why proper permitting protects their insurance and future home sale."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Explaining Building Permits Clearly on a Contractor Website"
 ---
 
 State clearly on relevant service pages that required city or county building permits are pulled in accordance with local code, explain whether permit fees are itemized separately or included in the written estimate, and remind homeowners why proper permitting protects their insurance and future home sale.

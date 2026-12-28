@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "List the exact cities, counties, and typical driving radius you cover clearly on your homepage, service pages, and directly above your contact form. Adding a polite note for edge-of-area requests ('Projects outside our 25-mile radius may include a travel fee or minimum job size') filters poor-fit calls while keeping large profitable jobs open."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Telling Visitors Your Service-Area Boundaries Politely"
 ---
 
 List the exact cities, counties, and typical driving radius you cover clearly on your homepage, service pages, and directly above your contact form. Adding a polite note for edge-of-area requests ('Projects outside our 25-mile radius may include a travel fee or minimum job size') filters poor-fit calls while keeping large profitable jobs open.

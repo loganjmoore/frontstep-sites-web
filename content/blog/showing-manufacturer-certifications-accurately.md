@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Display manufacturer logos and certification titles only for active credentials you currently hold, use the exact official level name (such as 'Authorized Dealer' or 'Certified Installer'), and explain in one plain sentence what that certification actually means for the homeowner's warranty or installation quality."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Showing Manufacturer Certifications and Dealer Badges"
 ---
 
 Display manufacturer logos and certification titles only for active credentials you currently hold, use the exact official level name (such as 'Authorized Dealer' or 'Certified Installer'), and explain in one plain sentence what that certification actually means for the homeowner's warranty or installation quality.

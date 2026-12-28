@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "A local trade careers page should list open roles clearly, state realistic pay ranges and work schedules (including on-call expectations), explain what tools or vehicles you provide, and let candidates apply in two minutes from their phone without uploading a formal PDF resume."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "What to Put on a Careers Page to Hire Local Technicians"
 ---
 
 A local trade careers page should list open roles clearly, state realistic pay ranges and work schedules (including on-call expectations), explain what tools or vehicles you provide, and let candidates apply in two minutes from their phone without uploading a formal PDF resume.

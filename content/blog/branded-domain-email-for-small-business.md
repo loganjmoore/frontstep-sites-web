@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Using an email address on your own domain (such as `office@oakridgeplumbing.com`) looks established on trucks, cards, and estimates and lets you keep every customer thread under company control as you add office staff. You can connect it to the exact same inbox app you already use on your phone."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Why a Branded Domain Email Builds More Trust Than Gmail"
 ---
 
 Using an email address on your own domain (such as `office@oakridgeplumbing.com`) looks established on trucks, cards, and estimates and lets you keep every customer thread under company control as you add office staff. You can connect it to the exact same inbox app you already use on your phone.

@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Public contact forms attract mass junk submissions advertising web design, loans, and links. Reduce spam cleanly using a hidden honeypot field, basic time-to-submit checks, and simple server-side filtering - avoiding multi-step picture puzzles that frustrate older homeowners on phones."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Why Your Contact Form Gets Spam and How to Reduce It"
 ---
 
 Public contact forms attract mass junk submissions advertising web design, loans, and links. Reduce spam cleanly using a hidden honeypot field, basic time-to-submit checks, and simple server-side filtering - avoiding multi-step picture puzzles that frustrate older homeowners on phones.

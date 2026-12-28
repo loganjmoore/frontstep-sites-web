@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Check your Franchise Disclosure Document (FDD) and operations manual before registering a domain or launching a local website. Many franchises restrict independent domains and require franchisees to use corporate microsites, while others allow approved local pages that follow brand guidelines."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Can a Franchise Owner Build Their Own Local Website?"
 ---
 
 Check your Franchise Disclosure Document (FDD) and operations manual before registering a domain or launching a local website. Many franchises restrict independent domains and require franchisees to use corporate microsites, while others allow approved local pages that follow brand guidelines.

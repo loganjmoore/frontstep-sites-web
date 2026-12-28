@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Display a Better Business Bureau (BBB) Accredited Business seal or trade association badge only if your membership is currently active and your audience actually recognizes it. Keep badges small and tidy in your trust bar or footer - never crowd your homepage with ten blurry logos."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Should You Put BBB and Trade Badges on Your Site?"
 ---
 
 Display a Better Business Bureau (BBB) Accredited Business seal or trade association badge only if your membership is currently active and your audience actually recognizes it. Keep badges small and tidy in your trust bar or footer - never crowd your homepage with ten blurry logos.

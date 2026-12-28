@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Keep your permanent main local phone number visible in your site's core HTML, footer, and directory listings so Name, Address, and Phone (NAP) consistency stays intact. If you use call tracking, use dynamic number insertion only on your website or place a tracking number in Google Business Profile's primary slot with your main number in the additional phone slot."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Tracking Website Phone Calls Without Breaking Local SEO"
 ---
 
 Keep your permanent main local phone number visible in your site's core HTML, footer, and directory listings so Name, Address, and Phone (NAP) consistency stays intact. If you use call tracking, use dynamic number insertion only on your website or place a tracking number in Google Business Profile's primary slot with your main number in the additional phone slot.

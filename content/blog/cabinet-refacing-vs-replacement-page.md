@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Compare cabinet painting, cabinet refacing, and full replacement across three honest criteria: condition of the existing cabinet boxes, kitchen layout satisfaction, and project timeline. Helping homeowners pick the right option builds trust and attracts better-fit kitchen projects."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Writing a Cabinet Refacing vs Replacement Page"
 ---
 
 Compare cabinet painting, cabinet refacing, and full replacement across three honest criteria: condition of the existing cabinet boxes, kitchen layout satisfaction, and project timeline. Helping homeowners pick the right option builds trust and attracts better-fit kitchen projects.

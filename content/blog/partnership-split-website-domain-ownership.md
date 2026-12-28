@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Ownership of a business website and domain belongs to the business entity - not whichever partner happened to swipe their personal credit card at registration. Put registrar accounts under a shared business email, document digital assets in your operating agreement, and transfer access cleanly as part of any buyout."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Who Keeps the Website and Domain When Partners Split?"
 ---
 
 Ownership of a business website and domain belongs to the business entity - not whichever partner happened to swipe their personal credit card at registration. Put registrar accounts under a shared business email, document digital assets in your operating agreement, and transfer access cleanly as part of any buyout.

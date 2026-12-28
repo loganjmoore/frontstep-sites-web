@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "A stump grinding page should explain four details up front: 811 public utility marking before grinding, minimum gate width for your grinder, standard grind depth below grade, and what happens to the mound of wood chips afterward. Answering those four points cuts phone back-and-forth in half."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "What a Stump Grinding Page Should Say About Utilities"
 ---
 
 A stump grinding page should explain four details up front: 811 public utility marking before grinding, minimum gate width for your grinder, standard grind depth below grade, and what happens to the mound of wood chips afterward. Answering those four points cuts phone back-and-forth in half.

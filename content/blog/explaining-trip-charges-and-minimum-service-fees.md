@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "State your minimum service charge or trip fee calmly on your pricing and FAQ pages, explain what it covers (dispatching a stocked truck, licensed technician travel, and initial inspection), and note whether it covers the first block of labor or applies toward approved work. Honest upfront minimums save hours of unbillable phone time."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Explaining Trip Charges and Service Minimums on Your Site"
 ---
 
 State your minimum service charge or trip fee calmly on your pricing and FAQ pages, explain what it covers (dispatching a stocked truck, licensed technician travel, and initial inspection), and note whether it covers the first block of labor or applies toward approved work. Honest upfront minimums save hours of unbillable phone time.

@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Separate your workmanship warranty from the manufacturer's parts warranty, state the time period clearly, and note that full terms appear on the written estimate or invoice. Clear, plain wording builds confidence and prevents disputes later."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Writing Clear Warranty Wording on a Service Business Website"
 ---
 
 Separate your workmanship warranty from the manufacturer's parts warranty, state the time period clearly, and note that full terms appear on the written estimate or invoice. Clear, plain wording builds confidence and prevents disputes later.

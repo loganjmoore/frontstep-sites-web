@@ -690,9 +690,10 @@ ${relatedHtml}
 </article>`;
 
   // Keep the <title> under 60 characters: drop the brand suffix when it would not fit.
-  const fullTitle = `${article.title} | Front Step Sites`;
+  const baseTitle = article.seoTitle || article.title;
+  const fullTitle = `${baseTitle} | Front Step Sites`;
   return pageShell({
-    title: fullTitle.length < 60 ? fullTitle : article.title,
+    title: fullTitle.length < 60 ? fullTitle : baseTitle,
     description: article.description,
     canonical,
     ogType: "article",
@@ -951,6 +952,7 @@ function main() {
     articles.push({
       slug: data.slug,
       title: data.title,
+      seoTitle: data.seoTitle,
       h1: data.h1,
       description: data.description,
       cluster: data.cluster,

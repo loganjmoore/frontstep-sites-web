@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Upload clear, real photos of your team, lettered service trucks, clean job sites, and finished work to both your website and Google Business Profile. Skip outdated geotagging myths - real visual proof that you are an active local business converts far more callers than metadata tricks."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "What Photos to Upload to Your Website and Google Profile"
 ---
 
 Upload clear, real photos of your team, lettered service trucks, clean job sites, and finished work to both your website and Google Business Profile. Skip outdated geotagging myths - real visual proof that you are an active local business converts far more callers than metadata tricks.

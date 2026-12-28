@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "State clearly which visits are free estimates (such as planned installations, replacements, or defined projects) and which require a paid diagnostic or service call fee (such as troubleshooting an active breakdown). Spelling out the boundary up front attracts respectful customers and protects your technicians' time."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Explaining Free Estimates vs Paid Diagnostics on Your Site"
 ---
 
 State clearly which visits are free estimates (such as planned installations, replacements, or defined projects) and which require a paid diagnostic or service call fee (such as troubleshooting an active breakdown). Spelling out the boundary up front attracts respectful customers and protects your technicians' time.

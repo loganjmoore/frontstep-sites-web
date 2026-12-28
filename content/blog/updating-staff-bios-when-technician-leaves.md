@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Remove a former employee's photo, bio, and direct email address from your website promptly after they leave, and forward their company email address to your office inbox so active customer replies are never lost. Featuring the owner, leadership, and general crew photos keeps your About page accurate with minimal upkeep."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Handling Staff Bios on Your Website When Someone Leaves"
 ---
 
 Remove a former employee's photo, bio, and direct email address from your website promptly after they leave, and forward their company email address to your office inbox so active customer replies are never lost. Featuring the owner, leadership, and general crew photos keeps your About page accurate with minimal upkeep.

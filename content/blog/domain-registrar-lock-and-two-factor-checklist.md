@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Turn on domain transfer lock, enable two-factor authentication (2FA) on your registrar account, activate auto-renewal with an up-to-date backup card, and store your registrar login safely in a password manager. Those four 5-minute steps prevent almost every domain disaster small businesses face."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Protecting Your Business Domain From Hijacking or Expiry"
 ---
 
 Turn on domain transfer lock, enable two-factor authentication (2FA) on your registrar account, activate auto-renewal with an up-to-date backup card, and store your registrar login safely in a password manager. Those four 5-minute steps prevent almost every domain disaster small businesses face.

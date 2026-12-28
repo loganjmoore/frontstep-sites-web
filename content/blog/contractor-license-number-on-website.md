@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Put your contractor license number in your site footer so it appears on every page, and repeat it on your about and contact pages. Many states require license numbers in advertising, including websites, so check your state licensing board rules and keep the number exact."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Where to Put Your Contractor License Number on Your Website"
 ---
 
 Put your contractor license number in your site footer so it appears on every page, and repeat it on your about and contact pages. Many states require license numbers in advertising, including websites, so check your state licensing board rules and keep the number exact.

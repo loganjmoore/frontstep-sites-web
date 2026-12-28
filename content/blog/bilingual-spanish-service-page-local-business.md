@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Add a Spanish page to your website if you serve a community with Spanish-speaking homeowners and have someone on your team who can answer calls, write estimates, and handle follow-up in Spanish. Start with one clear summary page before translating your entire site."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Should a Local Service Business Add a Spanish Page?"
 ---
 
 Add a Spanish page to your website if you serve a community with Spanish-speaking homeowners and have someone on your team who can answer calls, write estimates, and handle follow-up in Spanish. Start with one clear summary page before translating your entire site.

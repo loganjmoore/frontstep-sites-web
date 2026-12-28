@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Add a short weather policy to your FAQ and service pages explaining which conditions require rescheduling (such as heavy rain, lightning, high winds, or freezing temperatures) and how you notify booked customers. Setting that expectation early prevents panicked calls every time the forecast turns gray."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Explaining Rain Delays and Weather Rescheduling on Your Site"
 ---
 
 Add a short weather policy to your FAQ and service pages explaining which conditions require rescheduling (such as heavy rain, lightning, high winds, or freezing temperatures) and how you notify booked customers. Setting that expectation early prevents panicked calls every time the forecast turns gray.

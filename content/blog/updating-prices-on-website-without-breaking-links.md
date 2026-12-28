@@ -6,6 +6,7 @@ cluster: "guides"
 answer: "Update prices directly on your existing pricing and service pages - never delete the page or change the URL to include the new year. Review every spot where a rate appears (homepage, service pages, FAQs, and Google profile) so old numbers do not linger on secondary pages."
 published: "2026-12-20"
 updated: "2026-12-20"
+seoTitle: "Updating Service Prices on Your Website Without Broken Links"
 ---
 
 Update prices directly on your existing pricing and service pages - never delete the page or change the URL to include the new year. Review every spot where a rate appears (homepage, service pages, FAQs, and Google profile) so old numbers do not linger on secondary pages.
