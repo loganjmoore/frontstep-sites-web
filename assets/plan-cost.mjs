@@ -33,6 +33,7 @@ if (typeof document !== 'undefined') {
     }
     output.replaceChildren(heading, list);
     output.hidden = false;
+    try { window.mooreAnalytics && window.mooreAnalytics.track('feature_used', { feature: 'annual_cost_calculator' }); } catch {}
   });
   input.disabled = false;
   form.querySelector('button').disabled = false;
