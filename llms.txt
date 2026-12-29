@@ -4,6 +4,7 @@
 
 ## Pages
 
+- [Website questions, answered](https://frontstepsites.com/answers/): Choosing and creating a website, common uses, and service boundaries.
 - [Front Step Sites](https://frontstepsites.com/): Done-for-you websites for small businesses, $99 a year with the domain included and no setup fee.
 - [Privacy policy](https://frontstepsites.com/privacy/)
 - [Terms of service](https://frontstepsites.com/terms/)

@@ -1138,6 +1138,7 @@ function main() {
   const unchangedDate = path => priorDates.get(`${SITE}${path}`) || today;
   const urls = [
     { loc: "/", lastmod: unchangedDate("/") },
+    { loc: "/answers/", lastmod: unchangedDate("/answers/") },
     { loc: "/privacy/", lastmod: "2026-10-08" },
     { loc: "/terms/", lastmod: unchangedDate("/terms/") },
     { loc: "/websites/", lastmod: unchangedDate("/websites/") },
@@ -1186,6 +1187,8 @@ function main() {
   );
   llmsLines.push("");
   llmsLines.push("## Pages");
+  llmsLines.push("");
+  llmsLines.push(`- [Website questions, answered](${SITE}/answers/): Choosing and creating a website, common uses, and service boundaries.`);
   llmsLines.push("");
   llmsLines.push(`- [Front Step Sites](${SITE}/): Done-for-you websites for small businesses, $99 a year with the domain included and no setup fee.`);
   llmsLines.push(`- [Privacy policy](${SITE}/privacy/)`);
