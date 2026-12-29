@@ -528,7 +528,7 @@ ${ogImage ? `<meta property="og:image" content="${escapeAttr(ogImage)}">\n` : ""
 <link rel="stylesheet" href="/assets/read.css">
 <style>${bodyHtml.includes("readable-table") ? ".doc .readable-table table{min-width:40rem}.doc .readable-table th,.doc .readable-table td{overflow-wrap:anywhere}" : ""}${bodyHtml.includes("mobile-wide-table") ? "@media(max-width:600px){.doc .mobile-wide-table table{min-width:44rem}}" : ""}${(bodyHtml.includes('id="site-plan-builder"') || bodyHtml.includes('data-website-resource=')) ? SITE_PLAN_CSS : ""}${bodyHtml.includes("data-website-resource=") ? RESOURCE_CSS : ""}${hasTradeExamples ? TRADE_EXAMPLES_CSS : ""}${bodyHtml.includes('id="plumber-profile-check"') ? PROFILE_CHECK_CSS : ""}${bodyHtml.includes('class="cleaning-example"') ? CLEANING_EXAMPLE_CSS : ""}${bodyHtml.includes('id="domain-control-check"') ? DOMAIN_CONTROL_CSS : ""}</style>
 ${jsonLd.map(jsonLdScript).join("\n")}
-<script defer src="/analytics-consent.js"></script>
+<script defer src="/analytics-consent.js"></script><script defer src="https://click-shield.loganjmoore.workers.dev/shield.js?site=frontstepsites"></script>
 <script defer src="/posthog-web.js"></script>
 <script defer src="/moore-product-analytics.js"></script>
 <script defer src="/assets/product-analytics.js"></script>
