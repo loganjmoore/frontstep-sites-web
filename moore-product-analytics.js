@@ -19,6 +19,8 @@
   var PIXEL = { PageView: 'page_view', CompleteRegistration: ['signup_step_completed', { step: 'account_created' }], StartTrial: 'trial_started', Subscribe: 'subscription_converted', Purchase: 'subscription_converted', Lead: ['first_key_action', { action: 'lead_form' }] };
   var ATTR_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid', 'msclkid'];
   var ATTR_STORE = 'moore_attribution_v1';
+  var OWNER_EMAIL = 'loganjmoore@gmail.com';
+  var excludedOwner = false;
   var EXPERIMENT_FLAGS = [];
   var config = null, ph = null, loading = false, started = false, queue = [], lastPath = null, identified = null;
   var safe = function (fn, fallback) { try { return fn(); } catch (e) { return fallback; } };
@@ -37,6 +39,7 @@
     if (!config) return 'pending';
     if (navigator.webdriver === true || /HeadlessChrome/.test(navigator.userAgent || '')) return 'declined';
     if (safe(function () { return localStorage.getItem('website_posthog_internal') === '1'; }, false)) return 'declined';
+    if (excludedOwner || safe(function () { return sessionStorage.getItem('website_posthog_internal') === '1'; }, false)) return 'declined';
     var keys = [];
     if (config.consentKey) keys.push(config.consentKey);
     (config.consentKeys || []).forEach(function (k) { keys.push(k); });
@@ -75,7 +78,7 @@
   function isSensitivePath() {
     var p = location.pathname;
     var list = (config && config.replayExcludePaths) || [];
-    return list.some(function (x) { return p.indexOf(x) === 0; }) || /kyc|\/portal\/|token|checkout\/stripe/i.test(p + location.search);
+    return list.some(function (x) { return p.indexOf(x) === 0; }) || /kyc|business[-_]?valid|bank|payout|payment[-_]?method|add[-_]?card|card[-_]?setup|billing[-_]?card|\/billing|\/checkout|\/pay(\/|$)|\/portal\/|token|stripe/i.test(p + location.search);
   }
 
   function loadLibrary(cb) {
@@ -98,6 +101,8 @@
           api_host: config.host || 'https://us.i.posthog.com',
           defaults: '2025-05-24',
           autocapture: true,
+          enable_heatmaps: true,
+          capture_exceptions: true,
           capture_pageview: false,
           capture_pageleave: true,
           persistence: 'localStorage+cookie',
@@ -155,6 +160,13 @@
 
   function identify(id, email, props) {
     if (!id) return;
+    var normalizedEmail = email && typeof email === 'string' ? email.trim().toLowerCase() : '';
+    if (normalizedEmail === OWNER_EMAIL || String(id).trim().toLowerCase() === OWNER_EMAIL) {
+      excludedOwner = true;
+      safe(function () { sessionStorage.setItem('website_posthog_internal', '1'); });
+      stop();
+      return;
+    }
     var state = consentState();
     if (state === 'declined') return;
     var key = String(id);
@@ -188,6 +200,7 @@
   // Public API
   var api = {
     track: capture,
+    captureException: function (err, props) { if (consentState() === 'declined') return false; safe(function () { if (ph && ph.captureException) ph.captureException(err, Object.assign({ product: config && config.product, page_path: location.pathname }, clean(props))); }); return true; },
     identify: identify,
     reset: function () { identified = null; safe(function () { ph && ph.reset(); }); },
     variant: variant,
