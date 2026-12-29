@@ -8,6 +8,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { pagePhoto, pagePhotoFigure } from "./page-photos.mjs";
 
 const WEB = fileURLToPath(new URL("..", import.meta.url));
 const CONTENT_DIR = join(WEB, "content", "blog");
@@ -699,7 +700,7 @@ function renderArticlePage(article, related, clusterName, clusterUrl) {
 ${renderCrumbs(crumbs)}
 <h1>${escapeHtml(article.h1 || article.title)}</h1>
 ${article.lead ? `<p class="direct-answer">${escapeHtml(article.lead)}</p>\n` : ""}<p class="updated">${article.author ? `By ${escapeHtml(article.author)} &middot; ` : ""}Updated ${formatDate(article.updated)}</p>
-${article.image ? `<figure class="doc-figure doc-cover"><img src="${escapeAttr(article.image)}" alt="${escapeAttr(article.imageAlt || "")}" width="1200" height="630" fetchpriority="high"></figure>\n` : ""}<aside class="tag-box"><span class="label">Short answer</span><p>${escapeHtml(article.answer)}</p></aside>${article.sitePlanner === "true" ? `\n${renderSitePlanBuilder()}` : ""}
+${article.image ? `<figure class="doc-figure doc-cover"><img src="${escapeAttr(article.image)}" alt="${escapeAttr(article.imageAlt || "")}" width="1200" height="630" fetchpriority="high"></figure>\n` : pagePhotoFigure(`/blog/${article.slug}/`)}<aside class="tag-box"><span class="label">Short answer</span><p>${escapeHtml(article.answer)}</p></aside>${article.sitePlanner === "true" ? `\n${renderSitePlanBuilder()}` : ""}
 ${article.resourceTool ? renderWebsiteResource(article.resourceTool) + "\n" : ""}${article.bodyHtml}
 ${article.launchCtaInBody === "true" ? "" : renderLaunchCta(article.launchCtaLabel)}
 ${relatedHtml}
@@ -760,7 +761,7 @@ function renderTradeDirectory(tradeRows) {
   const bodyHtml = `<article class="doc">
 ${renderCrumbs(crumbs)}
 <h1>Website guides by trade</h1>
-<p>Choose your trade for practical guidance about website content, local search, customer reviews, and the contact details customers need before they call or book.</p>
+${pagePhotoFigure("/blog/trades/")}<p>Choose your trade for practical guidance about website content, local search, customer reviews, and the contact details customers need before they call or book.</p>
 ${renderTradeList(tradeRows, true)}
 </article>`;
   return pageShell({
@@ -802,7 +803,7 @@ ${HUB_FAQ.map((f) => `<h3>${escapeHtml(f.question)}</h3>\n<p>${escapeHtml(f.answ
   const bodyHtml = `<article class="doc">
 ${renderCrumbs(crumbs)}
 <h1>${escapeHtml(clusterName)}</h1>
-<p class="updated">${articles.length} article${articles.length === 1 ? "" : "s"}</p>
+${pagePhotoFigure(`/blog/${cluster}/`)}<p class="updated">${articles.length} article${articles.length === 1 ? "" : "s"}</p>
 ${introHtml}<p>Front Step Sites is a done-for-you website service for small businesses, priced at $99 a year with the domain included and no setup fee. The ${escapeHtml(clusterName)} hub is a section of the Front Step Sites blog with ${articles.length} article${articles.length === 1 ? "" : "s"} of practical, specific guidance, with 4 coherent marketing updates per Central calendar month included on the Launch plan.</p>${cluster.startsWith("trades/") ? '\n<p>When a customer is ready to call, use the <a href="/blog/click-to-call-making-your-phone-number-work-on-every-page/">click-to-call guide</a> to make the phone number work from every page.</p>' : ""}${cluster === "trades/plumbing" ? '\n<p>See the plumbing sample beside a second fictional service-business design in <a href="/blog/trade-business-website-examples-8-sections-in-order/">the trade website examples walkthrough</a>.</p>' : ""}
 <ul class="article-list">
 ${articles.map((a) => `<li><a href="/blog/${a.slug}/">${escapeHtml(a.title)}</a><p>${escapeHtml(a.answer)}</p></li>`).join("\n")}
@@ -859,7 +860,7 @@ function renderBlogHub(tradeRows, guideRows, aiRows, compareRows, latestRows, fe
   const bodyHtml = `<article class="doc">
 ${renderCrumbs(crumbs)}
 <h1>The Front Step Sites blog</h1>
-<p>Front Step Sites is a done-for-you website service for small local businesses. This blog gives straight answers for owners about websites, local search, and getting found by customers. No jargon, no filler, checkable facts.</p>
+${pagePhotoFigure("/blog/")}<p>Front Step Sites is a done-for-you website service for small local businesses. This blog gives straight answers for owners about websites, local search, and getting found by customers. No jargon, no filler, checkable facts.</p>
 
 <div class="hub-rail">
   <h2>Start with these posts</h2>

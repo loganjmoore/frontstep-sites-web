@@ -1,0 +1,1718 @@
+{
+ "/privacy/": {
+  "src": "/assets/page-photos/website-design-laptop-2.webp",
+  "alt": "A laptop on a table"
+ },
+ "/terms/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/websites/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/websites/tree-service/": {
+  "src": "/assets/page-photos/tree-service-arborist-2.webp",
+  "alt": "The lumberjack working in a forest harvest of timber firewood as a renewable energy source agriculture and forestry theme people at work"
+ },
+ "/websites/lawn-care-landscaping/": {
+  "src": "/assets/page-photos/landscaping-garden-0.webp",
+  "alt": "Residential garden irrigation system building by professional landscaping and gardening technician"
+ },
+ "/websites/pressure-washing/": {
+  "src": "/assets/page-photos/pressure-washing-2.webp",
+  "alt": "Man in yellow jacket standing near gas pump"
+ },
+ "/websites/roofing/": {
+  "src": "/assets/page-photos/roofer-roofing-2.webp",
+  "alt": "A construction worker holding his head and having troubles at work"
+ },
+ "/websites/plumbing/": {
+  "src": "/assets/page-photos/plumber-2.webp",
+  "alt": "Plumbing and electrical work inside a wall under construction"
+ },
+ "/websites/handyman/": {
+  "src": "/assets/page-photos/handyman-tools-2.webp",
+  "alt": "A bunch of tools hanging on a wall"
+ },
+ "/websites/fencing/": {
+  "src": "/assets/page-photos/fence-installation-0.webp",
+  "alt": "Empty backyard with green grass and wood fence"
+ },
+ "/websites/auto-detailing/": {
+  "src": "/assets/page-photos/car-detailing-1.webp",
+  "alt": "Person polishing a blue cars hood with an orbital buffer"
+ },
+ "/websites/alabama-small-business/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/trades/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/trades/plumbing/": {
+  "src": "/assets/page-photos/plumber-2.webp",
+  "alt": "Plumbing and electrical work inside a wall under construction"
+ },
+ "/blog/trades/hvac/": {
+  "src": "/assets/page-photos/hvac-technician-air-conditioner-1.webp",
+  "alt": "Air conditioning checking and filter cleaning maintenance service"
+ },
+ "/blog/trades/electrical/": {
+  "src": "/assets/page-photos/electrician-2.webp",
+  "alt": "Linemen working on a utility pole with bucket truck"
+ },
+ "/blog/trades/roofing/": {
+  "src": "/assets/page-photos/roofer-roofing-1.webp",
+  "alt": "A couple of people that are on a roof"
+ },
+ "/blog/trades/landscaping/": {
+  "src": "/assets/page-photos/landscaping-garden-0.webp",
+  "alt": "Residential garden irrigation system building by professional landscaping and gardening technician"
+ },
+ "/blog/trades/auto-repair/": {
+  "src": "/assets/page-photos/mechanic-repairing-car-3.webp",
+  "alt": "Mechanic inspecting a car engine with hood open"
+ },
+ "/blog/trades/auto-detailing/": {
+  "src": "/assets/page-photos/car-detailing-1.webp",
+  "alt": "Person polishing a blue cars hood with an orbital buffer"
+ },
+ "/blog/trades/cleaning/": {
+  "src": "/assets/page-photos/house-cleaning-3.webp",
+  "alt": "Person wiping surface with paper towel"
+ },
+ "/blog/trades/handyman/": {
+  "src": "/assets/page-photos/handyman-tools-0.webp",
+  "alt": "Diy handyman toolkit carpenter hardware and tools"
+ },
+ "/blog/trades/pest-control/": {
+  "src": "/assets/page-photos/pest-control-2.webp",
+  "alt": "Pest control exterminator man spraying termite pesticide in office"
+ },
+ "/blog/trades/restaurant/": {
+  "src": "/assets/page-photos/restaurant-menu-0.webp",
+  "alt": "A table topped with lots of plates of food"
+ },
+ "/blog/trades/salon/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/trades/painting/": {
+  "src": "/assets/page-photos/house-painter-1.webp",
+  "alt": "A man painting a wall with a paint roller"
+ },
+ "/blog/trades/pressure-washing/": {
+  "src": "/assets/page-photos/pressure-washing-3.webp",
+  "alt": "A stream of water sprays from a building window"
+ },
+ "/blog/trades/tree-service/": {
+  "src": "/assets/page-photos/tree-service-arborist-0.webp",
+  "alt": "The lumberjack working in a forest harvest of timber firewood as a renewable energy source agriculture and forestry theme people at work"
+ },
+ "/blog/trades/garage-door/": {
+  "src": "/assets/page-photos/garage-door-2.webp",
+  "alt": "Garage door at a modern building"
+ },
+ "/blog/guides/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/search-visibility/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/compare/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/trades/locksmith/": {
+  "src": "/assets/page-photos/locksmith-keys-2.webp",
+  "alt": "A close up of a key on a door"
+ },
+ "/blog/trades/moving/": {
+  "src": "/assets/page-photos/moving-boxes-truck-1.webp",
+  "alt": "Many cardboard boxes lying in minibus with open door moving assistance cargo delivery concept"
+ },
+ "/blog/trades/appliance-repair/": {
+  "src": "/assets/page-photos/maintenance-worker-repair-2.webp",
+  "alt": "Man grinding metal tool in industrial machinery"
+ },
+ "/blog/plumbing-website-cost/": {
+  "src": "/assets/page-photos/plumber-0.webp",
+  "alt": "A person using one of tools while repairing or fixing parts of pipes"
+ },
+ "/blog/plumbing-more-calls-from-google/": {
+  "src": "/assets/page-photos/plumber-0.webp",
+  "alt": "A person using one of tools while repairing or fixing parts of pipes"
+ },
+ "/blog/plumbing-google-business-profile/": {
+  "src": "/assets/page-photos/plumber-3.webp",
+  "alt": "Close up of a red valve with a pressure gauge"
+ },
+ "/blog/plumbing-local-seo-checklist/": {
+  "src": "/assets/page-photos/plumber-0.webp",
+  "alt": "A person using one of tools while repairing or fixing parts of pipes"
+ },
+ "/blog/plumbing-website-mistakes/": {
+  "src": "/assets/page-photos/plumber-0.webp",
+  "alt": "A person using one of tools while repairing or fixing parts of pipes"
+ },
+ "/blog/plumbing-homepage-copy/": {
+  "src": "/assets/page-photos/plumber-0.webp",
+  "alt": "A person using one of tools while repairing or fixing parts of pipes"
+ },
+ "/blog/plumbing-get-more-reviews/": {
+  "src": "/assets/page-photos/plumber-2.webp",
+  "alt": "Plumbing and electrical work inside a wall under construction"
+ },
+ "/blog/plumbing-facebook-vs-website/": {
+  "src": "/assets/page-photos/plumber-2.webp",
+  "alt": "Plumbing and electrical work inside a wall under construction"
+ },
+ "/blog/plumbing-blog-ideas/": {
+  "src": "/assets/page-photos/plumber-1.webp",
+  "alt": "Exposed plumbing pipes and electrical conduit in a wall"
+ },
+ "/blog/website-hvac/": {
+  "src": "/assets/page-photos/hvac-technician-air-conditioner-0.webp",
+  "alt": "Rear view of a man cleaning air conditioning system"
+ },
+ "/blog/hvac-website-cost/": {
+  "src": "/assets/page-photos/hvac-technician-air-conditioner-2.webp",
+  "alt": "Man in blue denim jeans standing on gray wooden dock during daytime"
+ },
+ "/blog/hvac-more-calls-from-google/": {
+  "src": "/assets/page-photos/hvac-technician-air-conditioner-1.webp",
+  "alt": "Air conditioning checking and filter cleaning maintenance service"
+ },
+ "/blog/hvac-google-business-profile/": {
+  "src": "/assets/page-photos/hvac-technician-air-conditioner-3.webp",
+  "alt": "A man standing in front of a window in a living room"
+ },
+ "/blog/hvac-local-seo-checklist/": {
+  "src": "/assets/page-photos/hvac-technician-air-conditioner-0.webp",
+  "alt": "Rear view of a man cleaning air conditioning system"
+ },
+ "/blog/hvac-website-mistakes/": {
+  "src": "/assets/page-photos/hvac-technician-air-conditioner-3.webp",
+  "alt": "A man standing in front of a window in a living room"
+ },
+ "/blog/hvac-homepage-copy/": {
+  "src": "/assets/page-photos/hvac-technician-air-conditioner-2.webp",
+  "alt": "Man in blue denim jeans standing on gray wooden dock during daytime"
+ },
+ "/blog/hvac-get-more-reviews/": {
+  "src": "/assets/page-photos/hvac-technician-air-conditioner-0.webp",
+  "alt": "Rear view of a man cleaning air conditioning system"
+ },
+ "/blog/hvac-facebook-vs-website/": {
+  "src": "/assets/page-photos/hvac-technician-air-conditioner-0.webp",
+  "alt": "Rear view of a man cleaning air conditioning system"
+ },
+ "/blog/hvac-blog-ideas/": {
+  "src": "/assets/page-photos/hvac-technician-air-conditioner-0.webp",
+  "alt": "Rear view of a man cleaning air conditioning system"
+ },
+ "/blog/website-electrical/": {
+  "src": "/assets/page-photos/electrician-3.webp",
+  "alt": "Shallow focus photo of man fixing steel cable"
+ },
+ "/blog/electrical-website-cost/": {
+  "src": "/assets/page-photos/electrician-3.webp",
+  "alt": "Shallow focus photo of man fixing steel cable"
+ },
+ "/blog/electrical-more-calls-from-google/": {
+  "src": "/assets/page-photos/electrician-1.webp",
+  "alt": "Electrician testing electrical panel with multimeter"
+ },
+ "/blog/electrical-google-business-profile/": {
+  "src": "/assets/page-photos/electrician-3.webp",
+  "alt": "Shallow focus photo of man fixing steel cable"
+ },
+ "/blog/electrical-local-seo-checklist/": {
+  "src": "/assets/page-photos/electrician-3.webp",
+  "alt": "Shallow focus photo of man fixing steel cable"
+ },
+ "/blog/electrical-website-mistakes/": {
+  "src": "/assets/page-photos/electrician-3.webp",
+  "alt": "Shallow focus photo of man fixing steel cable"
+ },
+ "/blog/electrical-homepage-copy/": {
+  "src": "/assets/page-photos/electrician-2.webp",
+  "alt": "Linemen working on a utility pole with bucket truck"
+ },
+ "/blog/electrical-get-more-reviews/": {
+  "src": "/assets/page-photos/electrician-0.webp",
+  "alt": "Side view of caucasian energy plant worker in working clothes and with helmet on head turning on switch"
+ },
+ "/blog/electrical-facebook-vs-website/": {
+  "src": "/assets/page-photos/electrician-0.webp",
+  "alt": "Side view of caucasian energy plant worker in working clothes and with helmet on head turning on switch"
+ },
+ "/blog/electrical-blog-ideas/": {
+  "src": "/assets/page-photos/electrician-2.webp",
+  "alt": "Linemen working on a utility pole with bucket truck"
+ },
+ "/blog/website-roofing/": {
+  "src": "/assets/page-photos/roofer-roofing-2.webp",
+  "alt": "A construction worker holding his head and having troubles at work"
+ },
+ "/blog/roofing-website-cost/": {
+  "src": "/assets/page-photos/roofer-roofing-2.webp",
+  "alt": "A construction worker holding his head and having troubles at work"
+ },
+ "/blog/roofing-more-calls-from-google/": {
+  "src": "/assets/page-photos/roofer-roofing-0.webp",
+  "alt": "A couple of men standing on top of a roof"
+ },
+ "/blog/roofing-google-business-profile/": {
+  "src": "/assets/page-photos/roofer-roofing-2.webp",
+  "alt": "A construction worker holding his head and having troubles at work"
+ },
+ "/blog/roofing-local-seo-checklist/": {
+  "src": "/assets/page-photos/roofer-roofing-1.webp",
+  "alt": "A couple of people that are on a roof"
+ },
+ "/blog/roofing-website-mistakes/": {
+  "src": "/assets/page-photos/roofer-roofing-0.webp",
+  "alt": "A couple of men standing on top of a roof"
+ },
+ "/blog/roofing-homepage-copy/": {
+  "src": "/assets/page-photos/roofer-roofing-3.webp",
+  "alt": "A roof with a triangle shaped window on top of it"
+ },
+ "/blog/roofing-get-more-reviews/": {
+  "src": "/assets/page-photos/roofer-roofing-0.webp",
+  "alt": "A couple of men standing on top of a roof"
+ },
+ "/blog/roofing-facebook-vs-website/": {
+  "src": "/assets/page-photos/roofer-roofing-1.webp",
+  "alt": "A couple of people that are on a roof"
+ },
+ "/blog/roofing-blog-ideas/": {
+  "src": "/assets/page-photos/roofer-roofing-0.webp",
+  "alt": "A couple of men standing on top of a roof"
+ },
+ "/blog/website-landscaping/": {
+  "src": "/assets/page-photos/landscaping-garden-3.webp",
+  "alt": "A garden filled with lots of different types of flowers"
+ },
+ "/blog/landscaping-website-cost/": {
+  "src": "/assets/page-photos/landscaping-garden-0.webp",
+  "alt": "Residential garden irrigation system building by professional landscaping and gardening technician"
+ },
+ "/blog/landscaping-more-calls-from-google/": {
+  "src": "/assets/page-photos/landscaping-garden-2.webp",
+  "alt": "Plants topiary trimming by cordless trimmer closeup photo professional gardening theme"
+ },
+ "/blog/landscaping-google-business-profile/": {
+  "src": "/assets/page-photos/landscaping-garden-1.webp",
+  "alt": "A large green lawn with bushes and trees"
+ },
+ "/blog/landscaping-local-seo-checklist/": {
+  "src": "/assets/page-photos/landscaping-garden-2.webp",
+  "alt": "Plants topiary trimming by cordless trimmer closeup photo professional gardening theme"
+ },
+ "/blog/landscaping-website-mistakes/": {
+  "src": "/assets/page-photos/landscaping-garden-0.webp",
+  "alt": "Residential garden irrigation system building by professional landscaping and gardening technician"
+ },
+ "/blog/landscaping-homepage-copy/": {
+  "src": "/assets/page-photos/landscaping-garden-2.webp",
+  "alt": "Plants topiary trimming by cordless trimmer closeup photo professional gardening theme"
+ },
+ "/blog/landscaping-get-more-reviews/": {
+  "src": "/assets/page-photos/landscaping-garden-0.webp",
+  "alt": "Residential garden irrigation system building by professional landscaping and gardening technician"
+ },
+ "/blog/landscaping-facebook-vs-website/": {
+  "src": "/assets/page-photos/landscaping-garden-0.webp",
+  "alt": "Residential garden irrigation system building by professional landscaping and gardening technician"
+ },
+ "/blog/landscaping-blog-ideas/": {
+  "src": "/assets/page-photos/landscaping-garden-2.webp",
+  "alt": "Plants topiary trimming by cordless trimmer closeup photo professional gardening theme"
+ },
+ "/blog/website-auto-repair/": {
+  "src": "/assets/page-photos/mechanic-repairing-car-1.webp",
+  "alt": "Man in gray shirt sitting on red plastic chair"
+ },
+ "/blog/auto-repair-website-cost/": {
+  "src": "/assets/page-photos/mechanic-repairing-car-0.webp",
+  "alt": "A man is working on a car engine"
+ },
+ "/blog/auto-repair-more-calls-from-google/": {
+  "src": "/assets/page-photos/mechanic-repairing-car-0.webp",
+  "alt": "A man is working on a car engine"
+ },
+ "/blog/auto-repair-google-business-profile/": {
+  "src": "/assets/page-photos/mechanic-repairing-car-0.webp",
+  "alt": "A man is working on a car engine"
+ },
+ "/blog/auto-repair-local-seo-checklist/": {
+  "src": "/assets/page-photos/mechanic-repairing-car-0.webp",
+  "alt": "A man is working on a car engine"
+ },
+ "/blog/auto-repair-website-mistakes/": {
+  "src": "/assets/page-photos/mechanic-repairing-car-1.webp",
+  "alt": "Man in gray shirt sitting on red plastic chair"
+ },
+ "/blog/auto-repair-homepage-copy/": {
+  "src": "/assets/page-photos/mechanic-repairing-car-0.webp",
+  "alt": "A man is working on a car engine"
+ },
+ "/blog/auto-repair-get-more-reviews/": {
+  "src": "/assets/page-photos/mechanic-repairing-car-2.webp",
+  "alt": "Person holding red metal frame"
+ },
+ "/blog/auto-repair-facebook-vs-website/": {
+  "src": "/assets/page-photos/mechanic-repairing-car-0.webp",
+  "alt": "A man is working on a car engine"
+ },
+ "/blog/auto-repair-blog-ideas/": {
+  "src": "/assets/page-photos/mechanic-repairing-car-1.webp",
+  "alt": "Man in gray shirt sitting on red plastic chair"
+ },
+ "/blog/website-auto-detailing/": {
+  "src": "/assets/page-photos/car-detailing-0.webp",
+  "alt": "A skeleton sitting on the hood of a car"
+ },
+ "/blog/auto-detailing-website-cost/": {
+  "src": "/assets/page-photos/car-detailing-2.webp",
+  "alt": "Black car covered in soap suds during wash"
+ },
+ "/blog/auto-detailing-more-calls-from-google/": {
+  "src": "/assets/page-photos/car-detailing-3.webp",
+  "alt": "Mechanic pouring oil into car engine"
+ },
+ "/blog/auto-detailing-google-business-profile/": {
+  "src": "/assets/page-photos/car-detailing-0.webp",
+  "alt": "A skeleton sitting on the hood of a car"
+ },
+ "/blog/auto-detailing-local-seo-checklist/": {
+  "src": "/assets/page-photos/car-detailing-1.webp",
+  "alt": "Person polishing a blue cars hood with an orbital buffer"
+ },
+ "/blog/auto-detailing-website-mistakes/": {
+  "src": "/assets/page-photos/car-detailing-2.webp",
+  "alt": "Black car covered in soap suds during wash"
+ },
+ "/blog/auto-detailing-homepage-copy/": {
+  "src": "/assets/page-photos/car-detailing-3.webp",
+  "alt": "Mechanic pouring oil into car engine"
+ },
+ "/blog/auto-detailing-get-more-reviews/": {
+  "src": "/assets/page-photos/car-detailing-3.webp",
+  "alt": "Mechanic pouring oil into car engine"
+ },
+ "/blog/auto-detailing-facebook-vs-website/": {
+  "src": "/assets/page-photos/car-detailing-3.webp",
+  "alt": "Mechanic pouring oil into car engine"
+ },
+ "/blog/auto-detailing-blog-ideas/": {
+  "src": "/assets/page-photos/car-detailing-2.webp",
+  "alt": "Black car covered in soap suds during wash"
+ },
+ "/blog/website-cleaning/": {
+  "src": "/assets/page-photos/house-cleaning-1.webp",
+  "alt": "A woman in a green shirt and black gloves vacuuming a gray ottoman"
+ },
+ "/blog/cleaning-website-cost/": {
+  "src": "/assets/page-photos/house-cleaning-1.webp",
+  "alt": "A woman in a green shirt and black gloves vacuuming a gray ottoman"
+ },
+ "/blog/cleaning-more-calls-from-google/": {
+  "src": "/assets/page-photos/house-cleaning-2.webp",
+  "alt": "Modern white kitchen with island and bar stools"
+ },
+ "/blog/cleaning-website-mistakes/": {
+  "src": "/assets/page-photos/house-cleaning-0.webp",
+  "alt": "A person is cleaning the floor with a mop"
+ },
+ "/blog/cleaning-homepage-copy/": {
+  "src": "/assets/page-photos/house-cleaning-1.webp",
+  "alt": "A woman in a green shirt and black gloves vacuuming a gray ottoman"
+ },
+ "/blog/cleaning-get-more-reviews/": {
+  "src": "/assets/page-photos/house-cleaning-1.webp",
+  "alt": "A woman in a green shirt and black gloves vacuuming a gray ottoman"
+ },
+ "/blog/cleaning-facebook-vs-website/": {
+  "src": "/assets/page-photos/house-cleaning-0.webp",
+  "alt": "A person is cleaning the floor with a mop"
+ },
+ "/blog/cleaning-blog-ideas/": {
+  "src": "/assets/page-photos/house-cleaning-3.webp",
+  "alt": "Person wiping surface with paper towel"
+ },
+ "/blog/website-handyman/": {
+  "src": "/assets/page-photos/handyman-tools-2.webp",
+  "alt": "A bunch of tools hanging on a wall"
+ },
+ "/blog/handyman-website-cost/": {
+  "src": "/assets/page-photos/handyman-tools-1.webp",
+  "alt": "A couple of tools that are sitting on a table"
+ },
+ "/blog/handyman-more-calls-from-google/": {
+  "src": "/assets/page-photos/handyman-tools-1.webp",
+  "alt": "A couple of tools that are sitting on a table"
+ },
+ "/blog/handyman-google-business-profile/": {
+  "src": "/assets/page-photos/handyman-tools-1.webp",
+  "alt": "A couple of tools that are sitting on a table"
+ },
+ "/blog/handyman-local-seo-checklist/": {
+  "src": "/assets/page-photos/handyman-tools-3.webp",
+  "alt": "Red and silver hand tool"
+ },
+ "/blog/handyman-website-mistakes/": {
+  "src": "/assets/page-photos/handyman-tools-1.webp",
+  "alt": "A couple of tools that are sitting on a table"
+ },
+ "/blog/handyman-homepage-copy/": {
+  "src": "/assets/page-photos/handyman-tools-0.webp",
+  "alt": "Diy handyman toolkit carpenter hardware and tools"
+ },
+ "/blog/handyman-get-more-reviews/": {
+  "src": "/assets/page-photos/handyman-tools-3.webp",
+  "alt": "Red and silver hand tool"
+ },
+ "/blog/handyman-facebook-vs-website/": {
+  "src": "/assets/page-photos/handyman-tools-0.webp",
+  "alt": "Diy handyman toolkit carpenter hardware and tools"
+ },
+ "/blog/handyman-blog-ideas/": {
+  "src": "/assets/page-photos/handyman-tools-0.webp",
+  "alt": "Diy handyman toolkit carpenter hardware and tools"
+ },
+ "/blog/website-pest-control/": {
+  "src": "/assets/page-photos/pest-control-1.webp",
+  "alt": "Person feeding animal through green fence"
+ },
+ "/blog/pest-control-website-cost/": {
+  "src": "/assets/page-photos/pest-control-0.webp",
+  "alt": "Pest control exterminator man spraying termite pesticide in office"
+ },
+ "/blog/pest-control-more-calls-from-google/": {
+  "src": "/assets/page-photos/pest-control-0.webp",
+  "alt": "Pest control exterminator man spraying termite pesticide in office"
+ },
+ "/blog/pest-control-google-business-profile/": {
+  "src": "/assets/page-photos/pest-control-3.webp",
+  "alt": "A person is holding a spray gun"
+ },
+ "/blog/pest-control-local-seo-checklist/": {
+  "src": "/assets/page-photos/pest-control-2.webp",
+  "alt": "Pest control exterminator man spraying termite pesticide in office"
+ },
+ "/blog/pest-control-website-mistakes/": {
+  "src": "/assets/page-photos/pest-control-2.webp",
+  "alt": "Pest control exterminator man spraying termite pesticide in office"
+ },
+ "/blog/pest-control-homepage-copy/": {
+  "src": "/assets/page-photos/pest-control-2.webp",
+  "alt": "Pest control exterminator man spraying termite pesticide in office"
+ },
+ "/blog/pest-control-get-more-reviews/": {
+  "src": "/assets/page-photos/pest-control-3.webp",
+  "alt": "A person is holding a spray gun"
+ },
+ "/blog/pest-control-facebook-vs-website/": {
+  "src": "/assets/page-photos/pest-control-1.webp",
+  "alt": "Person feeding animal through green fence"
+ },
+ "/blog/pest-control-blog-ideas/": {
+  "src": "/assets/page-photos/pest-control-2.webp",
+  "alt": "Pest control exterminator man spraying termite pesticide in office"
+ },
+ "/blog/website-restaurant/": {
+  "src": "/assets/page-photos/restaurant-menu-0.webp",
+  "alt": "A table topped with lots of plates of food"
+ },
+ "/blog/restaurant-website-cost/": {
+  "src": "/assets/page-photos/restaurant-menu-3.webp",
+  "alt": "White printer paper on brown wooden table"
+ },
+ "/blog/restaurant-more-calls-from-google/": {
+  "src": "/assets/page-photos/restaurant-menu-2.webp",
+  "alt": "A person holding a picture frame over a table"
+ },
+ "/blog/restaurant-google-business-profile/": {
+  "src": "/assets/page-photos/restaurant-menu-3.webp",
+  "alt": "White printer paper on brown wooden table"
+ },
+ "/blog/restaurant-local-seo-checklist/": {
+  "src": "/assets/page-photos/restaurant-menu-0.webp",
+  "alt": "A table topped with lots of plates of food"
+ },
+ "/blog/restaurant-website-mistakes/": {
+  "src": "/assets/page-photos/restaurant-menu-2.webp",
+  "alt": "A person holding a picture frame over a table"
+ },
+ "/blog/restaurant-homepage-copy/": {
+  "src": "/assets/page-photos/restaurant-menu-3.webp",
+  "alt": "White printer paper on brown wooden table"
+ },
+ "/blog/restaurant-get-more-reviews/": {
+  "src": "/assets/page-photos/restaurant-menu-0.webp",
+  "alt": "A table topped with lots of plates of food"
+ },
+ "/blog/restaurant-facebook-vs-website/": {
+  "src": "/assets/page-photos/restaurant-menu-2.webp",
+  "alt": "A person holding a picture frame over a table"
+ },
+ "/blog/restaurant-blog-ideas/": {
+  "src": "/assets/page-photos/restaurant-menu-1.webp",
+  "alt": "Roasted ribs with sliced tomatoes and potatoes"
+ },
+ "/blog/website-salon/": {
+  "src": "/assets/page-photos/small-business-storefront-3.webp",
+  "alt": "Green leafed plant"
+ },
+ "/blog/salon-website-cost/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/salon-more-calls-from-google/": {
+  "src": "/assets/page-photos/small-business-storefront-0.webp",
+  "alt": "Coffee shop owner with open sign"
+ },
+ "/blog/salon-google-business-profile/": {
+  "src": "/assets/page-photos/small-business-storefront-2.webp",
+  "alt": "Man hanging open sign in shop"
+ },
+ "/blog/salon-local-seo-checklist/": {
+  "src": "/assets/page-photos/small-business-storefront-0.webp",
+  "alt": "Coffee shop owner with open sign"
+ },
+ "/blog/salon-website-mistakes/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/salon-homepage-copy/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/salon-get-more-reviews/": {
+  "src": "/assets/page-photos/small-business-storefront-2.webp",
+  "alt": "Man hanging open sign in shop"
+ },
+ "/blog/salon-facebook-vs-website/": {
+  "src": "/assets/page-photos/small-business-storefront-2.webp",
+  "alt": "Man hanging open sign in shop"
+ },
+ "/blog/salon-blog-ideas/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/website-painting/": {
+  "src": "/assets/page-photos/house-painter-0.webp",
+  "alt": "People painting house wall"
+ },
+ "/blog/painting-website-cost/": {
+  "src": "/assets/page-photos/house-painter-0.webp",
+  "alt": "People painting house wall"
+ },
+ "/blog/painting-more-calls-from-google/": {
+  "src": "/assets/page-photos/house-painter-0.webp",
+  "alt": "People painting house wall"
+ },
+ "/blog/painting-google-business-profile/": {
+  "src": "/assets/page-photos/house-painter-3.webp",
+  "alt": "Person applying tape to house window"
+ },
+ "/blog/painting-local-seo-checklist/": {
+  "src": "/assets/page-photos/house-painter-2.webp",
+  "alt": "A man is painting a ceiling with a paint roller"
+ },
+ "/blog/painting-website-mistakes/": {
+  "src": "/assets/page-photos/house-painter-3.webp",
+  "alt": "Person applying tape to house window"
+ },
+ "/blog/painting-homepage-copy/": {
+  "src": "/assets/page-photos/house-painter-1.webp",
+  "alt": "A man painting a wall with a paint roller"
+ },
+ "/blog/painting-get-more-reviews/": {
+  "src": "/assets/page-photos/house-painter-0.webp",
+  "alt": "People painting house wall"
+ },
+ "/blog/painting-facebook-vs-website/": {
+  "src": "/assets/page-photos/house-painter-0.webp",
+  "alt": "People painting house wall"
+ },
+ "/blog/painting-blog-ideas/": {
+  "src": "/assets/page-photos/house-painter-1.webp",
+  "alt": "A man painting a wall with a paint roller"
+ },
+ "/blog/website-pressure-washing/": {
+  "src": "/assets/page-photos/pressure-washing-1.webp",
+  "alt": "A man in a yellow vest is cleaning a street"
+ },
+ "/blog/pressure-washing-website-cost/": {
+  "src": "/assets/page-photos/pressure-washing-3.webp",
+  "alt": "A stream of water sprays from a building window"
+ },
+ "/blog/pressure-washing-more-calls-from-google/": {
+  "src": "/assets/page-photos/pressure-washing-0.webp",
+  "alt": "Person washing car with soap"
+ },
+ "/blog/pressure-washing-google-business-profile/": {
+  "src": "/assets/page-photos/pressure-washing-1.webp",
+  "alt": "A man in a yellow vest is cleaning a street"
+ },
+ "/blog/pressure-washing-local-seo-checklist/": {
+  "src": "/assets/page-photos/pressure-washing-1.webp",
+  "alt": "A man in a yellow vest is cleaning a street"
+ },
+ "/blog/pressure-washing-website-mistakes/": {
+  "src": "/assets/page-photos/pressure-washing-1.webp",
+  "alt": "A man in a yellow vest is cleaning a street"
+ },
+ "/blog/pressure-washing-homepage-copy/": {
+  "src": "/assets/page-photos/pressure-washing-3.webp",
+  "alt": "A stream of water sprays from a building window"
+ },
+ "/blog/pressure-washing-get-more-reviews/": {
+  "src": "/assets/page-photos/pressure-washing-3.webp",
+  "alt": "A stream of water sprays from a building window"
+ },
+ "/blog/pressure-washing-facebook-vs-website/": {
+  "src": "/assets/page-photos/pressure-washing-2.webp",
+  "alt": "Man in yellow jacket standing near gas pump"
+ },
+ "/blog/pressure-washing-blog-ideas/": {
+  "src": "/assets/page-photos/pressure-washing-3.webp",
+  "alt": "A stream of water sprays from a building window"
+ },
+ "/blog/website-tree-service/": {
+  "src": "/assets/page-photos/tree-service-arborist-1.webp",
+  "alt": "The lumberjack working in a forest harvest of timber firewood as a renewable energy source lumber industry theme people at work"
+ },
+ "/blog/tree-service-website-cost/": {
+  "src": "/assets/page-photos/tree-service-arborist-3.webp",
+  "alt": "Arborist man with harness cutting a tree climbing copy space"
+ },
+ "/blog/tree-service-more-calls-from-google/": {
+  "src": "/assets/page-photos/tree-service-arborist-0.webp",
+  "alt": "The lumberjack working in a forest harvest of timber firewood as a renewable energy source agriculture and forestry theme people at work"
+ },
+ "/blog/tree-service-google-business-profile/": {
+  "src": "/assets/page-photos/tree-service-arborist-2.webp",
+  "alt": "The lumberjack working in a forest harvest of timber firewood as a renewable energy source agriculture and forestry theme people at work"
+ },
+ "/blog/tree-service-local-seo-checklist/": {
+  "src": "/assets/page-photos/tree-service-arborist-3.webp",
+  "alt": "Arborist man with harness cutting a tree climbing copy space"
+ },
+ "/blog/tree-service-website-mistakes/": {
+  "src": "/assets/page-photos/tree-service-arborist-0.webp",
+  "alt": "The lumberjack working in a forest harvest of timber firewood as a renewable energy source agriculture and forestry theme people at work"
+ },
+ "/blog/tree-service-homepage-copy/": {
+  "src": "/assets/page-photos/tree-service-arborist-3.webp",
+  "alt": "Arborist man with harness cutting a tree climbing copy space"
+ },
+ "/blog/tree-service-get-more-reviews/": {
+  "src": "/assets/page-photos/tree-service-arborist-2.webp",
+  "alt": "The lumberjack working in a forest harvest of timber firewood as a renewable energy source agriculture and forestry theme people at work"
+ },
+ "/blog/tree-service-facebook-vs-website/": {
+  "src": "/assets/page-photos/tree-service-arborist-1.webp",
+  "alt": "The lumberjack working in a forest harvest of timber firewood as a renewable energy source lumber industry theme people at work"
+ },
+ "/blog/tree-service-blog-ideas/": {
+  "src": "/assets/page-photos/tree-service-arborist-1.webp",
+  "alt": "The lumberjack working in a forest harvest of timber firewood as a renewable energy source lumber industry theme people at work"
+ },
+ "/blog/website-garage-door/": {
+  "src": "/assets/page-photos/garage-door-0.webp",
+  "alt": "Garage door installation and repair at home contractor man in house"
+ },
+ "/blog/garage-door-website-cost/": {
+  "src": "/assets/page-photos/garage-door-0.webp",
+  "alt": "Garage door installation and repair at home contractor man in house"
+ },
+ "/blog/garage-door-more-calls-from-google/": {
+  "src": "/assets/page-photos/garage-door-0.webp",
+  "alt": "Garage door installation and repair at home contractor man in house"
+ },
+ "/blog/garage-door-google-business-profile/": {
+  "src": "/assets/page-photos/garage-door-0.webp",
+  "alt": "Garage door installation and repair at home contractor man in house"
+ },
+ "/blog/garage-door-local-seo-checklist/": {
+  "src": "/assets/page-photos/garage-door-3.webp",
+  "alt": "Man standing in front of open doorway"
+ },
+ "/blog/garage-door-website-mistakes/": {
+  "src": "/assets/page-photos/garage-door-3.webp",
+  "alt": "Man standing in front of open doorway"
+ },
+ "/blog/garage-door-homepage-copy/": {
+  "src": "/assets/page-photos/garage-door-1.webp",
+  "alt": "Modern garage doors on a white house"
+ },
+ "/blog/garage-door-get-more-reviews/": {
+  "src": "/assets/page-photos/garage-door-2.webp",
+  "alt": "Garage door at a modern building"
+ },
+ "/blog/garage-door-facebook-vs-website/": {
+  "src": "/assets/page-photos/garage-door-3.webp",
+  "alt": "Man standing in front of open doorway"
+ },
+ "/blog/garage-door-blog-ideas/": {
+  "src": "/assets/page-photos/garage-door-3.webp",
+  "alt": "Man standing in front of open doorway"
+ },
+ "/blog/how-to-choose-a-domain-name-for-a-small-business/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/who-owns-your-domain-name-and-why-it-matters/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/how-to-move-a-domain-to-a-new-provider/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/what-website-hosting-is-in-plain-english/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/what-ssl-is-and-why-your-site-needs-the-padlock/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/why-your-small-business-website-should-be-built-for-phones-first/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/how-fast-should-a-small-business-website-load/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/click-to-call-making-your-phone-number-work-on-every-page/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/contact-forms-that-actually-get-filled-out/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/how-to-write-an-about-page-for-a-local-business/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/should-you-put-prices-on-your-website/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/how-to-take-photos-for-your-business-website-with-a-phone/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/service-area-pages-when-they-help-and-when-they-hurt/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/nap-consistency-why-your-name-address-and-phone-must-match-everywhere/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/local-business-schema-markup-explained-simply/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/how-to-set-up-google-search-console-for-a-small-business/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/how-to-tell-if-your-website-is-getting-you-customers/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/bing-places-and-apple-business-connect-the-listings-most-businesses-sk/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/yelp-nextdoor-and-angi-which-listings-are-worth-your-time/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/how-to-reply-to-a-bad-review/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/blogging-for-local-businesses-does-it-still-work/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/how-to-write-a-service-page-that-ranks-and-converts/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/website-accessibility-basics-for-small-businesses/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/does-a-small-business-website-need-a-privacy-policy/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/how-to-get-your-business-on-google-maps/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/what-to-do-when-your-google-business-profile-gets-suspended/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/keywords-for-local-businesses-how-customers-actually-search/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/how-often-should-you-update-your-business-website/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/what-a-website-redesign-should-cost-and-when-you-need-one/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/how-to-write-website-text-when-you-re-not-a-writer/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/emergency-service-businesses-how-to-show-you-re-open-now/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/how-to-add-a-google-map-to-your-website-the-right-way/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/what-to-put-in-your-website-footer/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/seasonal-marketing-for-local-service-businesses/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/how-to-get-customers-to-leave-reviews-on-google-without-being-pushy/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/what-makes-a-local-business-website-trustworthy/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/how-to-handle-leads-from-your-website-fast/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/should-your-business-use-a-com/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/how-to-switch-website-providers-without-losing-google-rankings/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/how-modern-search-is-changing-how-customers-find-local-businesses/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/how-to-show-up-when-someone-searches-for-a-local-service/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/google-search-summaries-and-local-businesses/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/what-is-geo-generative-engine-optimization-for-small-businesses/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/writing-clear-website-content-for-customers/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/structured-data-for-local-search-what-small-businesses-need/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/why-consistent-business-information-matters-for-search/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/how-reviews-influence-local-search-recommendations/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/voice-search-for-local-businesses-what-still-matters/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/what-llms-txt-is-and-whether-a-small-business-needs-one/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/how-to-check-what-search-results-say-about-your-business/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/faq-pages-that-answer-customer-questions/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/front-step-sites-vs-wix-for-a-small-business-website/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/front-step-sites-vs-squarespace-for-a-local-business/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/front-step-sites-vs-hiring-a-freelancer/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/front-step-sites-vs-a-marketing-agency/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/website-subscription-vs-one-time-website-build/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/is-a-99-website-worth-it/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/what-to-ask-before-you-hire-someone-to-build-your-website/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/how-to-leave-a-web-designer-and-keep-your-domain-and-site/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/website-contracts-red-flags-for-small-business-owners/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/website-locksmith/": {
+  "src": "/assets/page-photos/locksmith-keys-1.webp",
+  "alt": "A bunch of keys sitting on top of a wooden table"
+ },
+ "/blog/website-appliance-repair/": {
+  "src": "/assets/page-photos/maintenance-worker-repair-1.webp",
+  "alt": "Person in hard hat and shirt"
+ },
+ "/blog/small-business-website-cost/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/calculate-website-break-even-jobs/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/carpet-cleaning-website-drying-times/": {
+  "src": "/assets/page-photos/carpet-cleaning-1.webp",
+  "alt": "A man in yellow gloves vacuums a carpeted office floor"
+ },
+ "/blog/chimney-sweep-website-checklist/": {
+  "src": "/assets/page-photos/chimney-sweep-3.webp",
+  "alt": "Gray brick wall under blue sky during daytime"
+ },
+ "/blog/commercial-cleaning-walkthrough-page/": {
+  "src": "/assets/page-photos/house-cleaning-2.webp",
+  "alt": "Modern white kitchen with island and bar stools"
+ },
+ "/blog/compare-website-quotes-scope-checklist/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/concrete-contractor-project-gallery/": {
+  "src": "/assets/page-photos/concrete-construction-2.webp",
+  "alt": "A group of people standing around a building under construction"
+ },
+ "/blog/customer-question-to-website-faq/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/dog-walker-service-area-website/": {
+  "src": "/assets/page-photos/dog-walker-1.webp",
+  "alt": "Four dogs sitting on a path outdoors together"
+ },
+ "/blog/domain-renewal-handover-checklist/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/duplicate-service-pages-merge-checklist/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/fence-installer-estimate-page/": {
+  "src": "/assets/page-photos/fence-installation-3.webp",
+  "alt": "Young handsome man using electric drill on wooden fence"
+ },
+ "/blog/flooring-installer-website-materials/": {
+  "src": "/assets/page-photos/flooring-installation-3.webp",
+  "alt": "Spacious modern room with wood floors large windows and bar"
+ },
+ "/blog/gutter-cleaning-quote-page/": {
+  "src": "/assets/page-photos/rain-gutter-house-2.webp",
+  "alt": "A small brick house with a garden and garden"
+ },
+ "/blog/holiday-closure-website-message/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/hvac-maintenance-plan-website-copy/": {
+  "src": "/assets/page-photos/hvac-technician-air-conditioner-1.webp",
+  "alt": "Air conditioning checking and filter cleaning maintenance service"
+ },
+ "/blog/junk-removal-website-accepted-items/": {
+  "src": "/assets/page-photos/junk-removal-truck-1.webp",
+  "alt": "A moving truck with boxes on the back of it"
+ },
+ "/blog/launch-vs-grow-website-plan-choice/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/local-project-case-study-template/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/minimum-job-charge-website-wording/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/mobile-welding-business-website-checklist/": {
+  "src": "/assets/page-photos/welder-welding-2.webp",
+  "alt": "Welder working in a steel factory with argon welding"
+ },
+ "/blog/monthly-website-update-request-plan/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/painter-occupied-home-project-page/": {
+  "src": "/assets/page-photos/house-painter-0.webp",
+  "alt": "People painting house wall"
+ },
+ "/blog/pdf-brochure-vs-website-service-page/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/pet-groomer-website-first-appointment/": {
+  "src": "/assets/page-photos/dog-grooming-3.webp",
+  "alt": "A small brown dog sitting on top of a table"
+ },
+ "/blog/pool-service-route-website/": {
+  "src": "/assets/page-photos/swimming-pool-cleaning-0.webp",
+  "alt": "An empty swimming pool with no people in it"
+ },
+ "/blog/protect-email-when-changing-website/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/quote-request-vs-booking-button/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/remove-discontinued-service-from-website/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/repair-vs-replacement-service-pages/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/second-domain-for-offline-marketing/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/separate-business-websites-vs-one-brand/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/septic-service-website-content/": {
+  "src": "/assets/page-photos/septic-tank-truck-2.webp",
+  "alt": "A truck parked in front of a building"
+ },
+ "/blog/service-page-internal-link-checklist/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/website-before-business-opens/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/website-budget-for-seasonal-business/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/website-contact-form-thank-you-message/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/website-cost-after-first-year/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/website-domain-inventory-template/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/website-for-part-time-tradesperson/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/website-for-referral-only-business/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/website-images-cropped-on-phones/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/website-inquiries-outside-service-area/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/website-link-preview-outdated-photo/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/website-portfolio-vs-service-pages/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/website-rebrand-without-confusing-customers/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/website-waitlist-when-fully-booked/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/website-without-business-photos/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/website-wrong-phone-number-checklist/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/window-cleaning-commercial-residential-pages/": {
+  "src": "/assets/page-photos/window-cleaning-1.webp",
+  "alt": "Vibrant orange and yellow flowers in a window box"
+ },
+ "/blog/www-and-non-www-website-check/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/contractor-license-number-on-website/": {
+  "src": "/assets/page-photos/contractor-construction-3.webp",
+  "alt": "Two men working"
+ },
+ "/blog/dba-vs-llc-name-on-business-website/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/update-website-when-moving-business-new-city/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/seasonal-winterization-service-page-checklist/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/subcontractor-disclosure-website-wording/": {
+  "src": "/assets/page-photos/contractor-construction-2.webp",
+  "alt": "A couple of construction workers standing next to each other"
+ },
+ "/blog/bilingual-spanish-service-page-local-business/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/service-warranty-wording-on-website/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/showing-insurance-and-bonding-on-website/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/estimate-turnaround-time-on-website/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/truck-wrap-website-url-tips/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/yard-sign-qr-code-website-landing-page/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/chamber-of-commerce-directory-website-links/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/buying-retiring-contractor-website-domain/": {
+  "src": "/assets/page-photos/contractor-construction-2.webp",
+  "alt": "A couple of construction workers standing next to each other"
+ },
+ "/blog/adding-second-location-page-service-business/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/after-hours-emergency-surcharge-website-wording/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/financing-options-page-copy-contractors/": {
+  "src": "/assets/page-photos/contractor-construction-3.webp",
+  "alt": "Two men working"
+ },
+ "/blog/free-estimate-vs-paid-diagnostic-website-wording/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/senior-military-discount-website-rules/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/weather-delay-rescheduling-website-notice/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/multi-trade-business-homepage-structure/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/sole-proprietor-home-address-privacy-website/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/business-card-website-address-tips/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/commercial-vs-residential-separate-websites/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/partnership-split-website-domain-ownership/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/franchise-vs-independent-local-website-rules/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/septic-pumping-tank-location-prep-page/": {
+  "src": "/assets/page-photos/septic-tank-truck-3.webp",
+  "alt": "A white tanker truck spraying liquid in a green field"
+ },
+ "/blog/well-pump-repair-urgent-symptoms-page/": {
+  "src": "/assets/page-photos/plumber-3.webp",
+  "alt": "Close up of a red valve with a pressure gauge"
+ },
+ "/blog/crawl-space-encapsulation-inspection-page/": {
+  "src": "/assets/page-photos/contractor-construction-3.webp",
+  "alt": "Two men working"
+ },
+ "/blog/stump-grinding-utility-marking-prep-page/": {
+  "src": "/assets/page-photos/tree-service-arborist-0.webp",
+  "alt": "The lumberjack working in a forest harvest of timber firewood as a renewable energy source agriculture and forestry theme people at work"
+ },
+ "/blog/driveway-sealcoating-cure-time-weather-page/": {
+  "src": "/assets/page-photos/concrete-construction-1.webp",
+  "alt": "Construction workers pouring concrete on a sunny day"
+ },
+ "/blog/epoxy-garage-floor-prep-cure-page/": {
+  "src": "/assets/page-photos/flooring-installation-0.webp",
+  "alt": "Man installing new laminate wood flooring abstract"
+ },
+ "/blog/paver-patio-base-depth-drainage-page/": {
+  "src": "/assets/page-photos/concrete-construction-1.webp",
+  "alt": "Construction workers pouring concrete on a sunny day"
+ },
+ "/blog/sod-installation-watering-schedule-page/": {
+  "src": "/assets/page-photos/irrigation-sprinkler-lawn-1.webp",
+  "alt": "Irrigation system in function at field"
+ },
+ "/blog/irrigation-backflow-testing-seasonal-page/": {
+  "src": "/assets/page-photos/irrigation-sprinkler-lawn-2.webp",
+  "alt": "Sprinklers watering lawn in golden light"
+ },
+ "/blog/snow-removal-priority-route-website-page/": {
+  "src": "/assets/page-photos/snow-removal-3.webp",
+  "alt": "A snowplow clearing the snow from roads yamagata japan"
+ },
+ "/blog/power-washing-soft-wash-surface-safety-page/": {
+  "src": "/assets/page-photos/pressure-washing-0.webp",
+  "alt": "Person washing car with soap"
+ },
+ "/blog/dryer-vent-cleaning-fire-safety-page/": {
+  "src": "/assets/page-photos/hvac-technician-air-conditioner-1.webp",
+  "alt": "Air conditioning checking and filter cleaning maintenance service"
+ },
+ "/blog/air-duct-cleaning-honest-scope-page/": {
+  "src": "/assets/page-photos/hvac-technician-air-conditioner-2.webp",
+  "alt": "Man in blue denim jeans standing on gray wooden dock during daytime"
+ },
+ "/blog/water-heater-tank-vs-tankless-page/": {
+  "src": "/assets/page-photos/plumber-0.webp",
+  "alt": "A person using one of tools while repairing or fixing parts of pipes"
+ },
+ "/blog/generator-installation-transfer-switch-page/": {
+  "src": "/assets/page-photos/electrician-3.webp",
+  "alt": "Shallow focus photo of man fixing steel cable"
+ },
+ "/blog/solar-panel-cleaning-safety-page/": {
+  "src": "/assets/page-photos/house-cleaning-3.webp",
+  "alt": "Person wiping surface with paper towel"
+ },
+ "/blog/foundation-repair-crack-inspection-page/": {
+  "src": "/assets/page-photos/contractor-construction-1.webp",
+  "alt": "Construction worker in hard hat on building frame"
+ },
+ "/blog/masonry-tuckpointing-mortar-match-page/": {
+  "src": "/assets/page-photos/bricklayer-masonry-3.webp",
+  "alt": "A statue of a man holding a sword on a brick wall"
+ },
+ "/blog/drywall-patch-texture-matching-page/": {
+  "src": "/assets/page-photos/drywall-installation-2.webp",
+  "alt": "A room that has some paint on the floor"
+ },
+ "/blog/cabinet-refacing-vs-replacement-page/": {
+  "src": "/assets/page-photos/cabinet-maker-woodworking-2.webp",
+  "alt": "A man working on a piece of wood"
+ },
+ "/blog/countertop-templating-seam-placement-page/": {
+  "src": "/assets/page-photos/tile-installation-1.webp",
+  "alt": "Person pressing white wall"
+ },
+ "/blog/bathtub-refinishing-ventilation-cure-page/": {
+  "src": "/assets/page-photos/plumber-0.webp",
+  "alt": "A person using one of tools while repairing or fixing parts of pipes"
+ },
+ "/blog/upholstery-cleaning-fabric-code-page/": {
+  "src": "/assets/page-photos/upholstery-1.webp",
+  "alt": "Close up of green corduroy fabric with tufted buttons"
+ },
+ "/blog/mold-remediation-testing-vs-removal-page/": {
+  "src": "/assets/page-photos/contractor-construction-3.webp",
+  "alt": "Two men working"
+ },
+ "/blog/biohazard-cleanup-discretion-insurance-page/": {
+  "src": "/assets/page-photos/house-cleaning-3.webp",
+  "alt": "Person wiping surface with paper towel"
+ },
+ "/blog/google-business-profile-primary-vs-secondary-categories/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/gbp-service-area-radius-vs-storefront/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/responding-to-fake-or-mistaken-google-review/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/asking-for-google-reviews-by-text-after-job/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/gbp-photo-habits-that-actually-help/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/gbp-hours-24-hour-vs-appointment-only/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/why-website-ranks-on-bing-not-google/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/local-citation-cleanup-after-moving-or-rebrand/": {
+  "src": "/assets/page-photos/small-business-storefront-2.webp",
+  "alt": "Man hanging open sign in shop"
+ },
+ "/blog/apple-business-connect-local-setup-guide/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/nextdoor-business-page-vs-website/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/cutting-quote-form-fields-more-leads/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/reducing-contact-form-spam-simple-fixes/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/writing-clear-call-to-action-buttons/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/fixing-slow-iphone-photos-on-website/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/writing-alt-text-for-job-site-photos/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/hiring-careers-page-local-trade-business/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/commercial-bid-packet-vendor-page-website/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/showing-manufacturer-certifications-accurately/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/tracking-phone-calls-without-breaking-nap/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/facebook-page-link-vs-website-link-in-local-ads/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/service-hours-header-vs-footer-placement/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/mobile-tap-targets-outdoor-homeowners/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/equipment-and-fleet-page-trade-website/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/linking-supplier-pages-without-losing-leads/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/gbp-qa-section-owner-answers/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/annual-small-business-website-audit-checklist/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/updating-prices-on-website-without-breaking-links/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/cancellation-and-rescheduling-policy-page/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/multi-state-border-town-contractor-website/": {
+  "src": "/assets/page-photos/contractor-construction-3.webp",
+  "alt": "Two men working"
+ },
+ "/blog/what-to-put-on-404-page-local-service/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/branded-domain-email-for-small-business/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/domain-registrar-lock-and-two-factor-checklist/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/avoiding-fake-domain-renewal-invoice-scams/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/what-happens-when-business-domain-expires/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/why-stock-truck-photos-hurt-local-trust/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/photographing-work-in-dark-basements-attics/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/writing-areas-we-do-not-serve-note/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/out-of-state-landlord-investor-website-inquiries/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/realtor-pre-listing-repair-website-page/": {
+  "src": "/assets/page-photos/house-exterior-0.webp",
+  "alt": "A house with a blue front door and a brown front door"
+ },
+ "/blog/explaining-permit-responsibility-contractor-website/": {
+  "src": "/assets/page-photos/contractor-construction-3.webp",
+  "alt": "Two men working"
+ },
+ "/blog/how-to-list-accepted-payment-methods-clearly/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/displaying-bbb-and-trade-badges-honestly/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/updating-staff-bios-when-technician-leaves/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/preparing-business-website-before-storm-season/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/blog/measuring-whether-website-redesign-helped/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/archiving-seasonal-promotions-cleanly/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/handling-negative-yelp-review-calmly/": {
+  "src": "/assets/page-photos/small-business-storefront-1.webp",
+  "alt": "Black and white wooden welcome signage"
+ },
+ "/blog/keeping-website-analytics-privacy-clean/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/blog/building-property-manager-vendor-relationships-website/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/blog/explaining-trip-charges-and-minimum-service-fees/": {
+  "src": "/assets/page-photos/home-office-laptop-desk-3.webp",
+  "alt": "Desk with laptop books and papers at night"
+ },
+ "/help/": {
+  "src": "/assets/page-photos/website-design-laptop-2.webp",
+  "alt": "A laptop on a table"
+ },
+ "/help/get-started-after-checkout/": {
+  "src": "/assets/page-photos/website-design-laptop-1.webp",
+  "alt": "A laptop computer sitting on top of a wooden desk"
+ },
+ "/help/complete-business-questionnaire/": {
+  "src": "/assets/page-photos/website-design-laptop-2.webp",
+  "alt": "A laptop on a table"
+ },
+ "/help/approve-your-site-before-launch/": {
+  "src": "/assets/page-photos/website-design-laptop-3.webp",
+  "alt": "Turned on macbook pro beside gray mug"
+ },
+ "/help/request-a-website-change/": {
+  "src": "/assets/page-photos/website-design-laptop-2.webp",
+  "alt": "A laptop on a table"
+ },
+ "/help/understand-monthly-marketing-updates/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/help/update-hours-prices-and-contact-details/": {
+  "src": "/assets/page-photos/website-design-laptop-2.webp",
+  "alt": "A laptop on a table"
+ },
+ "/help/request-a-page-or-blog-post/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/help/correct-or-undo-a-change/": {
+  "src": "/assets/page-photos/website-design-laptop-1.webp",
+  "alt": "A laptop computer sitting on top of a wooden desk"
+ },
+ "/help/arrange-your-included-domain/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/help/connect-an-existing-domain/": {
+  "src": "/assets/page-photos/website-design-laptop-3.webp",
+  "alt": "Turned on macbook pro beside gray mug"
+ },
+ "/help/transfer-an-existing-domain/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/help/move-your-domain-away/": {
+  "src": "/assets/page-photos/website-design-laptop-3.webp",
+  "alt": "Turned on macbook pro beside gray mug"
+ },
+ "/help/link-google-business-profile/": {
+  "src": "/assets/page-photos/website-design-laptop-3.webp",
+  "alt": "Turned on macbook pro beside gray mug"
+ },
+ "/help/check-contact-form-emails/": {
+  "src": "/assets/page-photos/website-design-laptop-2.webp",
+  "alt": "A laptop on a table"
+ },
+ "/help/prepare-photos-and-logo/": {
+  "src": "/assets/page-photos/website-design-laptop-2.webp",
+  "alt": "A laptop on a table"
+ },
+ "/help/check-service-scope/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/help/review-billing-and-renewal/": {
+  "src": "/assets/page-photos/small-business-owner-shop-1.webp",
+  "alt": "Elderly woman smiling in a room filled with clothes"
+ },
+ "/help/handle-a-failed-payment/": {
+  "src": "/assets/page-photos/small-business-owner-shop-3.webp",
+  "alt": "A large room with many items in it"
+ },
+ "/help/cancel-your-subscription/": {
+  "src": "/assets/page-photos/small-business-owner-shop-2.webp",
+  "alt": "A smiling woman stands in her coffee shop"
+ },
+ "/help/take-your-website-files/": {
+  "src": "/assets/page-photos/website-design-laptop-2.webp",
+  "alt": "A laptop on a table"
+ },
+ "/help/find-privacy-and-content-information/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ },
+ "/help/contact-support/": {
+  "src": "/assets/page-photos/website-design-laptop-0.webp",
+  "alt": "A laptop computer sitting on top of a wooden table"
+ }
+}
