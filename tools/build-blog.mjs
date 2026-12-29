@@ -530,6 +530,8 @@ ${ogImage ? `<meta property="og:image" content="${escapeAttr(ogImage)}">\n` : ""
 ${jsonLd.map(jsonLdScript).join("\n")}
 <script defer src="/analytics-consent.js"></script>
 <script defer src="/posthog-web.js"></script>
+<script defer src="/moore-product-analytics.js"></script>
+<script defer src="/assets/product-analytics.js"></script>
 </head>
 <body data-layout="${ogType === "article" ? "article" : "collection"}">
 <header class="site"><div class="wrap">
@@ -565,6 +567,7 @@ ${bodyHtml}
     output.innerHTML = "<h3>Your starter site plan</h3><ol><li><strong>Homepage:</strong> Say what your " + escapeText(business) + " does in " + escapeText(area) + " and make it easy to " + escapeText(action) + ".</li><li><strong>Services:</strong> Give each main service its own plain-language explanation.</li><li><strong>About:</strong> Show who does the work and why customers can trust the business.</li><li><strong>Contact:</strong> Repeat the service area, hours, and the next step.</li></ol><p>This is a planning demo. A builder or provider still needs your real services, photos, policies, and contact details.</p>";
     output.hidden = false;
     output.focus();
+    try { window.mooreAnalytics && window.mooreAnalytics.track('feature_used', { feature: 'site_plan_builder' }); } catch (e) {}
   });
   function escapeText(value) {
     var span = document.createElement("span");

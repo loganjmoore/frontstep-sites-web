@@ -16,6 +16,8 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Front Step Sites","url":"https://frontstepsites.com/","description":"Done-for-you website service for small businesses in the United States","email":"hello@frontstepsites.com","founder":{"@type":"Person","name":"Logan Moore"}}</script>
 <script defer src="/analytics-consent.js"></script>
 <script defer src="/posthog-web.js"></script>
+<script defer src="/moore-product-analytics.js"></script>
+<script defer src="/assets/product-analytics.js"></script>
 </head>
 <body data-layout="article">
 <header class="site"><div class="wrap">
@@ -40,7 +42,7 @@
 <li><strong>Domain registration details:</strong> the contact details the domain system requires (name, address, email, phone). They go to our registrar, NameSilo, with privacy protection turned on where the domain ending allows it.</li>
 <li><strong>Messages from your website:</strong> when a visitor fills in the contact form on your site, we email the message to you.</li>
 <li><strong>Basic technical logs:</strong> IP addresses and request times, used to keep the service secure and to stop spam.</li>
-<li><strong>Optional website analytics:</strong> if you choose Allow analytics, PostHog receives an anonymous identifier, page path, device category, referral channel, language, and the type of signup or contact link selected. It does not receive form values, account identifiers, session replay, autocaptured actions, or raw query strings. Microsoft Clarity also loads only after that choice to help us understand how public pages are used.</li>
+<li><strong>Optional website analytics:</strong> when you allow website analytics, PostHog records product analytics events such as pages viewed and funnel steps (signup, card step, trial start and subscription where those actions occur), autocaptured interactions, campaign parameters (UTM and ad click IDs), and referrer information. It also records session replays in which text typed into inputs is masked. After signup or login, your account ID and email are associated with those events. Signup and checkout take place in our customer portal at app.frontstepsites.com. Microsoft Clarity also loads only after your analytics choice to help us understand how public pages are used.</li>
 </ul>
 
 <h2>How we use it</h2>

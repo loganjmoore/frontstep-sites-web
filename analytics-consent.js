@@ -18,7 +18,7 @@
     panel.hidden = !open;
     panel.querySelector('[data-consent-status]').textContent = signal
       ? 'Your browser privacy signal keeps analytics off.'
-      : choice() === 'accepted' ? 'Anonymous analytics are allowed.' : choice() === 'declined' ? 'Anonymous analytics are off.' : '';
+      : choice() === 'accepted' ? 'Site analytics are allowed.' : choice() === 'declined' ? 'Site analytics are off.' : '';
     panel.querySelector('[data-consent-accept]').disabled = signal;
   }
 
@@ -38,7 +38,7 @@
     panel.className = 'analytics-consent';
     panel.setAttribute('role', 'dialog');
     panel.setAttribute('aria-labelledby', 'analytics-consent-title');
-    panel.innerHTML = '<strong id="analytics-consent-title">Anonymous site analytics</strong><p>May we measure page visits and which signup links people use? We do not send form entries or replay your visit. <a href="/privacy/">Privacy details</a>.</p><div class="analytics-consent-actions"><button type="button" data-consent-accept>Allow analytics</button><button type="button" data-consent-decline>Keep analytics off</button></div><small data-consent-status aria-live="polite"></small>';
+    panel.innerHTML = '<strong id="analytics-consent-title">Site analytics</strong><p>May we measure page visits, signup links, and masked session replay to improve the site? Form inputs stay masked and analytics stay off unless you allow them. <a href="/privacy/">Privacy details</a>.</p><div class="analytics-consent-actions"><button type="button" data-consent-accept>Allow analytics</button><button type="button" data-consent-decline>Keep analytics off</button></div><small data-consent-status aria-live="polite"></small>';
     settings.addEventListener('click', () => render(panel.hidden));
     panel.querySelector('[data-consent-accept]').addEventListener('click', () => save('accepted'));
     panel.querySelector('[data-consent-decline]').addEventListener('click', () => save('declined'));

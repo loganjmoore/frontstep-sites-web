@@ -60,6 +60,7 @@ function mount(root) {
         summary.replaceChildren(title, contact, services, list);
       }
       error.textContent = ''; output.hidden = false; download.disabled = false; output.focus();
+      try { window.mooreAnalytics && window.mooreAnalytics.track('feature_used', { feature: mode === 'starter' ? 'website_starter' : 'website_brief' }); } catch {}
       window.productAnalytics?.capture('resource_completed');
     } catch (e) { error.textContent = e.message; error.focus(); }
   });
