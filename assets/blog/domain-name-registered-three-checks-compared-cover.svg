@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Domain name registered? Three checks compared</title>
+  <desc id="desc">A comparison of public lookup, registrar account, and browser visit, showing the different question each check answers.</desc>
+  <rect width="1200" height="630" fill="#102541"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="64" y="67" fill="#65ef76" font-size="24" font-weight="700">FRONT STEP SITES / DOMAIN GUIDE</text>
+    <text x="64" y="157" fill="#ffffff" font-size="58" font-weight="700">Domain name registered?</text>
+    <text x="64" y="210" fill="#ffffff" font-size="31">Three checks. Different answers.</text>
+    <path d="M64 252H1136" stroke="#65ef76" stroke-width="3"/>
+    <g fill="#ffffff" font-size="31" font-weight="700">
+      <text x="64" y="326">Public lookup</text>
+      <text x="432" y="326">Registrar account</text>
+      <text x="832" y="326">Browser</text>
+    </g>
+    <g fill="#65ef76" font-size="25">
+      <text x="64" y="378">Is it registered?</text>
+      <text x="432" y="378">Can I manage it?</text>
+      <text x="832" y="378">Does it load?</text>
+    </g>
+    <g fill="#ffffff" font-size="22">
+      <text x="64" y="428">Registration record</text>
+      <text x="432" y="428">Access and billing</text>
+      <text x="832" y="428">Website response</text>
+    </g>
+    <path d="M395 292V459M795 292V459" stroke="#475569" stroke-width="2"/>
+    <rect x="64" y="509" width="1072" height="64" fill="#65ef76"/>
+    <text x="88" y="550" fill="#102541" font-size="26" font-weight="700">A blank website does not mean the domain is available.</text>
+  </g>
+</svg>
