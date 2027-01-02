@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "verifier": "seo-worker-v1",
+  "postFile": "content/blog/domain-name-registered-three-checks-compared.md",
+  "artifact": ".seo-evidence/ae9a68886986e182af0ee7e6.json",
+  "verifiedAt": "2027-01-02T17:27:16.967Z",
+  "sourceFiles": [
+    {
+      "path": "index.html",
+      "sha256": "c9f14605271f444ef7fc8c6d4ff99107c33516c8798b22d776fe8eb536d2a264",
+      "excerpt": "<p class=\"plan-price\">$99<span>/year</span></p>"
+    },
+    {
+      "path": "index.html",
+      "sha256": "c9f14605271f444ef7fc8c6d4ff99107c33516c8798b22d776fe8eb536d2a264",
+      "excerpt": "<p class=\"plan-caption\">Or $290/yr · yearly saves two months</p>"
+    },
+    {
+      "path": "index.html",
+      "sha256": "c9f14605271f444ef7fc8c6d4ff99107c33516c8798b22d776fe8eb536d2a264",
+      "excerpt": "Both plans include your domain, hosting, and 4 marketing updates per Central calendar month. No setup fee."
+    },
+    {
+      "path": "index.html",
+      "sha256": "c9f14605271f444ef7fc8c6d4ff99107c33516c8798b22d776fe8eb536d2a264",
+      "excerpt": "<li>Your domain, included and in your name</li>"
+    }
+  ],
+  "example": {
+    "description": "Compare the advertised Grow and Launch annual package prices when both include a domain, without inventing a standalone registration fee.",
+    "operation": "subtract",
+    "inputs": [
+      290,
+      99
+    ],
+    "result": 191,
+    "excerpt": "Comparing the listed annual prices, $290 minus $99 equals $191 more per year for Grow. That $191 difference is a plan-price difference; the domain is included in both plans.",
+    "reproducedBy": "worker arithmetic"
+  },
+  "references": [
+    {
+      "url": "https://www.icann.org/en/contracted-parties/registry-operators/registration-data-access-protocol/information-for-rdap-users-31-08-2018-en",
+      "status": 200,
+      "sha256": "e7f1752a01ce5647e777b5718eb5b9310ec7aef46ea0c183bf9921625cacc4cc",
+      "sourceExcerpt": "All gTLD registries and registrars are required to provide RDAP services using the gTLD RDAP Profile, but as of 28 January 2025 they are no longer required to provide WHOIS services (except for .com, .name, and .post).",
+      "supportingClaim": "ICANN says the requirement to provide WHOIS ended on 28 January 2025 for generic top-level domain registries and registrars, with exceptions for .com, .name, and .post.",
+      "primarySourceRationale": "ICANN publishes the requirements for gTLD registry and registrar registration-data services; this is its own RDAP user guidance."
+    },
+    {
+      "url": "https://www.icann.org/en/contracted-parties/accredited-registrars/resources/domain-name-transfers/inter-registrar-transfer-information",
+      "status": 200,
+      "sha256": "d120f9fbefb821eb1e231244c8914c25b71629d3d642fa5c1ca737097b796529",
+      "sourceExcerpt": "Please note that you may not transfer your domain name to a new registrar within the first 60 days after initial registration, or the first 60 days after a transfer.",
+      "supportingClaim": "a domain cannot transfer to a new registrar within the first 60 days after initial registration or a previous transfer.",
+      "primarySourceRationale": "ICANN is the publisher of the inter-registrar transfer guidance and policy for its accredited registrars, rather than a reseller summarizing those rules."
+    }
+  ],
+  "claimRationale": "The unchanged tracked homepage advertises Launch at $99/year and Grow at $290/year and includes domain and hosting in both. Subtracting those annual figures yields $191. This supports a package-price comparison only, not a standalone domain valuation, individual customer registration status, payment success, or runtime availability."
+}
