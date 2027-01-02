@@ -529,7 +529,7 @@ ${ogImage ? `<meta property="og:image" content="${escapeAttr(ogImage)}">\n` : ""
 <link rel="stylesheet" href="/assets/read.css">
 <style>${bodyHtml.includes("readable-table") ? ".doc .readable-table table{min-width:40rem}.doc .readable-table th,.doc .readable-table td{overflow-wrap:anywhere}" : ""}${bodyHtml.includes("mobile-wide-table") ? "@media(max-width:600px){.doc .mobile-wide-table table{min-width:44rem}}" : ""}${(bodyHtml.includes('id="site-plan-builder"') || bodyHtml.includes('data-website-resource=')) ? SITE_PLAN_CSS : ""}${bodyHtml.includes("data-website-resource=") ? RESOURCE_CSS : ""}${hasTradeExamples ? TRADE_EXAMPLES_CSS : ""}${bodyHtml.includes('id="plumber-profile-check"') ? PROFILE_CHECK_CSS : ""}${bodyHtml.includes('class="cleaning-example"') ? CLEANING_EXAMPLE_CSS : ""}${bodyHtml.includes('id="domain-control-check"') ? DOMAIN_CONTROL_CSS : ""}</style>
 ${jsonLd.map(jsonLdScript).join("\n")}
-<script defer src="/analytics-consent.js"></script><script defer src="https://click-shield.loganjmoore.workers.dev/shield.js?site=frontstepsites"></script>
+<script defer src="/analytics-consent.js"></script>${refresh ? "" : '<script defer src="https://click-shield.loganjmoore.workers.dev/shield.js?site=frontstepsites"></script>'}
 <script defer src="/posthog-web.js"></script>
 <script defer src="/moore-product-analytics.js"></script>
 <script defer src="/assets/product-analytics.js"></script>
@@ -1136,9 +1136,19 @@ function main() {
   const today = new Date().toISOString().slice(0, 10);
   const priorDates = new Map([...readFileSync(join(WEB, "sitemap.xml"), "utf8").matchAll(/<url><loc>(.*?)<\/loc><lastmod>(.*?)<\/lastmod><\/url>/g)].map(m => [m[1], m[2]]));
   const unchangedDate = path => priorDates.get(`${SITE}${path}`) || today;
+  // These hand-written landing pages also belong in the discovery files.
+  const comparisons = [
+    "wix-alternative", "squarespace-alternative", "godaddy-alternative",
+    "front-step-sites-vs-godaddy", "alternatives",
+  ].map(slug => {
+    const html = readFileSync(join(WEB, slug, "index.html"), "utf8");
+    const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
+    const description = html.match(/<meta name="description" content="([^"]+)"/)?.[1];
+    if (!title || !description) throw new Error("Missing comparison metadata for " + slug);
+    return { loc: "/" + slug + "/", title, description };
+  });
   const urls = [
     { loc: "/", lastmod: unchangedDate("/") },
-    { loc: "/answers/", lastmod: unchangedDate("/answers/") },
     { loc: "/privacy/", lastmod: "2026-10-08" },
     { loc: "/terms/", lastmod: unchangedDate("/terms/") },
     { loc: "/websites/", lastmod: unchangedDate("/websites/") },
@@ -1149,6 +1159,8 @@ function main() {
     ...articles.map((a) => ({ loc: `/blog/${a.slug}/`, lastmod: a.updated })),
     // Help center pages are built by tools/build-help.mjs; keep them in the sitemap.
     ...(existsSync(join(WEB, "content", "help.json")) ? (() => { const h = JSON.parse(readFileSync(join(WEB, "content", "help.json"), "utf8")); const d = h.published || today; return [{ loc: "/help/", lastmod: d }, ...h.articles.map((a) => ({ loc: `/help/${a.slug}/`, lastmod: d }))]; })() : []),
+    ...comparisons.map(({ loc }) => ({ loc, lastmod: unchangedDate(loc) })),
+    { loc: "/answers/", lastmod: unchangedDate("/answers/") },
   ];
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
     .map((u) => `  <url><loc>${SITE}${u.loc}</loc><lastmod>${u.lastmod}</lastmod></url>`)
@@ -1189,7 +1201,6 @@ function main() {
   llmsLines.push("## Pages");
   llmsLines.push("");
   llmsLines.push(`- [Website questions, answered](${SITE}/answers/): Choosing and creating a website, common uses, and service boundaries.`);
-  llmsLines.push("");
   llmsLines.push(`- [Front Step Sites](${SITE}/): Done-for-you websites for small businesses, $99 a year with the domain included and no setup fee.`);
   llmsLines.push(`- [Privacy policy](${SITE}/privacy/)`);
   llmsLines.push(`- [Terms of service](${SITE}/terms/)`);
@@ -1211,6 +1222,10 @@ function main() {
   if (existsSync(join(WEB, "content", "help.json"))) {
     const h = JSON.parse(readFileSync(join(WEB, "content", "help.json"), "utf8"));
     llmsLines.push("", "## Help center", "", `- [${h.hubTitle}](${SITE}/help/): ${h.hubDescription}`, ...h.articles.map((a) => `- [${a.title}](${SITE}/help/${a.slug}/): ${a.description}`));
+  }
+  llmsLines.push("", "## Comparisons", "");
+  for (const { loc, title, description } of comparisons) {
+    llmsLines.push(`- [${title}](${SITE}${loc}): ${description}`);
   }
   writeFileSync(join(WEB, "llms.txt"), llmsLines.join("\n") + "\n");
 
